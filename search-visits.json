@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-11-27T04:59:01.650Z",
+  "updatedAt": "2026-12-06T11:25:08.170Z",
   "provider": "ga4",
   "timeZone": "Asia/Shanghai",
   "windows": {
     "weekly": {
-      "start": "2026-11-20",
-      "end": "2026-11-26"
+      "start": "2026-11-29",
+      "end": "2026-12-05"
     },
     "yearly": {
-      "start": "2025-11-27",
-      "end": "2026-11-26"
+      "start": "2025-12-06",
+      "end": "2026-12-05"
     },
     "total": {
       "start": "2020-01-01",
-      "end": "2026-11-26"
+      "end": "2026-12-05"
     }
   },
   "totals": {
-    "weekly": 169,
-    "yearly": 2386,
-    "total": 2756
+    "weekly": 615,
+    "yearly": 3095,
+    "total": 3485
   }
 }
