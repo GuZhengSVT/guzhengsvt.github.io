@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>メモ on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/ja/tags/%E3%83%A1%E3%83%A2/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>ja</language><managingEditor>lvbowen040427@163.com (孤筝)</managingEditor><webMaster>lvbowen040427@163.com (孤筝)</webMaster><copyright>本ブログのすべての文書は、特に指定されていない限り、BY-NC-SAライセンスに従っています。引用の際は出典を明記してください！</copyright><lastBuildDate>Sat, 28 Mar 2026 17:40:00 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/ja/tags/%E3%83%A1%E3%83%A2/index.xml" rel="self" type="application/rss+xml"/><item><title>Ansys HFSS 零基礎から体系的に学ぶ実践チュートリアル</title><link>https://www.guzhengsvt.cn/ja/post/othernotes/ansys-hfss-tutorial/</link><pubDate>Sat, 28 Mar 2026 17:40:00 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/othernotes/ansys-hfss-tutorial/</guid><description>
-<![CDATA[<h1>Ansys HFSS 零基礎から体系的に学ぶ実践チュートリアル</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>メモ on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/ja/tags/%E3%83%A1%E3%83%A2/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>ja</language><managingEditor>guzhengsvt@gmail.com (孤筝)</managingEditor><webMaster>guzhengsvt@gmail.com (孤筝)</webMaster><copyright>本ブログのすべての文書は、特に指定されていない限り、BY-NC-SAライセンスに従っています。引用の際は出典を明記してください！</copyright><lastBuildDate>Tue, 18 Aug 2026 03:15:38 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/ja/tags/%E3%83%A1%E3%83%A2/index.xml" rel="self" type="application/rss+xml"/><item><title>Ansys HFSS 零基礎から体系的に学ぶ実践チュートリアル</title><link>https://www.guzhengsvt.cn/ja/post/othernotes/ansys-hfss-tutorial/</link><pubDate>Sat, 28 Mar 2026 17:40:00 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/othernotes/ansys-hfss-tutorial/</guid><description>
+<![CDATA[<h1>Ansys HFSS 零基礎から体系的に学ぶ実践チュートリアル</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
         
           <blockquote>
 <p><strong>設計意図</strong>：高い学習能力を持つ大学生を対象として、本チュートリアルの大綱は機械的な「操作手順のスクリーンショット」を意図的に弱め、「なぜこの設定にするのか」という底層の電磁気学および数値計算ロジックに重点を置いている。物理学と数学の核を習得することで、応用力を身につけることができる。</p>
@@ -710,16 +710,116 @@
 </li>
 </ul>
         
-        <hr><p>この記事は2026-03-28に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2026-03-28です</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>この記事は2026-03-28に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2026-08-18です</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>著者: </strong> 孤筝</p>
 <p><strong>タイトル: </strong> Ansys HFSS 零基礎から体系的に学ぶ実践チュートリアル</p>
 
 <p><strong>公開日: </strong> 2026-03-28</p>
-<p><strong>更新日: </strong> 2026-03-28</p>
+<p><strong>更新日: </strong> 2026-08-18</p>
 <p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>Hugoブログよく使う資料</title><link>https://www.guzhengsvt.cn/ja/post/othernotes/hugo%E5%8D%9A%E5%AE%A2%E5%B8%B8%E7%94%A8%E8%B5%84%E6%96%99/</link><pubDate>Tue, 15 Apr 2025 16:42:35 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/othernotes/hugo%E5%8D%9A%E5%AE%A2%E5%B8%B8%E7%94%A8%E8%B5%84%E6%96%99/</guid><description>
-<![CDATA[<h1>Hugoブログよく使う資料</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>OtherNotes</category></item><item><title>独立と相互独立</title><link>https://www.guzhengsvt.cn/ja/post/thoughts/%E7%8B%AC%E7%AB%8B%E4%B8%8E%E7%9B%B8%E4%BA%92%E7%8B%AC%E7%AB%8B/</link><pubDate>Fri, 15 Dec 2023 00:21:04 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/thoughts/%E7%8B%AC%E7%AB%8B%E4%B8%8E%E7%9B%B8%E4%BA%92%E7%8B%AC%E7%AB%8B/</guid><description>
+<![CDATA[<h1>独立と相互独立</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <h2 id="間違ったことをした時まだ取り返しがつかないとは思っていなかった">
+<a class="header-anchor" href="#%e9%96%93%e9%81%95%e3%81%a3%e3%81%9f%e3%81%93%e3%81%a8%e3%82%92%e3%81%97%e3%81%9f%e6%99%82%e3%81%be%e3%81%a0%e5%8f%96%e3%82%8a%e8%bf%94%e3%81%97%e3%81%8c%e3%81%a4%e3%81%8b%e3%81%aa%e3%81%84%e3%81%a8%e3%81%af%e6%80%9d%e3%81%a3%e3%81%a6%e3%81%84%e3%81%aa%e3%81%8b%e3%81%a3%e3%81%9f"></a>
+間違ったことをした時、まだ取り返しがつかないとは思っていなかった。
+</h2><p>18年間の放浪が教えてくれたのは、後悔する価値のあるものなど何もないということだ。良い結果でも悪い結果でも、全ては成長の過程で必ず通る道に過ぎない。言い換えれば、それは<strong>運命</strong>であり、「そうあるべきもの」なのだ。</p>
+<p>本当に取り返しがつかず、どうしても諦められない過ちを犯すまでは、独立心という誇りは短い麻酔薬に過ぎなかった。その唯一の効能は、ふと振り返った時に痛みを倍増させることだった。</p>
+<h2 id="この棘を抜こうとすればするほど深く刺さっていく">
+<a class="header-anchor" href="#%e3%81%93%e3%81%ae%e6%a3%98%e3%82%92%e6%8a%9c%e3%81%93%e3%81%86%e3%81%a8%e3%81%99%e3%82%8c%e3%81%b0%e3%81%99%e3%82%8b%e3%81%bb%e3%81%a9%e6%b7%b1%e3%81%8f%e5%88%ba%e3%81%95%e3%81%a3%e3%81%a6%e3%81%84%e3%81%8f"></a>
+この棘を抜こうとすればするほど、深く刺さっていく。
+</h2><p>因果関係を検討すればするほど、後悔と妄想が私の脳をますます占領していく。若い頃の頑固さは次々と敗退し、弱さの門を大きく開く――やはり後悔しないことなどないのだ、ただ痛いところを突かれていないだけだった。この唯一無二を打ち砕いて、彼が何で代用するか見てやろう！</p>
+<p>「あの時……すればよかった」――時が経つにつれ、こんな美しい妄想さえも跡形もなく消え、空虚な後悔だけが空虚な記憶を埋め尽くす。まるで廃墟の灯台が一度も光を導かなかったように。</p>
+<h2 id="今さら後悔したところで何の意味があるだろう">
+<a class="header-anchor" href="#%e4%bb%8a%e3%81%95%e3%82%89%e5%be%8c%e6%82%94%e3%81%97%e3%81%9f%e3%81%a8%e3%81%93%e3%82%8d%e3%81%a7%e4%bd%95%e3%81%ae%e6%84%8f%e5%91%b3%e3%81%8c%e3%81%82%e3%82%8b%e3%81%a0%e3%82%8d%e3%81%86"></a>
+今さら後悔したところで、何の意味があるだろう？
+</h2><p>時間は逆転せず、取り返しがつかないものはどうしようもない。私にできるのは自分を騙し、この棘を**「成長過程で必ず通る挫折の一つ」**と位置付けることだけだ。</p>
+<blockquote>
+<p>独立とは、体に刺さった棘に慣れることに過ぎない――眼鏡をかけていると、そのうち異物感がなくなるのと同じように。<br>
+孤筝</p>
+</blockquote>
+<p>時の流れの向こう側から振り返り、心の底から全ての出来事に正誤はなく必然の結果だと信じ、後悔も妄想もない。</p>
+<p>そして独立は必ず相互に独立しているから、</p>
+$$Pr(A∩B)=Pr(A)×Pr(B)$$<p>おそらく相手も笑いながらこの話をできるようになったのだろう。</p>
+<p><strong>ただ、たまに思うことがある。足跡で汚されていないもう一つの道には、どんな風景が広がっていたのだろうかと。</strong></p>
+
+        
+        <hr><p>この記事は2023-12-15に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-22です</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>著者: </strong> 孤筝</p>
+<p><strong>タイトル: </strong> 独立と相互独立</p>
+
+<p><strong>公開日: </strong> 2023-12-15</p>
+<p><strong>更新日: </strong> 2025-04-22</p>
+<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>旅人と花</title><link>https://www.guzhengsvt.cn/ja/post/poetry/%E6%97%85%E4%BA%BA%E4%B8%8E%E8%8A%B1%E5%84%BF/</link><pubDate>Mon, 18 Dec 2023 20:13:15 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/poetry/%E6%97%85%E4%BA%BA%E4%B8%8E%E8%8A%B1%E5%84%BF/</guid><description>
+<![CDATA[<h1>旅人と花</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <p>愛らしい旅人が、誰にも賞賛されない風景を通り過ぎた。彼女がもたらした異国の暖かい風は、干上がった畑を吹き抜け、木々の梢を撫で、湖面にきらめく波紋を描いた。</p>
+<p>果樹たちはこぞってこの美人に魅了され、急いで花を咲かせ実を結んだ。森の鳥たちは数少ない花枝を探し求め、花冠を編んで彼女の頭に載せた。</p>
+<p>旅人は花びらの舞い散る中を歩き、その厚意に逆らえず、いくつかの真っ赤な果実を摘んだ。ただ受け取るだけでは申し訳なく、ポケットの中の花の種をすべて取り出し、ひび割れた地面のあちこちに蒔いた。</p>
+<p>ただ荒れ果てた畑だけが、恥ずかしさと後悔に苛まれた――この愛らしい娘に捧げるものなど何があるだろうか？</p>
+<p>畑はありったけの力で花の種に早く育つよう促し、彼女に咲き誇る花々を見せたいと願った。</p>
+<p>しかし旅人はここに長く留まる運命ではない――確かにここは素晴らしい風景で、木々も鳥たちも親切だったが、ただ、家と呼ぶにはふさわしい場所ではなかったのだ。</p>
+<p>旅人が去ると、果樹も鳥たちも畑も、少し寂しさを感じた。</p>
+<p>畑の花々はまだ贈られることなく、おそらく次の旅人が訪れた時には美しい庭園が見られるだろう。</p>
+<p><strong>しかし誰もこれを悲しんではいなかった、</strong></p>
+<p><strong>春が訪れたのだから。</strong></p>
+
+        
+        <hr><p>この記事は2023-12-18に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-22です</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>著者: </strong> 孤筝</p>
+<p><strong>タイトル: </strong> 旅人と花</p>
+
+<p><strong>公開日: </strong> 2023-12-18</p>
+<p><strong>更新日: </strong> 2025-04-22</p>
+<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Poetry</category></item><item><title>春が来たから</title><link>https://www.guzhengsvt.cn/ja/post/poetry/%E5%9B%A0%E4%B8%BA%E6%98%A5%E5%A4%A9%E6%9D%A5%E8%BF%87/</link><pubDate>Wed, 13 Nov 2024 22:07:40 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/poetry/%E5%9B%A0%E4%B8%BA%E6%98%A5%E5%A4%A9%E6%9D%A5%E8%BF%87/</guid><description>
+<![CDATA[<h1>春が来たから</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <h3 id="この詩を私の人生のあのpolarisに捧ぐ">
+<a class="header-anchor" href="#%e3%81%93%e3%81%ae%e8%a9%a9%e3%82%92%e7%a7%81%e3%81%ae%e4%ba%ba%e7%94%9f%e3%81%ae%e3%81%82%e3%81%aepolaris%e3%81%ab%e6%8d%a7%e3%81%90"></a>
+――この詩を、私の人生のあのPolarisに捧ぐ
+</h3><p><img src="/ruri-media/remote/1787644976_11341077375030439227_hu_735b9b7abc545e6b.webp" srcset="/ruri-media/remote/1787644976_11341077375030439227_hu_dc71775b13c13d8f.webp 480w, /ruri-media/remote/1787644976_11341077375030439227_hu_862d2be183104465.webp 960w, /ruri-media/remote/1787644976_11341077375030439227_hu_735b9b7abc545e6b.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="1920" alt="IMG_4884.jpg" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1787644976_11341077375030439227.jpg" data-original-width="3024" data-original-height="4032">
+</p>
+<p><strong>ある可愛らしい旅人が、誰にも顧みられない風景を通り過ぎた。彼女は異国の暖かい風をもたらし、干上がった畑を吹き抜け、木々の梢を撫で、湖面にきらめく波紋を描いた。<br>
+果樹たちはこぞってこの美人に魅了され、急いで花を咲かせ実を結んだ。森の鳥たちは数少ない花枝を探し求め、花冠を編んで彼女の頭に載せた。<br>
+旅人は花びらの舞い散る中を歩き、厚意に甘えて真っ赤な実をいくつか摘んだ。そして一方的に受け取るだけでは申し訳なく思い、ポケットの中の花の種をすべて取り出し、ひび割れた地面のあちこちに蒔いた。<br>
+ただ荒れ果てた畑だけが、恥ずかしさと後ろめたさでいっぱいだった――この愛らしい娘に捧げるものは何もないのか？<br>
+彼はありったけの力で花の種に早く育つよう促し、畑に咲き誇る花々を彼女に見せたいと願った。<br>
+だが旅人はここに長く留まる運命になかった――この風景は確かに素晴らしく、木々も鳥たちも親切だったが、ここは家を構えるのに適した場所ではなかったのだ。<br>
+旅人が去ると、果樹も鳥たちも畑も名残惜しかった。<br>
+畑の花々はまだ贈られることなく、次の旅人が来た時には美しい庭園が見られるかもしれない。<br>
+けれど誰もこれを悲しんではいなかった、<br>
+春が来たからだ。</strong></p>
+<p><strong>冬が去り春が来て、秋が去り冬が来る。<br>
+果実は小さな果樹となり、ひな鳥は飛ぶことを覚えた。年輪は木の幹に巻き付き、夏の雨が羽をぴかぴかに洗った。<br>
+畑が心を込めて育てた庭では、最後の菊が花期を過ぎ、空っぽの茎が寒風に揺れていた。<br>
+この土地はもはや荒れ果ててはいない。過ぎ去ったいくつもの季節、旅人が蒔いた種は芽を出し、決められた花期に従って世界にその美しさを披露した。朝露を飲み、朝日を浴び、清風に舞い、月光に寄り添った。<br>
+春、畑はクチナシとサンザシで純白の花冠を作った。旅人の白いドレスのように美しかった。<br>
+夏、畑はサルスベリとムクゲで花籠を作ったが、ムクゲは朝咲いて夕方に散るので、旅人が急いで去っていくようだった。<br>
+秋、畑はキンモクセイとシマカンギクで花のベッドを作ろうとしたが、秋風が情趣を解さず何度もキンモクセイの香りを運び去った。<br>
+花々は使命を帯びて短い命を謳歌し、土の中で次の旅支度をした。<br>
+旅人は二度と戻ってこなかった。彼女は自分が無造作に蒔いた種がすでに庭園に成長したことを知らず、畑もまた彼の贈り物を捧げる機会を永遠に失った。<br>
+冬が去り春が来て、秋が去り冬が来る。<br>
+畑は雪を待ち望んだ。雪が降れば、地中の種に暖かい布団をかけてやれる。もし来年、旅人が再びこの桃源郷を訪れるなら、この庭園はあの愛らしい娘にふさわしいものになるだろう。<br>
+初冬の細雨の中、彼は静かに眠りにつき、10月の最後のタンポポが風に乗って旅立ち、旅人の頬に追いつきそうな夢を見た。<br>
+「花の種が冬を越せないんじゃないかと心配しないの？」木々と鳥たちが畑に尋ねた。今の畑はまた裸同然で何もなくなっていた。<br>
+「大丈夫、私はもう春を見たから。」<br>
+春が来たからだ。</strong></p>
+        
+        <hr><p>この記事は2024-11-13に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-22です</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>著者: </strong> 孤筝</p>
+<p><strong>タイトル: </strong> 春が来たから</p>
+
+<p><strong>公開日: </strong> 2024-11-13</p>
+<p><strong>更新日: </strong> 2025-04-22</p>
+<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Poetry</category></item><item><title>Hugoブログよく使う資料</title><link>https://www.guzhengsvt.cn/ja/post/othernotes/hugo%E5%8D%9A%E5%AE%A2%E5%B8%B8%E7%94%A8%E8%B5%84%E6%96%99/</link><pubDate>Tue, 15 Apr 2025 16:42:35 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/othernotes/hugo%E5%8D%9A%E5%AE%A2%E5%B8%B8%E7%94%A8%E8%B5%84%E6%96%99/</guid><description>
+<![CDATA[<h1>Hugoブログよく使う資料</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
         
           <h2 id="reimuテーマ-icon_font">
 <a class="header-anchor" href="#reimu%e3%83%86%e3%83%bc%e3%83%9e-icon_font"></a>
@@ -1118,112 +1218,12 @@ reimuテーマ icon_font
 </table>
 
         
-        <hr><p>この記事は2025-04-15に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-15です</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>この記事は2025-04-15に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-22です</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>著者: </strong> 孤筝</p>
 <p><strong>タイトル: </strong> Hugoブログよく使う資料</p>
 
 <p><strong>公開日: </strong> 2025-04-15</p>
-<p><strong>更新日: </strong> 2025-04-15</p>
+<p><strong>更新日: </strong> 2025-04-22</p>
 <p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>春が来たから</title><link>https://www.guzhengsvt.cn/ja/post/poetry/%E5%9B%A0%E4%B8%BA%E6%98%A5%E5%A4%A9%E6%9D%A5%E8%BF%87/</link><pubDate>Wed, 13 Nov 2024 22:07:40 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/poetry/%E5%9B%A0%E4%B8%BA%E6%98%A5%E5%A4%A9%E6%9D%A5%E8%BF%87/</guid><description>
-<![CDATA[<h1>春が来たから</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
-        
-          <h3 id="この詩を私の人生のあのpolarisに捧ぐ">
-<a class="header-anchor" href="#%e3%81%93%e3%81%ae%e8%a9%a9%e3%82%92%e7%a7%81%e3%81%ae%e4%ba%ba%e7%94%9f%e3%81%ae%e3%81%82%e3%81%aepolaris%e3%81%ab%e6%8d%a7%e3%81%90"></a>
-――この詩を、私の人生のあのPolarisに捧ぐ
-</h3><p><img src="/ruri-media/remote/1787644976_11341077375030439227_hu_735b9b7abc545e6b.webp" srcset="/ruri-media/remote/1787644976_11341077375030439227_hu_dc71775b13c13d8f.webp 480w, /ruri-media/remote/1787644976_11341077375030439227_hu_862d2be183104465.webp 960w, /ruri-media/remote/1787644976_11341077375030439227_hu_735b9b7abc545e6b.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="1920" alt="IMG_4884.jpg" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1787644976_11341077375030439227.jpg" data-original-width="3024" data-original-height="4032">
-</p>
-<p><strong>ある可愛らしい旅人が、誰にも顧みられない風景を通り過ぎた。彼女は異国の暖かい風をもたらし、干上がった畑を吹き抜け、木々の梢を撫で、湖面にきらめく波紋を描いた。<br>
-果樹たちはこぞってこの美人に魅了され、急いで花を咲かせ実を結んだ。森の鳥たちは数少ない花枝を探し求め、花冠を編んで彼女の頭に載せた。<br>
-旅人は花びらの舞い散る中を歩き、厚意に甘えて真っ赤な実をいくつか摘んだ。そして一方的に受け取るだけでは申し訳なく思い、ポケットの中の花の種をすべて取り出し、ひび割れた地面のあちこちに蒔いた。<br>
-ただ荒れ果てた畑だけが、恥ずかしさと後ろめたさでいっぱいだった――この愛らしい娘に捧げるものは何もないのか？<br>
-彼はありったけの力で花の種に早く育つよう促し、畑に咲き誇る花々を彼女に見せたいと願った。<br>
-だが旅人はここに長く留まる運命になかった――この風景は確かに素晴らしく、木々も鳥たちも親切だったが、ここは家を構えるのに適した場所ではなかったのだ。<br>
-旅人が去ると、果樹も鳥たちも畑も名残惜しかった。<br>
-畑の花々はまだ贈られることなく、次の旅人が来た時には美しい庭園が見られるかもしれない。<br>
-けれど誰もこれを悲しんではいなかった、<br>
-春が来たからだ。</strong></p>
-<p><strong>冬が去り春が来て、秋が去り冬が来る。<br>
-果実は小さな果樹となり、ひな鳥は飛ぶことを覚えた。年輪は木の幹に巻き付き、夏の雨が羽をぴかぴかに洗った。<br>
-畑が心を込めて育てた庭では、最後の菊が花期を過ぎ、空っぽの茎が寒風に揺れていた。<br>
-この土地はもはや荒れ果ててはいない。過ぎ去ったいくつもの季節、旅人が蒔いた種は芽を出し、決められた花期に従って世界にその美しさを披露した。朝露を飲み、朝日を浴び、清風に舞い、月光に寄り添った。<br>
-春、畑はクチナシとサンザシで純白の花冠を作った。旅人の白いドレスのように美しかった。<br>
-夏、畑はサルスベリとムクゲで花籠を作ったが、ムクゲは朝咲いて夕方に散るので、旅人が急いで去っていくようだった。<br>
-秋、畑はキンモクセイとシマカンギクで花のベッドを作ろうとしたが、秋風が情趣を解さず何度もキンモクセイの香りを運び去った。<br>
-花々は使命を帯びて短い命を謳歌し、土の中で次の旅支度をした。<br>
-旅人は二度と戻ってこなかった。彼女は自分が無造作に蒔いた種がすでに庭園に成長したことを知らず、畑もまた彼の贈り物を捧げる機会を永遠に失った。<br>
-冬が去り春が来て、秋が去り冬が来る。<br>
-畑は雪を待ち望んだ。雪が降れば、地中の種に暖かい布団をかけてやれる。もし来年、旅人が再びこの桃源郷を訪れるなら、この庭園はあの愛らしい娘にふさわしいものになるだろう。<br>
-初冬の細雨の中、彼は静かに眠りにつき、10月の最後のタンポポが風に乗って旅立ち、旅人の頬に追いつきそうな夢を見た。<br>
-「花の種が冬を越せないんじゃないかと心配しないの？」木々と鳥たちが畑に尋ねた。今の畑はまた裸同然で何もなくなっていた。<br>
-「大丈夫、私はもう春を見たから。」<br>
-春が来たからだ。</strong></p>
-        
-        <hr><p>この記事は2024-11-13に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2024-11-13です</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>著者: </strong> 孤筝</p>
-<p><strong>タイトル: </strong> 春が来たから</p>
-
-<p><strong>公開日: </strong> 2024-11-13</p>
-<p><strong>更新日: </strong> 2024-11-13</p>
-<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Poetry</category></item><item><title>旅人と花</title><link>https://www.guzhengsvt.cn/ja/post/poetry/%E6%97%85%E4%BA%BA%E4%B8%8E%E8%8A%B1%E5%84%BF/</link><pubDate>Mon, 18 Dec 2023 20:13:15 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/poetry/%E6%97%85%E4%BA%BA%E4%B8%8E%E8%8A%B1%E5%84%BF/</guid><description>
-<![CDATA[<h1>旅人と花</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
-        
-          <p>愛らしい旅人が、誰にも賞賛されない風景を通り過ぎた。彼女がもたらした異国の暖かい風は、干上がった畑を吹き抜け、木々の梢を撫で、湖面にきらめく波紋を描いた。</p>
-<p>果樹たちはこぞってこの美人に魅了され、急いで花を咲かせ実を結んだ。森の鳥たちは数少ない花枝を探し求め、花冠を編んで彼女の頭に載せた。</p>
-<p>旅人は花びらの舞い散る中を歩き、その厚意に逆らえず、いくつかの真っ赤な果実を摘んだ。ただ受け取るだけでは申し訳なく、ポケットの中の花の種をすべて取り出し、ひび割れた地面のあちこちに蒔いた。</p>
-<p>ただ荒れ果てた畑だけが、恥ずかしさと後悔に苛まれた――この愛らしい娘に捧げるものなど何があるだろうか？</p>
-<p>畑はありったけの力で花の種に早く育つよう促し、彼女に咲き誇る花々を見せたいと願った。</p>
-<p>しかし旅人はここに長く留まる運命ではない――確かにここは素晴らしい風景で、木々も鳥たちも親切だったが、ただ、家と呼ぶにはふさわしい場所ではなかったのだ。</p>
-<p>旅人が去ると、果樹も鳥たちも畑も、少し寂しさを感じた。</p>
-<p>畑の花々はまだ贈られることなく、おそらく次の旅人が訪れた時には美しい庭園が見られるだろう。</p>
-<p><strong>しかし誰もこれを悲しんではいなかった、</strong></p>
-<p><strong>春が訪れたのだから。</strong></p>
-
-        
-        <hr><p>この記事は2023-12-18に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2023-12-18です</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>著者: </strong> 孤筝</p>
-<p><strong>タイトル: </strong> 旅人と花</p>
-
-<p><strong>公開日: </strong> 2023-12-18</p>
-<p><strong>更新日: </strong> 2023-12-18</p>
-<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Poetry</category></item><item><title>独立と相互独立</title><link>https://www.guzhengsvt.cn/ja/post/thoughts/%E7%8B%AC%E7%AB%8B%E4%B8%8E%E7%9B%B8%E4%BA%92%E7%8B%AC%E7%AB%8B/</link><pubDate>Fri, 15 Dec 2023 00:21:04 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/thoughts/%E7%8B%AC%E7%AB%8B%E4%B8%8E%E7%9B%B8%E4%BA%92%E7%8B%AC%E7%AB%8B/</guid><description>
-<![CDATA[<h1>独立と相互独立</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
-        
-          <h2 id="間違ったことをした時まだ取り返しがつかないとは思っていなかった">
-<a class="header-anchor" href="#%e9%96%93%e9%81%95%e3%81%a3%e3%81%9f%e3%81%93%e3%81%a8%e3%82%92%e3%81%97%e3%81%9f%e6%99%82%e3%81%be%e3%81%a0%e5%8f%96%e3%82%8a%e8%bf%94%e3%81%97%e3%81%8c%e3%81%a4%e3%81%8b%e3%81%aa%e3%81%84%e3%81%a8%e3%81%af%e6%80%9d%e3%81%a3%e3%81%a6%e3%81%84%e3%81%aa%e3%81%8b%e3%81%a3%e3%81%9f"></a>
-間違ったことをした時、まだ取り返しがつかないとは思っていなかった。
-</h2><p>18年間の放浪が教えてくれたのは、後悔する価値のあるものなど何もないということだ。良い結果でも悪い結果でも、全ては成長の過程で必ず通る道に過ぎない。言い換えれば、それは<strong>運命</strong>であり、「そうあるべきもの」なのだ。</p>
-<p>本当に取り返しがつかず、どうしても諦められない過ちを犯すまでは、独立心という誇りは短い麻酔薬に過ぎなかった。その唯一の効能は、ふと振り返った時に痛みを倍増させることだった。</p>
-<h2 id="この棘を抜こうとすればするほど深く刺さっていく">
-<a class="header-anchor" href="#%e3%81%93%e3%81%ae%e6%a3%98%e3%82%92%e6%8a%9c%e3%81%93%e3%81%86%e3%81%a8%e3%81%99%e3%82%8c%e3%81%b0%e3%81%99%e3%82%8b%e3%81%bb%e3%81%a9%e6%b7%b1%e3%81%8f%e5%88%ba%e3%81%95%e3%81%a3%e3%81%a6%e3%81%84%e3%81%8f"></a>
-この棘を抜こうとすればするほど、深く刺さっていく。
-</h2><p>因果関係を検討すればするほど、後悔と妄想が私の脳をますます占領していく。若い頃の頑固さは次々と敗退し、弱さの門を大きく開く――やはり後悔しないことなどないのだ、ただ痛いところを突かれていないだけだった。この唯一無二を打ち砕いて、彼が何で代用するか見てやろう！</p>
-<p>「あの時……すればよかった」――時が経つにつれ、こんな美しい妄想さえも跡形もなく消え、空虚な後悔だけが空虚な記憶を埋め尽くす。まるで廃墟の灯台が一度も光を導かなかったように。</p>
-<h2 id="今さら後悔したところで何の意味があるだろう">
-<a class="header-anchor" href="#%e4%bb%8a%e3%81%95%e3%82%89%e5%be%8c%e6%82%94%e3%81%97%e3%81%9f%e3%81%a8%e3%81%93%e3%82%8d%e3%81%a7%e4%bd%95%e3%81%ae%e6%84%8f%e5%91%b3%e3%81%8c%e3%81%82%e3%82%8b%e3%81%a0%e3%82%8d%e3%81%86"></a>
-今さら後悔したところで、何の意味があるだろう？
-</h2><p>時間は逆転せず、取り返しがつかないものはどうしようもない。私にできるのは自分を騙し、この棘を**「成長過程で必ず通る挫折の一つ」**と位置付けることだけだ。</p>
-<blockquote>
-<p>独立とは、体に刺さった棘に慣れることに過ぎない――眼鏡をかけていると、そのうち異物感がなくなるのと同じように。<br>
-孤筝</p>
-</blockquote>
-<p>時の流れの向こう側から振り返り、心の底から全ての出来事に正誤はなく必然の結果だと信じ、後悔も妄想もない。</p>
-<p>そして独立は必ず相互に独立しているから、</p>
-$$Pr(A∩B)=Pr(A)×Pr(B)$$<p>おそらく相手も笑いながらこの話をできるようになったのだろう。</p>
-<p><strong>ただ、たまに思うことがある。足跡で汚されていないもう一つの道には、どんな風景が広がっていたのだろうかと。</strong></p>
-
-        
-        <hr><p>この記事は2023-12-15に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2023-12-15です</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>著者: </strong> 孤筝</p>
-<p><strong>タイトル: </strong> 独立と相互独立</p>
-
-<p><strong>公開日: </strong> 2023-12-15</p>
-<p><strong>更新日: </strong> 2023-12-15</p>
-<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item></channel></rss>
+]]></description><category>OtherNotes</category></item></channel></rss>

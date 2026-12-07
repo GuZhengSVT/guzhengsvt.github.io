@@ -1,5 +1,128 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Web on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/ja/tags/web/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>ja</language><managingEditor>lvbowen040427@163.com (孤筝)</managingEditor><webMaster>lvbowen040427@163.com (孤筝)</webMaster><copyright>本ブログのすべての文書は、特に指定されていない限り、BY-NC-SAライセンスに従っています。引用の際は出典を明記してください！</copyright><lastBuildDate>Sat, 19 Apr 2025 16:56:24 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/ja/tags/web/index.xml" rel="self" type="application/rss+xml"/><item><title>TypechoコメントをWalineにインポート</title><link>https://www.guzhengsvt.cn/ja/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</link><pubDate>Sat, 19 Apr 2025 16:56:24 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</guid><description>
-<![CDATA[<h1>TypechoコメントをWalineにインポート</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Web on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/ja/tags/web/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>ja</language><managingEditor>guzhengsvt@gmail.com (孤筝)</managingEditor><webMaster>guzhengsvt@gmail.com (孤筝)</webMaster><copyright>本ブログのすべての文書は、特に指定されていない限り、BY-NC-SAライセンスに従っています。引用の際は出典を明記してください！</copyright><lastBuildDate>Tue, 22 Apr 2025 13:29:46 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/ja/tags/web/index.xml" rel="self" type="application/rss+xml"/><item><title>ブログ構築のまとめ（Hexo+Github版）</title><link>https://www.guzhengsvt.cn/ja/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</link><pubDate>Sat, 10 Sep 2022 09:30:52 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</guid><description>
+<![CDATA[<h1>ブログ構築のまとめ（Hexo+Github版）</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <p><strong>初期のサイト構築記録、現在は無効、記念として残す</strong></p>
+<p><a href="https://guzhengsvt.github.io">https://guzhengsvt.github.io</a></p>
+<p>GitHub+Hexoを基盤に構築した個人ブログ、現在主要機能の施工は完了。</p>
+<p>二日間のハードな作業を経て、遂に二年間の夢を実現しました——自分だけの個人サイト（ブログ）を作ることです。この皆が同じことを言い、騒がしい時代において、これはインターネット上の一片の自分だけの土地と言えるでしょう。</p>
+<p>Blogを作る計画は、二年前にネットサーフィンをしてリソースを探している時に、多くの先輩方が作った美しいブログを見て芽生えました。初期段階では基本的に暗中模索で、何も分からず、英語も苦手で、ドメインやサーバーを買うお金もありませんでした。高校三年生の時は学業のため一年間中断し、阿里雲で買ったドメインも期限切れになりました。</p>
+<p>この道のりで助けてくれた人々/プラットフォーム/企業/コミュニティに感謝します。</p>
+<p>以下は謝辞リスト（順不同）：</p>
+<p>特に中国科学技術大学の先輩が、マルチ端末環境下でGit Bushのみが安定して動作する問題を解決してくれたことに感謝；</p>
+<p>GitHubが提供するオープンソースプラットフォームに感謝；</p>
+<p>GitHubと三丰雲が提供する無料サーバーに感謝；</p>
+<p>Fuukei SakurairoとNexTが提供するテーマサポートに感謝；</p>
+<p>mukesが提供するGitインストールチュートリアル（https://blog.csdn.net/mukes）に感謝；</p>
+<p>何欣が提供するHexo環境構築チュートリアル（https://www.simon96.online/）に感謝；</p>
+<p>蜗牛非牛が提供するNextテーマ美化方法（https://blog.csdn.net/qq_34003239?type=blog）に感謝；</p>
+<p>siriyangが提供するGit学習ノート（https://blog.siriyang.cn/）に感謝；</p>
+<p>ookamiAntDが提供するHexo+Github+Codingを基盤にした個人ブログ構築基礎チュートリアル（https://yangbingdong.com/）に感謝；</p>
+<p>reuixiyが提供するHexo + NexT + GitHub Pages超深度最適化チュートリアル（https://io-oi.me/）に感謝。</p>
+<p>一部の参考資料は既に作者が見つからなかったり、作者のブログが様々な理由で閉鎖されていたりして、全てを列挙することができず、申し訳ありません。</p>
+<p>皆さん、私のblogをブックマークし、宣伝してください。今後不定期に以下の内容を含むがこれに限らない更新を行います：</p>
+<p>Blogの機能改善</p>
+<p>個人的なつぶやき/発作</p>
+<p>様々なまじめな・まじめじゃない学習資料</p>
+<p>技術的な攻略</p>
+<p>以前書いた詩や文章</p>
+<p>最後に、皆さん中秋節おめでとうございます、先生方とこれから先生になる学生の皆さん教師節おめでとうございます。</p>
+<p>以上</p>
+<p>2022年9月10日土曜日</p>
+        
+        <hr><p>この記事は2022-09-10に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-22です</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>著者: </strong> 孤筝</p>
+<p><strong>タイトル: </strong> ブログ構築のまとめ（Hexo&#43;Github版）</p>
+
+<p><strong>公開日: </strong> 2022-09-10</p>
+<p><strong>更新日: </strong> 2025-04-22</p>
+<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>新しいドメインの追加</title><link>https://www.guzhengsvt.cn/ja/post/thoughts/%E6%96%B0%E5%A2%9E%E5%9F%9F%E5%90%8D/</link><pubDate>Sat, 25 Nov 2023 18:59:05 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/thoughts/%E6%96%B0%E5%A2%9E%E5%9F%9F%E5%90%8D/</guid><description>
+<![CDATA[<h1>新しいドメインの追加</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <p>阿里雲で新しいドメインguzhengsvt.cnを購入しました</p>
+<p>（クーポン利用で初年29元、更新年39元）。
+もともとは微信小程序の一時的な開発用に購入しましたが、結局使わなかったので、自分のブログに解析するしかありませんでした。</p>
+<p>マルチドメインSSL証明書が高すぎるため、<a href="https://www.mfpad.com/">米発</a>のドメインリダイレクトサービスを利用して、guzhengsvt.cnドメインをguzhengsvt.topにリダイレクトしています。</p>
+<p>手元には阿里雲で発行されたtopドメインのSSL証明書があり、24年8月に期限切れとなります。しかし今年11月14日に阿里雲が無料SSL証明書のポリシーを変更し、単一ドメインのSSL証明書は最大3ヶ月分しか申請できなくなりました。新しく購入したcnドメインの証明書は頻繁に更新が必要です（現時点では使っていませんが）。</p>
+<p>ドメイン解析とSSL証明書の申請・設定手順を復習しました。<a href="https://www.vpsor.cn/">硅雲</a>のSSL証明書設定の便利さには感謝しています。
+<del>阿里雲のSSL証明書申請サービスも褒めようと思いましたが、まあ&hellip;</del></p>
+        
+        <hr><p>この記事は2023-11-25に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-22です</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>著者: </strong> 孤筝</p>
+<p><strong>タイトル: </strong> 新しいドメインの追加</p>
+
+<p><strong>公開日: </strong> 2023-11-25</p>
+<p><strong>更新日: </strong> 2025-04-22</p>
+<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>Hello World</title><link>https://www.guzhengsvt.cn/ja/post/thoughts/hello-world/</link><pubDate>Sun, 13 Apr 2025 11:00:00 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/thoughts/hello-world/</guid><description>
+<![CDATA[<h1>Hello World</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <h2 id="20250413">
+<a class="header-anchor" href="#20250413"></a>
+2025.04.13
+</h2><p>二日間かけてようやくHugoブログを構築しました。テーマは<a href="https://github.com/D-Sketon/hexo-theme-reimu">reimu</a>を使用しています。</p>
+<p>以前の<a href="https://guzhengsvt.top/">Typechoブログ</a>のレスポンス速度に満足できず、再度ブログの移行を計画しています。（Typechoは既に軽量ですが、貧弱なクラウドサーバーと帯域幅がアクセスと記事の読み込み速度を大きく制限しています。）</p>
+<p>動的サイトを諦めた後、静的サイトジェネレーターとしてHexo、Hugo、Jekyllなどを検討しました。Hugoを選んだ理由は、そのスローガン <em><strong>The world&rsquo;s fastest framework for building websites</strong></em> にあります。</p>
+<p>この期間を使って、古いブログのコンテンツを少しずつこちらに移行していきます。TypechoからHugoへの移行方法をいくつか調べましたが、ほとんどが古くて使えませんでした（TypechoとPHPが古すぎるのも移行の理由です）。結局、記事をエクスポートし、編集してHugoにインポートするという地道な方法を取ることにしました。</p>
+<p>コメントやつぶやき機能も再現する必要があり、Hugoでは外部のコメントシステムを導入する必要があります。</p>
+<p>さらに、画像の読み込み速度を向上させるために、画像ホスティングサービスを用意し、過去記事の画像リンクを置き換える作業も必要です。</p>
+<p>古いブログに不可逆な影響を与えないように、Hugoは現在GitHub Pagesでホストしています。GitHubは中国国内でのアクセスが不安定なので、コンテンツの移行が完全に終わり、構築が完了したら自分のクラウド仮想ホストにコピーする予定です。</p>
+<p>なんてたくさんの作業があるんだろう、まったく</p>
+<h2 id="テスト">
+<a class="header-anchor" href="#%e3%83%86%e3%82%b9%e3%83%88"></a>
+テスト
+</h2><p>新しいブログのテストです。</p>
+<p>markdown</p>
+<h2 id="セカンドレベル見出し">
+<a class="header-anchor" href="#%e3%82%bb%e3%82%ab%e3%83%b3%e3%83%89%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
+セカンドレベル見出し
+</h2><h3 id="サードレベル見出し">
+<a class="header-anchor" href="#%e3%82%b5%e3%83%bc%e3%83%89%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
+サードレベル見出し
+</h3><h4 id="フォースレベル見出し">
+<a class="header-anchor" href="#%e3%83%95%e3%82%a9%e3%83%bc%e3%82%b9%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
+フォースレベル見出し
+</h4><h5 id="フィフスレベル見出し">
+<a class="header-anchor" href="#%e3%83%95%e3%82%a3%e3%83%95%e3%82%b9%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
+フィフスレベル見出し
+</h5><h6 id="シックスレベル見出し">
+<a class="header-anchor" href="#%e3%82%b7%e3%83%83%e3%82%af%e3%82%b9%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
+シックスレベル見出し
+</h6><ol>
+<li>
+<p>リスト項目</p>
+</li>
+<li>
+<p>リスト項目</p>
+</li>
+</ol>
+<ul>
+<li>リスト項目</li>
+</ul>
+<p><del>取り消し線</del></p>
+<p><strong>太字</strong></p>
+<p><em>斜体</em></p>
+<p>KaTexテスト</p>
+<p>$\frac{1}{2}$</p>
+$$
+\frac{520}{1314}
+$$<p>コードテスト</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="s2">&#34;hello world&#34;</span><span class="p">)</span>
+</span></span></code></pre></div><p>アイコン: <!-- raw HTML omitted --><!-- raw HTML omitted --> コーヒー一杯</p>
+
+        
+        <hr><p>この記事は2025-04-13に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-22です</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>著者: </strong> 孤筝</p>
+<p><strong>タイトル: </strong> Hello World</p>
+
+<p><strong>公開日: </strong> 2025-04-13</p>
+<p><strong>更新日: </strong> 2025-04-22</p>
+<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>TypechoコメントをWalineにインポート</title><link>https://www.guzhengsvt.cn/ja/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</link><pubDate>Sat, 19 Apr 2025 16:56:24 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</guid><description>
+<![CDATA[<h1>TypechoコメントをWalineにインポート</h1><p>著者: 孤筝(guzhengsvt@gmail.com)</p>
         
           <p>数日前、ブログの記事をTypechoからHugoに移行しましたが、Front Matterのパラメータ設定や画像リンクの再設定だけでかなりの手間がかかりました。<br>
 ブログの価値は、まず記事そのものにあり、次にコメントです。コメントはブログがインターネットと現実世界に与えた影響を証明し、人と人との交流を記録しています。私的な言い方をすれば、世界中からのコメントは大切な思い出であり、「私」を構成する一部です。<br>
@@ -167,135 +290,12 @@ LeanCloudへのインポート
 <p>そして、親愛なる読者であるあなたは、私に価値を与えてくれる存在です。</p>
 <p>時間があれば、ぜひコメントをください～筆者は本当に長く喜びます（善意のコメントであれば）。</p>
         
-        <hr><p>この記事は2025-04-19に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-19です</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>この記事は2025-04-19に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-22です</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>著者: </strong> 孤筝</p>
 <p><strong>タイトル: </strong> TypechoコメントをWalineにインポート</p>
 
 <p><strong>公開日: </strong> 2025-04-19</p>
-<p><strong>更新日: </strong> 2025-04-19</p>
+<p><strong>更新日: </strong> 2025-04-22</p>
 <p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>Hello World</title><link>https://www.guzhengsvt.cn/ja/post/thoughts/hello-world/</link><pubDate>Sun, 13 Apr 2025 11:00:00 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/thoughts/hello-world/</guid><description>
-<![CDATA[<h1>Hello World</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
-        
-          <h2 id="20250413">
-<a class="header-anchor" href="#20250413"></a>
-2025.04.13
-</h2><p>二日間かけてようやくHugoブログを構築しました。テーマは<a href="https://github.com/D-Sketon/hexo-theme-reimu">reimu</a>を使用しています。</p>
-<p>以前の<a href="https://guzhengsvt.top/">Typechoブログ</a>のレスポンス速度に満足できず、再度ブログの移行を計画しています。（Typechoは既に軽量ですが、貧弱なクラウドサーバーと帯域幅がアクセスと記事の読み込み速度を大きく制限しています。）</p>
-<p>動的サイトを諦めた後、静的サイトジェネレーターとしてHexo、Hugo、Jekyllなどを検討しました。Hugoを選んだ理由は、そのスローガン <em><strong>The world&rsquo;s fastest framework for building websites</strong></em> にあります。</p>
-<p>この期間を使って、古いブログのコンテンツを少しずつこちらに移行していきます。TypechoからHugoへの移行方法をいくつか調べましたが、ほとんどが古くて使えませんでした（TypechoとPHPが古すぎるのも移行の理由です）。結局、記事をエクスポートし、編集してHugoにインポートするという地道な方法を取ることにしました。</p>
-<p>コメントやつぶやき機能も再現する必要があり、Hugoでは外部のコメントシステムを導入する必要があります。</p>
-<p>さらに、画像の読み込み速度を向上させるために、画像ホスティングサービスを用意し、過去記事の画像リンクを置き換える作業も必要です。</p>
-<p>古いブログに不可逆な影響を与えないように、Hugoは現在GitHub Pagesでホストしています。GitHubは中国国内でのアクセスが不安定なので、コンテンツの移行が完全に終わり、構築が完了したら自分のクラウド仮想ホストにコピーする予定です。</p>
-<p>なんてたくさんの作業があるんだろう、まったく</p>
-<h2 id="テスト">
-<a class="header-anchor" href="#%e3%83%86%e3%82%b9%e3%83%88"></a>
-テスト
-</h2><p>新しいブログのテストです。</p>
-<p>markdown</p>
-<h2 id="セカンドレベル見出し">
-<a class="header-anchor" href="#%e3%82%bb%e3%82%ab%e3%83%b3%e3%83%89%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
-セカンドレベル見出し
-</h2><h3 id="サードレベル見出し">
-<a class="header-anchor" href="#%e3%82%b5%e3%83%bc%e3%83%89%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
-サードレベル見出し
-</h3><h4 id="フォースレベル見出し">
-<a class="header-anchor" href="#%e3%83%95%e3%82%a9%e3%83%bc%e3%82%b9%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
-フォースレベル見出し
-</h4><h5 id="フィフスレベル見出し">
-<a class="header-anchor" href="#%e3%83%95%e3%82%a3%e3%83%95%e3%82%b9%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
-フィフスレベル見出し
-</h5><h6 id="シックスレベル見出し">
-<a class="header-anchor" href="#%e3%82%b7%e3%83%83%e3%82%af%e3%82%b9%e3%83%ac%e3%83%99%e3%83%ab%e8%a6%8b%e5%87%ba%e3%81%97"></a>
-シックスレベル見出し
-</h6><ol>
-<li>
-<p>リスト項目</p>
-</li>
-<li>
-<p>リスト項目</p>
-</li>
-</ol>
-<ul>
-<li>リスト項目</li>
-</ul>
-<p><del>取り消し線</del></p>
-<p><strong>太字</strong></p>
-<p><em>斜体</em></p>
-<p>KaTexテスト</p>
-<p>$\frac{1}{2}$</p>
-$$
-\frac{520}{1314}
-$$<p>コードテスト</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="s2">&#34;hello world&#34;</span><span class="p">)</span>
-</span></span></code></pre></div><p>アイコン: <!-- raw HTML omitted --><!-- raw HTML omitted --> コーヒー一杯</p>
-
-        
-        <hr><p>この記事は2025-04-13に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2025-04-13です</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>著者: </strong> 孤筝</p>
-<p><strong>タイトル: </strong> Hello World</p>
-
-<p><strong>公開日: </strong> 2025-04-13</p>
-<p><strong>更新日: </strong> 2025-04-13</p>
-<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item><item><title>新しいドメインの追加</title><link>https://www.guzhengsvt.cn/ja/post/thoughts/%E6%96%B0%E5%A2%9E%E5%9F%9F%E5%90%8D/</link><pubDate>Sat, 25 Nov 2023 18:59:05 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/thoughts/%E6%96%B0%E5%A2%9E%E5%9F%9F%E5%90%8D/</guid><description>
-<![CDATA[<h1>新しいドメインの追加</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
-        
-          <p>阿里雲で新しいドメインguzhengsvt.cnを購入しました</p>
-<p>（クーポン利用で初年29元、更新年39元）。
-もともとは微信小程序の一時的な開発用に購入しましたが、結局使わなかったので、自分のブログに解析するしかありませんでした。</p>
-<p>マルチドメインSSL証明書が高すぎるため、<a href="https://www.mfpad.com/">米発</a>のドメインリダイレクトサービスを利用して、guzhengsvt.cnドメインをguzhengsvt.topにリダイレクトしています。</p>
-<p>手元には阿里雲で発行されたtopドメインのSSL証明書があり、24年8月に期限切れとなります。しかし今年11月14日に阿里雲が無料SSL証明書のポリシーを変更し、単一ドメインのSSL証明書は最大3ヶ月分しか申請できなくなりました。新しく購入したcnドメインの証明書は頻繁に更新が必要です（現時点では使っていませんが）。</p>
-<p>ドメイン解析とSSL証明書の申請・設定手順を復習しました。<a href="https://www.vpsor.cn/">硅雲</a>のSSL証明書設定の便利さには感謝しています。
-<del>阿里雲のSSL証明書申請サービスも褒めようと思いましたが、まあ&hellip;</del></p>
-        
-        <hr><p>この記事は2023-11-25に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2023-11-25です</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>著者: </strong> 孤筝</p>
-<p><strong>タイトル: </strong> 新しいドメインの追加</p>
-
-<p><strong>公開日: </strong> 2023-11-25</p>
-<p><strong>更新日: </strong> 2023-11-25</p>
-<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item><item><title>ブログ構築のまとめ（Hexo+Github版）</title><link>https://www.guzhengsvt.cn/ja/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</link><pubDate>Sat, 10 Sep 2022 09:30:52 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/ja/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</guid><description>
-<![CDATA[<h1>ブログ構築のまとめ（Hexo+Github版）</h1><p>著者: 孤筝(lvbowen040427@163.com)</p>
-        
-          <p><strong>初期のサイト構築記録、現在は無効、記念として残す</strong></p>
-<p><a href="https://guzhengsvt.github.io">https://guzhengsvt.github.io</a></p>
-<p>GitHub+Hexoを基盤に構築した個人ブログ、現在主要機能の施工は完了。</p>
-<p>二日間のハードな作業を経て、遂に二年間の夢を実現しました——自分だけの個人サイト（ブログ）を作ることです。この皆が同じことを言い、騒がしい時代において、これはインターネット上の一片の自分だけの土地と言えるでしょう。</p>
-<p>Blogを作る計画は、二年前にネットサーフィンをしてリソースを探している時に、多くの先輩方が作った美しいブログを見て芽生えました。初期段階では基本的に暗中模索で、何も分からず、英語も苦手で、ドメインやサーバーを買うお金もありませんでした。高校三年生の時は学業のため一年間中断し、阿里雲で買ったドメインも期限切れになりました。</p>
-<p>この道のりで助けてくれた人々/プラットフォーム/企業/コミュニティに感謝します。</p>
-<p>以下は謝辞リスト（順不同）：</p>
-<p>特に中国科学技術大学の先輩が、マルチ端末環境下でGit Bushのみが安定して動作する問題を解決してくれたことに感謝；</p>
-<p>GitHubが提供するオープンソースプラットフォームに感謝；</p>
-<p>GitHubと三丰雲が提供する無料サーバーに感謝；</p>
-<p>Fuukei SakurairoとNexTが提供するテーマサポートに感謝；</p>
-<p>mukesが提供するGitインストールチュートリアル（https://blog.csdn.net/mukes）に感謝；</p>
-<p>何欣が提供するHexo環境構築チュートリアル（https://www.simon96.online/）に感謝；</p>
-<p>蜗牛非牛が提供するNextテーマ美化方法（https://blog.csdn.net/qq_34003239?type=blog）に感謝；</p>
-<p>siriyangが提供するGit学習ノート（https://blog.siriyang.cn/）に感謝；</p>
-<p>ookamiAntDが提供するHexo+Github+Codingを基盤にした個人ブログ構築基礎チュートリアル（https://yangbingdong.com/）に感謝；</p>
-<p>reuixiyが提供するHexo + NexT + GitHub Pages超深度最適化チュートリアル（https://io-oi.me/）に感謝。</p>
-<p>一部の参考資料は既に作者が見つからなかったり、作者のブログが様々な理由で閉鎖されていたりして、全てを列挙することができず、申し訳ありません。</p>
-<p>皆さん、私のblogをブックマークし、宣伝してください。今後不定期に以下の内容を含むがこれに限らない更新を行います：</p>
-<p>Blogの機能改善</p>
-<p>個人的なつぶやき/発作</p>
-<p>様々なまじめな・まじめじゃない学習資料</p>
-<p>技術的な攻略</p>
-<p>以前書いた詩や文章</p>
-<p>最後に、皆さん中秋節おめでとうございます、先生方とこれから先生になる学生の皆さん教師節おめでとうございます。</p>
-<p>以上</p>
-<p>2022年9月10日土曜日</p>
-        
-        <hr><p>この記事は2022-09-10に<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>で公開され、最終更新日は2022-09-10です</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>著者: </strong> 孤筝</p>
-<p><strong>タイトル: </strong> ブログ構築のまとめ（Hexo&#43;Github版）</p>
-
-<p><strong>公開日: </strong> 2022-09-10</p>
-<p><strong>更新日: </strong> 2022-09-10</p>
-<p><strong>ライセンス: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item></channel></rss>
+]]></description><category>OtherNotes</category></item></channel></rss>

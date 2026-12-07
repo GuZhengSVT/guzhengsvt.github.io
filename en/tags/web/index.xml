@@ -1,5 +1,124 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Web on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/en/tags/web/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>en</language><managingEditor>lvbowen040427@163.com (孤筝)</managingEditor><webMaster>lvbowen040427@163.com (孤筝)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Sat, 19 Apr 2025 16:56:24 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/en/tags/web/index.xml" rel="self" type="application/rss+xml"/><item><title>Typecho Comments Import to Waline</title><link>https://www.guzhengsvt.cn/en/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</link><pubDate>Sat, 19 Apr 2025 16:56:24 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</guid><description>
-<![CDATA[<h1>Typecho Comments Import to Waline</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Web on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/en/tags/web/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>en</language><managingEditor>guzhengsvt@gmail.com (孤筝)</managingEditor><webMaster>guzhengsvt@gmail.com (孤筝)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Mon, 21 Apr 2025 12:09:07 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/en/tags/web/index.xml" rel="self" type="application/rss+xml"/><item><title>Blog Setup Summary (Hexo + GitHub Version)</title><link>https://www.guzhengsvt.cn/en/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</link><pubDate>Sat, 10 Sep 2022 09:30:52 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</guid><description>
+<![CDATA[<h1>Blog Setup Summary (Hexo + GitHub Version)</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <p><strong>Early Website Record (Inactive, Preserved for Commemoration)</strong></p>
+<p><a href="https://guzhengsvt.github.io">https://guzhengsvt.github.io</a></p>
+<p>A personal blog built with GitHub+Hexo. The main functionalities have been completed.</p>
+<p>After two days of intense work, I’ve finally realized a two-year dream—creating my own personal website (blog). In this noisy era of conformity and silence, this serves as a small piece of internet territory I can call my own.</p>
+<p>The idea of building a blog originated two years ago when I stumbled upon beautifully crafted blogs by experts while surfing the web for resources. In the early stages, I was groping in the dark—knowing nothing, with poor English skills, and no money to buy a domain or server. Due to academic pressures in my senior year of high school, the project was paused for a year, and the domain I bought on Alibaba Cloud even expired.</p>
+<p>I’m grateful to all the individuals, platforms, companies, and communities who helped me along the way.</p>
+<p>Here’s the acknowledgments list (in no particular order):</p>
+<p>Special thanks to the expert from USTC for helping me troubleshoot the issue where only Git Bash could reliably control operations across multiple terminals;</p>
+<p>Thanks to GitHub for providing an open-source platform;</p>
+<p>Thanks to GitHub and Sanfengyun for offering free servers;</p>
+<p>Thanks to Fuukei Sakurairo and NexT for theme support;</p>
+<p>Thanks to mukes for the Git installation tutorial (<a href="https://blog.csdn.net/mukes%29;">https://blog.csdn.net/mukes);</a></p>
+<p>Thanks to He Xin for the Hexo environment setup guide (<a href="https://www.simon96.online/%29;">https://www.simon96.online/);</a></p>
+<p>Thanks to Snail Not Ox for the NexT theme beautification methods (<a href="https://blog.csdn.net/qq_34003239?type=blog%29;">https://blog.csdn.net/qq_34003239?type=blog);</a></p>
+<p>Thanks to siriyang for the Git study notes (<a href="https://blog.siriyang.cn/%29;">https://blog.siriyang.cn/);</a></p>
+<p>Thanks to ookamiAntD for the foundational tutorial on building a personal blog with Hexo+Github+Coding (<a href="https://yangbingdong.com/%29;">https://yangbingdong.com/);</a></p>
+<p>Thanks to reuixiy for the in-depth optimization guide for Hexo + NexT + GitHub Pages (<a href="https://io-oi.me/">https://io-oi.me/</a>).</p>
+<p>Some references could no longer be traced to their authors, or the authors’ blogs were closed for various reasons. I apologize for not listing them all.</p>
+<p>Feel free to bookmark and share my blog. I’ll update it periodically with content including but not limited to:</p>
+<p>Improvements to the blog’s functionalities</p>
+<p>Personal musings/rants</p>
+<p>All kinds of serious and not-so-serious learning materials</p>
+<p>Technical guides</p>
+<p>Poems and articles I’ve written in the past</p>
+<p>Lastly, happy Mid-Autumn Festival to everyone, and happy Teachers’ Day to all educators and those who aspire to become teachers.</p>
+<p>That’s all.</p>
+<p>Saturday, September 10, 2022</p>
+        
+        <hr><p>Published on 2022-09-10 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>Author: </strong> 孤筝</p>
+<p><strong>Title: </strong> Blog Setup Summary (Hexo &#43; GitHub Version)</p>
+
+<p><strong>Published: </strong> 2022-09-10</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
+<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>New Domain</title><link>https://www.guzhengsvt.cn/en/post/thoughts/%E6%96%B0%E5%A2%9E%E5%9F%9F%E5%90%8D/</link><pubDate>Sat, 25 Nov 2023 18:59:05 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/thoughts/%E6%96%B0%E5%A2%9E%E5%9F%9F%E5%90%8D/</guid><description>
+<![CDATA[<h1>New Domain</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <p>I purchased a new domain, guzhengsvt.cn, on Alibaba Cloud.</p>
+<p>(Used a coupon for 29￥ the first year, with a renewal fee of 39￥ annually).</p>
+<p>Originally, I intended to use it temporarily for WeChat Mini Program development, but it wasn&rsquo;t needed, so I ended up pointing it to my blog instead.</p>
+<p>Since multi-domain SSL certificates are too expensive, I used the <a href="https://www.mfpad.com/">MiFa</a> domain redirection service to redirect guzhengsvt.cn to guzhengsvt.top.</p>
+<p>I already had an Alibaba Cloud-signed SSL certificate for the .top domain, expiring in August 2024. However, on November 14 this year, Alibaba Cloud updated its free SSL certificate policy—now allowing only single-domain SSL certificates with a maximum validity of 3 months per application. This means I’d have to frequently renew the certificate for the newly purchased .cn domain (though I don’t really need it right now anyway).</p>
+<p>I reviewed the steps for domain resolution and SSL certificate application/configuration, and I must thank <a href="https://www.vpsor.cn/">VPSor</a> for how easy their SSL certificate setup is.<br>
+<del>I was going to praise Alibaba Cloud’s SSL certificate service too, but&hellip; well, emmm.</del></p>
+        
+        <hr><p>Published on 2023-11-25 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>Author: </strong> 孤筝</p>
+<p><strong>Title: </strong> New Domain</p>
+
+<p><strong>Published: </strong> 2023-11-25</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
+<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>Hello World</title><link>https://www.guzhengsvt.cn/en/post/thoughts/hello-world/</link><pubDate>Sun, 13 Apr 2025 11:00:00 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/thoughts/hello-world/</guid><description>
+<![CDATA[<h1>Hello World</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <h2 id="20250413">
+<a class="header-anchor" href="#20250413"></a>
+2025.04.13
+</h2><p>After two days of tinkering, I finally set up my Hugo blog using the <a href="https://github.com/D-Sketon/hexo-theme-reimu">reimu</a> theme.</p>
+<p>Unsatisfied with the response speed of my previous <a href="https://guzhengsvt.top/">Typecho blog</a>, I decided to migrate my blog again. (Although Typecho is already quite lightweight, the poor cloud server and bandwidth severely limited access and article loading speeds.)</p>
+<p>After abandoning dynamic solutions, the static options available were essentially Hexo, Hugo, Jekyll, etc. I chose Hugo simply because of its slogan: <em><strong>The world’s fastest framework for building websites</strong></em>.</p>
+<p>I’ll gradually move the content from my old blog over here during this time. I looked up some Typecho-to-Hugo conversion methods, but most were outdated and unusable (Typecho and PHP are too old, which is another reason for my switch). I’ll have to resort to the tedious method of manually exporting articles, editing them, and importing them into Hugo.</p>
+<p>I also need to figure out how to replicate comments and &ldquo;shuoshuo&rdquo; (microblogging). Hugo requires an external commenting system.</p>
+<p>Then, to speed up image loading, I’ll need to set up an image hosting service and replace the image links in previous articles.</p>
+<p>To avoid irreversible impacts on the old blog, Hugo is currently hosted on GitHub Pages. However, GitHub is unstable in China, so once I’ve fully migrated the content and completed the setup, I’ll copy it to my cloud virtual host.</p>
+<p>Why is there so much to do? Damn.</p>
+<h2 id="test">
+<a class="header-anchor" href="#test"></a>
+Test
+</h2><p>Testing the new blog.</p>
+<p>markdown</p>
+<h2 id="level-2-heading">
+<a class="header-anchor" href="#level-2-heading"></a>
+Level 2 Heading
+</h2><h3 id="level-3-heading">
+<a class="header-anchor" href="#level-3-heading"></a>
+Level 3 Heading
+</h3><h4 id="level-4-heading">
+<a class="header-anchor" href="#level-4-heading"></a>
+Level 4 Heading
+</h4><h5 id="level-5-heading">
+<a class="header-anchor" href="#level-5-heading"></a>
+Level 5 Heading
+</h5><h6 id="level-6-heading">
+<a class="header-anchor" href="#level-6-heading"></a>
+Level 6 Heading
+</h6><ol>
+<li>Item</li>
+<li>Item</li>
+</ol>
+<ul>
+<li>Item</li>
+</ul>
+<p><del>Strikethrough</del></p>
+<p><strong>Bold</strong></p>
+<p><em>Italic</em></p>
+<p>KaTex test</p>
+<p>$\frac{1}{2}$</p>
+$$
+\frac{520}{1314}
+$$<p>code test</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="s2">&#34;hello world&#34;</span><span class="p">)</span>
+</span></span></code></pre></div><p>icon: <!-- raw HTML omitted --><!-- raw HTML omitted --> A cup of coffee</p>
+
+        
+        <hr><p>Published on 2025-04-13 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>Author: </strong> 孤筝</p>
+<p><strong>Title: </strong> Hello World</p>
+
+<p><strong>Published: </strong> 2025-04-13</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
+<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>Typecho Comments Import to Waline</title><link>https://www.guzhengsvt.cn/en/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</link><pubDate>Sat, 19 Apr 2025 16:56:24 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</guid><description>
+<![CDATA[<h1>Typecho Comments Import to Waline</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <p>A couple of days ago, I migrated my blog posts from Typecho to Hugo. Just setting up the Front Matter parameters and reconfiguring image links took considerable effort.<br>
 The value of a blog lies first in its articles, followed closely by its comments. Comments are proof that the blog has made an impact in both the digital and real worlds, carrying the interactions between people. More personally, comments from all corners of the globe are precious memories and a part of what makes &ldquo;me&rdquo;.<br>
@@ -143,131 +262,12 @@ As I said at the beginning, they&rsquo;re traces of my growth, proof of my exist
 <p>And you, dear reader, are the one who gives me value.</p>
 <p>If you have time, please leave a comment—it’ll genuinely make my day (as long as it’s kind, of course).</p>
         
-        <hr><p>Published on 2025-04-19 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-19</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2025-04-19 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> Typecho Comments Import to Waline</p>
 
 <p><strong>Published: </strong> 2025-04-19</p>
-<p><strong>Updated: </strong> 2025-04-19</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>Hello World</title><link>https://www.guzhengsvt.cn/en/post/thoughts/hello-world/</link><pubDate>Sun, 13 Apr 2025 11:00:00 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/thoughts/hello-world/</guid><description>
-<![CDATA[<h1>Hello World</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
-        
-          <h2 id="20250413">
-<a class="header-anchor" href="#20250413"></a>
-2025.04.13
-</h2><p>After two days of tinkering, I finally set up my Hugo blog using the <a href="https://github.com/D-Sketon/hexo-theme-reimu">reimu</a> theme.</p>
-<p>Unsatisfied with the response speed of my previous <a href="https://guzhengsvt.top/">Typecho blog</a>, I decided to migrate my blog again. (Although Typecho is already quite lightweight, the poor cloud server and bandwidth severely limited access and article loading speeds.)</p>
-<p>After abandoning dynamic solutions, the static options available were essentially Hexo, Hugo, Jekyll, etc. I chose Hugo simply because of its slogan: <em><strong>The world’s fastest framework for building websites</strong></em>.</p>
-<p>I’ll gradually move the content from my old blog over here during this time. I looked up some Typecho-to-Hugo conversion methods, but most were outdated and unusable (Typecho and PHP are too old, which is another reason for my switch). I’ll have to resort to the tedious method of manually exporting articles, editing them, and importing them into Hugo.</p>
-<p>I also need to figure out how to replicate comments and &ldquo;shuoshuo&rdquo; (microblogging). Hugo requires an external commenting system.</p>
-<p>Then, to speed up image loading, I’ll need to set up an image hosting service and replace the image links in previous articles.</p>
-<p>To avoid irreversible impacts on the old blog, Hugo is currently hosted on GitHub Pages. However, GitHub is unstable in China, so once I’ve fully migrated the content and completed the setup, I’ll copy it to my cloud virtual host.</p>
-<p>Why is there so much to do? Damn.</p>
-<h2 id="test">
-<a class="header-anchor" href="#test"></a>
-Test
-</h2><p>Testing the new blog.</p>
-<p>markdown</p>
-<h2 id="level-2-heading">
-<a class="header-anchor" href="#level-2-heading"></a>
-Level 2 Heading
-</h2><h3 id="level-3-heading">
-<a class="header-anchor" href="#level-3-heading"></a>
-Level 3 Heading
-</h3><h4 id="level-4-heading">
-<a class="header-anchor" href="#level-4-heading"></a>
-Level 4 Heading
-</h4><h5 id="level-5-heading">
-<a class="header-anchor" href="#level-5-heading"></a>
-Level 5 Heading
-</h5><h6 id="level-6-heading">
-<a class="header-anchor" href="#level-6-heading"></a>
-Level 6 Heading
-</h6><ol>
-<li>Item</li>
-<li>Item</li>
-</ol>
-<ul>
-<li>Item</li>
-</ul>
-<p><del>Strikethrough</del></p>
-<p><strong>Bold</strong></p>
-<p><em>Italic</em></p>
-<p>KaTex test</p>
-<p>$\frac{1}{2}$</p>
-$$
-\frac{520}{1314}
-$$<p>code test</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="s2">&#34;hello world&#34;</span><span class="p">)</span>
-</span></span></code></pre></div><p>icon: <!-- raw HTML omitted --><!-- raw HTML omitted --> A cup of coffee</p>
-
-        
-        <hr><p>Published on 2025-04-13 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-13</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> Hello World</p>
-
-<p><strong>Published: </strong> 2025-04-13</p>
-<p><strong>Updated: </strong> 2025-04-13</p>
-<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item><item><title>New Domain</title><link>https://www.guzhengsvt.cn/en/post/thoughts/%E6%96%B0%E5%A2%9E%E5%9F%9F%E5%90%8D/</link><pubDate>Sat, 25 Nov 2023 18:59:05 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/thoughts/%E6%96%B0%E5%A2%9E%E5%9F%9F%E5%90%8D/</guid><description>
-<![CDATA[<h1>New Domain</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
-        
-          <p>I purchased a new domain, guzhengsvt.cn, on Alibaba Cloud.</p>
-<p>(Used a coupon for 29￥ the first year, with a renewal fee of 39￥ annually).</p>
-<p>Originally, I intended to use it temporarily for WeChat Mini Program development, but it wasn&rsquo;t needed, so I ended up pointing it to my blog instead.</p>
-<p>Since multi-domain SSL certificates are too expensive, I used the <a href="https://www.mfpad.com/">MiFa</a> domain redirection service to redirect guzhengsvt.cn to guzhengsvt.top.</p>
-<p>I already had an Alibaba Cloud-signed SSL certificate for the .top domain, expiring in August 2024. However, on November 14 this year, Alibaba Cloud updated its free SSL certificate policy—now allowing only single-domain SSL certificates with a maximum validity of 3 months per application. This means I’d have to frequently renew the certificate for the newly purchased .cn domain (though I don’t really need it right now anyway).</p>
-<p>I reviewed the steps for domain resolution and SSL certificate application/configuration, and I must thank <a href="https://www.vpsor.cn/">VPSor</a> for how easy their SSL certificate setup is.<br>
-<del>I was going to praise Alibaba Cloud’s SSL certificate service too, but&hellip; well, emmm.</del></p>
-        
-        <hr><p>Published on 2023-11-25 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2023-11-25</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> New Domain</p>
-
-<p><strong>Published: </strong> 2023-11-25</p>
-<p><strong>Updated: </strong> 2023-11-25</p>
-<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item><item><title>Blog Setup Summary (Hexo + GitHub Version)</title><link>https://www.guzhengsvt.cn/en/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</link><pubDate>Sat, 10 Sep 2022 09:30:52 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</guid><description>
-<![CDATA[<h1>Blog Setup Summary (Hexo + GitHub Version)</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
-        
-          <p><strong>Early Website Record (Inactive, Preserved for Commemoration)</strong></p>
-<p><a href="https://guzhengsvt.github.io">https://guzhengsvt.github.io</a></p>
-<p>A personal blog built with GitHub+Hexo. The main functionalities have been completed.</p>
-<p>After two days of intense work, I’ve finally realized a two-year dream—creating my own personal website (blog). In this noisy era of conformity and silence, this serves as a small piece of internet territory I can call my own.</p>
-<p>The idea of building a blog originated two years ago when I stumbled upon beautifully crafted blogs by experts while surfing the web for resources. In the early stages, I was groping in the dark—knowing nothing, with poor English skills, and no money to buy a domain or server. Due to academic pressures in my senior year of high school, the project was paused for a year, and the domain I bought on Alibaba Cloud even expired.</p>
-<p>I’m grateful to all the individuals, platforms, companies, and communities who helped me along the way.</p>
-<p>Here’s the acknowledgments list (in no particular order):</p>
-<p>Special thanks to the expert from USTC for helping me troubleshoot the issue where only Git Bash could reliably control operations across multiple terminals;</p>
-<p>Thanks to GitHub for providing an open-source platform;</p>
-<p>Thanks to GitHub and Sanfengyun for offering free servers;</p>
-<p>Thanks to Fuukei Sakurairo and NexT for theme support;</p>
-<p>Thanks to mukes for the Git installation tutorial (<a href="https://blog.csdn.net/mukes%29;">https://blog.csdn.net/mukes);</a></p>
-<p>Thanks to He Xin for the Hexo environment setup guide (<a href="https://www.simon96.online/%29;">https://www.simon96.online/);</a></p>
-<p>Thanks to Snail Not Ox for the NexT theme beautification methods (<a href="https://blog.csdn.net/qq_34003239?type=blog%29;">https://blog.csdn.net/qq_34003239?type=blog);</a></p>
-<p>Thanks to siriyang for the Git study notes (<a href="https://blog.siriyang.cn/%29;">https://blog.siriyang.cn/);</a></p>
-<p>Thanks to ookamiAntD for the foundational tutorial on building a personal blog with Hexo+Github+Coding (<a href="https://yangbingdong.com/%29;">https://yangbingdong.com/);</a></p>
-<p>Thanks to reuixiy for the in-depth optimization guide for Hexo + NexT + GitHub Pages (<a href="https://io-oi.me/">https://io-oi.me/</a>).</p>
-<p>Some references could no longer be traced to their authors, or the authors’ blogs were closed for various reasons. I apologize for not listing them all.</p>
-<p>Feel free to bookmark and share my blog. I’ll update it periodically with content including but not limited to:</p>
-<p>Improvements to the blog’s functionalities</p>
-<p>Personal musings/rants</p>
-<p>All kinds of serious and not-so-serious learning materials</p>
-<p>Technical guides</p>
-<p>Poems and articles I’ve written in the past</p>
-<p>Lastly, happy Mid-Autumn Festival to everyone, and happy Teachers’ Day to all educators and those who aspire to become teachers.</p>
-<p>That’s all.</p>
-<p>Saturday, September 10, 2022</p>
-        
-        <hr><p>Published on 2022-09-10 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2022-09-10</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> Blog Setup Summary (Hexo &#43; GitHub Version)</p>
-
-<p><strong>Published: </strong> 2022-09-10</p>
-<p><strong>Updated: </strong> 2022-09-10</p>
-<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item></channel></rss>
+]]></description><category>OtherNotes</category></item></channel></rss>

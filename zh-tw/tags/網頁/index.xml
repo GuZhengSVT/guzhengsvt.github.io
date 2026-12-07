@@ -1,5 +1,109 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>網頁 on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/zh-tw/tags/%E7%B6%B2%E9%A0%81/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>zh-tw</language><managingEditor>lvbowen040427@163.com (孤筝)</managingEditor><webMaster>lvbowen040427@163.com (孤筝)</webMaster><copyright>本部落格所有文章除特別聲明外，均採用 BY-NC-SA 授權協議。轉載請註明出處！</copyright><lastBuildDate>Sat, 19 Apr 2025 16:56:24 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/zh-tw/tags/%E7%B6%B2%E9%A0%81/index.xml" rel="self" type="application/rss+xml"/><item><title>Typecho評論匯入Waline</title><link>https://www.guzhengsvt.cn/zh-tw/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</link><pubDate>Sat, 19 Apr 2025 16:56:24 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</guid><description>
-<![CDATA[<h1>Typecho評論匯入Waline</h1><p>作者：孤筝（lvbowen040427@163.com）</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>網頁 on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/zh-tw/tags/%E7%B6%B2%E9%A0%81/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>zh-tw</language><managingEditor>guzhengsvt@gmail.com (孤筝)</managingEditor><webMaster>guzhengsvt@gmail.com (孤筝)</webMaster><copyright>本部落格所有文章除特別聲明外，均採用 BY-NC-SA 授權協議。轉載請註明出處！</copyright><lastBuildDate>Tue, 22 Apr 2025 13:29:46 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/zh-tw/tags/%E7%B6%B2%E9%A0%81/index.xml" rel="self" type="application/rss+xml"/><item><title>部落格建置總結(Hexo+Github版）</title><link>https://www.guzhengsvt.cn/zh-tw/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</link><pubDate>Sat, 10 Sep 2022 09:30:52 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</guid><description>
+<![CDATA[<h1>部落格建置總結(Hexo+Github版）</h1><p>作者：孤筝（guzhengsvt@gmail.com）</p>
+        
+          <p><strong>早期建站記錄，已失效，僅作紀念</strong></p>
+<p><a href="https://guzhengsvt.github.io">https://guzhengsvt.github.io</a></p>
+<p>基於GitHub+Hexo搭建的個人部落格，目前已完成主要功能的施工。</p>
+<p>經過兩天的高強度爆肝，我終於實現了兩年來的夢想——做一個屬於自己的個人網站（部落格）。在這個人云亦云、萬馬齊喑的喧鬧時代，這也算是一片互聯網自留地吧。</p>
+<p>做Blog的企劃，是兩年前網絡衝浪找資源時因發現許多大佬做的精美部落格萌生的。前期基本是在黑暗裡摸索，啥也不會，英語也poor，沒錢買域名和伺服器。高三因為學業，暫停了一年，我在阿里雲買的域名都過期了。</p>
+<p>感謝一路上幫助過我的人/平台/公司/社群。</p>
+<p>以下是致謝名單（排名不分先後）：</p>
+<p>特別感謝中科大大佬幫我找出多終端情況下只有Git Bush能穩定控制運行的問題；</p>
+<p>感謝GitHub提供的開源平台；</p>
+<p>感謝GitHub和三豐雲提供的免費伺服器；</p>
+<p>感謝Fuukei Sakurairo和NexT提供的主題支持；</p>
+<p>感謝mukes提供的Git安裝教程（https://blog.csdn.net/mukes）；</p>
+<p>感謝何欣提供的Hexo環境搭建教程（https://www.simon96.online/）；</p>
+<p>感謝蝸牛非牛提供的Next主題美化方法（https://blog.csdn.net/qq_34003239?type=blog）；</p>
+<p>感謝siriyang提供的Git學習筆記（https://blog.siriyang.cn/）；</p>
+<p>感謝ookamiAntD提供的基於Hexo+Github+Coding搭建個人部落格的基礎教程（https://yangbingdong.com/）；</p>
+<p>感謝reuixiy提供的Hexo + NexT + GitHub Pages超深度優化教程（https://io-oi.me/）。</p>
+<p>有些參考資料已無法找到作者，或者作者的部落格因各種原因關閉，無法一一列出，萬分抱歉。</p>
+<p>歡迎大家收藏和宣傳我的blog，以後會不定期更新包括但不限於以下內容：</p>
+<p>Blog的功能完善</p>
+<p>個人的一點碎碎念/發病</p>
+<p>各種正經的不正經的學習資料</p>
+<p>技術向攻略</p>
+<p>以前寫的詩歌和文章</p>
+<p>最後，祝大家中秋節快樂，祝老師們和即將成為老師的同學們教師節快樂。</p>
+<p>以上</p>
+<p>2022年9月10日星期六</p>
+        
+        <hr><p>本文2022-09-10首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2025-04-22</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>本文作者：</strong> 孤筝</p>
+<p><strong>本文標題：</strong> 部落格建置總結(Hexo&#43;Github版）</p>
+
+<p><strong>本文發佈時間：</strong> 2022-09-10</p>
+<p><strong>本文更新時間：</strong> 2025-04-22</p>
+<p><strong>本文版權：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>哈囉世界</title><link>https://www.guzhengsvt.cn/zh-tw/post/thoughts/hello-world/</link><pubDate>Sun, 13 Apr 2025 11:00:00 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/thoughts/hello-world/</guid><description>
+<![CDATA[<h1>哈囉世界</h1><p>作者：孤筝（guzhengsvt@gmail.com）</p>
+        
+          <h2 id="20250413">
+<a class="header-anchor" href="#20250413"></a>
+2025.04.13
+</h2><p>折騰了兩天終於搭好了Hugo博客，主題是<a href="https://github.com/D-Sketon/hexo-theme-reimu">reimu</a>。</p>
+<p>對於原來的<a href="https://guzhengsvt.top/">Typecho博客</a>響應速度不滿意，我計劃再次遷移博客。（儘管Typecho已經很輕量了，垃圾的雲伺服器及頻寬嚴重限制了訪問和文章加載速度。）</p>
+<p>放棄動態後，能考慮靜態無非Hexo、Hugo、Jekyll等。選擇Hugo，無非是因為它的口號 <em><strong>The world’s fastest framework for building websites</strong></em> 。</p>
+<p>這段時間慢慢把老博客的內容搬到這裡來。找了些Typecho to Hugo的方法，大多年久失修不能用了（Typecho和PHP太老了，這也是我轉向的原因）。還得用笨辦法，一點點把文章導出，再編輯導入Hugo。</p>
+<p>評論和說說也得想辦法復刻，Hugo得外掛評論系統。</p>
+<p>然後為了加快圖片訪問速度，得整個圖床，再把之前文章的圖片連結替換。</p>
+<p>為了不對老博客產生不可逆影響，Hugo目前放在GitHub Pages託管。而GitHub在國內訪問不穩定，等搬完內容完全搭建好了再copy到自己雲虛擬主機。</p>
+<p>怎麼這麼多事啊woc</p>
+<h2 id="test">
+<a class="header-anchor" href="#test"></a>
+Test
+</h2><p>測試一下新博客。</p>
+<p>markdown</p>
+<h2 id="二級標題">
+<a class="header-anchor" href="#%e4%ba%8c%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
+二級標題
+</h2><h3 id="三級標題">
+<a class="header-anchor" href="#%e4%b8%89%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
+三級標題
+</h3><h4 id="四級標題">
+<a class="header-anchor" href="#%e5%9b%9b%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
+四級標題
+</h4><h5 id="五級標題">
+<a class="header-anchor" href="#%e4%ba%94%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
+五級標題
+</h5><h6 id="六級標題">
+<a class="header-anchor" href="#%e5%85%ad%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
+六級標題
+</h6><ol>
+<li>
+<p>分條</p>
+</li>
+<li>
+<p>分條</p>
+</li>
+</ol>
+<ul>
+<li>分條</li>
+</ul>
+<p><del>刪除線</del></p>
+<p><strong>加粗</strong></p>
+<p><em>斜體</em></p>
+<p>KaTex test</p>
+<p>$\frac{1}{2}$</p>
+$$
+\frac{520}{1314}
+$$<p>code test</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="s2">&#34;hello world&#34;</span><span class="p">)</span>
+</span></span></code></pre></div><p>icon: <!-- raw HTML omitted --><!-- raw HTML omitted --> 一杯咖啡</p>
+
+        
+        <hr><p>本文2025-04-13首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2025-04-22</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>本文作者：</strong> 孤筝</p>
+<p><strong>本文標題：</strong> 哈囉世界</p>
+
+<p><strong>本文發佈時間：</strong> 2025-04-13</p>
+<p><strong>本文更新時間：</strong> 2025-04-22</p>
+<p><strong>本文版權：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Thoughts</category></item><item><title>Typecho評論匯入Waline</title><link>https://www.guzhengsvt.cn/zh-tw/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</link><pubDate>Sat, 19 Apr 2025 16:56:24 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</guid><description>
+<![CDATA[<h1>Typecho評論匯入Waline</h1><p>作者：孤筝（guzhengsvt@gmail.com）</p>
         
           <p>前兩天把部落格文章從 Typecho 遷移到 Hugo，光是設定 Front Matter 參數和重新配置圖片連結就費了很大功夫。<br>
 一個部落格的價值，首先是文章，緊接著就是評論。評論證明部落格在網際網路和真實世界產生的影響，承載了人與人之間的交互關係。私心一點地說，五湖四海的評論是重要的回憶，是構成「我」的一部分。<br>
@@ -164,116 +268,12 @@ Waline 的<a href="https://waline.js.org/guide/get-started/">中文文檔</a>內
 <p>而你，我親愛的讀者，是你賦予我價值。</p>
 <p>有空的話請多多評論吧～筆者真的會開心很久的說（如果評論善意的話）。</p>
         
-        <hr><p>本文2025-04-19首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2025-04-19</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>本文2025-04-19首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2025-04-22</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>本文作者：</strong> 孤筝</p>
 <p><strong>本文標題：</strong> Typecho評論匯入Waline</p>
 
 <p><strong>本文發佈時間：</strong> 2025-04-19</p>
-<p><strong>本文更新時間：</strong> 2025-04-19</p>
+<p><strong>本文更新時間：</strong> 2025-04-22</p>
 <p><strong>本文版權：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>哈囉世界</title><link>https://www.guzhengsvt.cn/zh-tw/post/thoughts/hello-world/</link><pubDate>Sun, 13 Apr 2025 11:00:00 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/thoughts/hello-world/</guid><description>
-<![CDATA[<h1>哈囉世界</h1><p>作者：孤筝（lvbowen040427@163.com）</p>
-        
-          <h2 id="20250413">
-<a class="header-anchor" href="#20250413"></a>
-2025.04.13
-</h2><p>折騰了兩天終於搭好了Hugo博客，主題是<a href="https://github.com/D-Sketon/hexo-theme-reimu">reimu</a>。</p>
-<p>對於原來的<a href="https://guzhengsvt.top/">Typecho博客</a>響應速度不滿意，我計劃再次遷移博客。（儘管Typecho已經很輕量了，垃圾的雲伺服器及頻寬嚴重限制了訪問和文章加載速度。）</p>
-<p>放棄動態後，能考慮靜態無非Hexo、Hugo、Jekyll等。選擇Hugo，無非是因為它的口號 <em><strong>The world’s fastest framework for building websites</strong></em> 。</p>
-<p>這段時間慢慢把老博客的內容搬到這裡來。找了些Typecho to Hugo的方法，大多年久失修不能用了（Typecho和PHP太老了，這也是我轉向的原因）。還得用笨辦法，一點點把文章導出，再編輯導入Hugo。</p>
-<p>評論和說說也得想辦法復刻，Hugo得外掛評論系統。</p>
-<p>然後為了加快圖片訪問速度，得整個圖床，再把之前文章的圖片連結替換。</p>
-<p>為了不對老博客產生不可逆影響，Hugo目前放在GitHub Pages託管。而GitHub在國內訪問不穩定，等搬完內容完全搭建好了再copy到自己雲虛擬主機。</p>
-<p>怎麼這麼多事啊woc</p>
-<h2 id="test">
-<a class="header-anchor" href="#test"></a>
-Test
-</h2><p>測試一下新博客。</p>
-<p>markdown</p>
-<h2 id="二級標題">
-<a class="header-anchor" href="#%e4%ba%8c%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
-二級標題
-</h2><h3 id="三級標題">
-<a class="header-anchor" href="#%e4%b8%89%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
-三級標題
-</h3><h4 id="四級標題">
-<a class="header-anchor" href="#%e5%9b%9b%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
-四級標題
-</h4><h5 id="五級標題">
-<a class="header-anchor" href="#%e4%ba%94%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
-五級標題
-</h5><h6 id="六級標題">
-<a class="header-anchor" href="#%e5%85%ad%e7%b4%9a%e6%a8%99%e9%a1%8c"></a>
-六級標題
-</h6><ol>
-<li>
-<p>分條</p>
-</li>
-<li>
-<p>分條</p>
-</li>
-</ol>
-<ul>
-<li>分條</li>
-</ul>
-<p><del>刪除線</del></p>
-<p><strong>加粗</strong></p>
-<p><em>斜體</em></p>
-<p>KaTex test</p>
-<p>$\frac{1}{2}$</p>
-$$
-\frac{520}{1314}
-$$<p>code test</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="s2">&#34;hello world&#34;</span><span class="p">)</span>
-</span></span></code></pre></div><p>icon: <!-- raw HTML omitted --><!-- raw HTML omitted --> 一杯咖啡</p>
-
-        
-        <hr><p>本文2025-04-13首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2025-04-13</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>本文作者：</strong> 孤筝</p>
-<p><strong>本文標題：</strong> 哈囉世界</p>
-
-<p><strong>本文發佈時間：</strong> 2025-04-13</p>
-<p><strong>本文更新時間：</strong> 2025-04-13</p>
-<p><strong>本文版權：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item><item><title>部落格建置總結(Hexo+Github版）</title><link>https://www.guzhengsvt.cn/zh-tw/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</link><pubDate>Sat, 10 Sep 2022 09:30:52 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/thoughts/blog%E5%BB%BA%E6%88%90%E6%80%BB%E7%BB%93hexo+github%E7%89%88/</guid><description>
-<![CDATA[<h1>部落格建置總結(Hexo+Github版）</h1><p>作者：孤筝（lvbowen040427@163.com）</p>
-        
-          <p><strong>早期建站記錄，已失效，僅作紀念</strong></p>
-<p><a href="https://guzhengsvt.github.io">https://guzhengsvt.github.io</a></p>
-<p>基於GitHub+Hexo搭建的個人部落格，目前已完成主要功能的施工。</p>
-<p>經過兩天的高強度爆肝，我終於實現了兩年來的夢想——做一個屬於自己的個人網站（部落格）。在這個人云亦云、萬馬齊喑的喧鬧時代，這也算是一片互聯網自留地吧。</p>
-<p>做Blog的企劃，是兩年前網絡衝浪找資源時因發現許多大佬做的精美部落格萌生的。前期基本是在黑暗裡摸索，啥也不會，英語也poor，沒錢買域名和伺服器。高三因為學業，暫停了一年，我在阿里雲買的域名都過期了。</p>
-<p>感謝一路上幫助過我的人/平台/公司/社群。</p>
-<p>以下是致謝名單（排名不分先後）：</p>
-<p>特別感謝中科大大佬幫我找出多終端情況下只有Git Bush能穩定控制運行的問題；</p>
-<p>感謝GitHub提供的開源平台；</p>
-<p>感謝GitHub和三豐雲提供的免費伺服器；</p>
-<p>感謝Fuukei Sakurairo和NexT提供的主題支持；</p>
-<p>感謝mukes提供的Git安裝教程（https://blog.csdn.net/mukes）；</p>
-<p>感謝何欣提供的Hexo環境搭建教程（https://www.simon96.online/）；</p>
-<p>感謝蝸牛非牛提供的Next主題美化方法（https://blog.csdn.net/qq_34003239?type=blog）；</p>
-<p>感謝siriyang提供的Git學習筆記（https://blog.siriyang.cn/）；</p>
-<p>感謝ookamiAntD提供的基於Hexo+Github+Coding搭建個人部落格的基礎教程（https://yangbingdong.com/）；</p>
-<p>感謝reuixiy提供的Hexo + NexT + GitHub Pages超深度優化教程（https://io-oi.me/）。</p>
-<p>有些參考資料已無法找到作者，或者作者的部落格因各種原因關閉，無法一一列出，萬分抱歉。</p>
-<p>歡迎大家收藏和宣傳我的blog，以後會不定期更新包括但不限於以下內容：</p>
-<p>Blog的功能完善</p>
-<p>個人的一點碎碎念/發病</p>
-<p>各種正經的不正經的學習資料</p>
-<p>技術向攻略</p>
-<p>以前寫的詩歌和文章</p>
-<p>最後，祝大家中秋節快樂，祝老師們和即將成為老師的同學們教師節快樂。</p>
-<p>以上</p>
-<p>2022年9月10日星期六</p>
-        
-        <hr><p>本文2022-09-10首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2022-09-10</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>本文作者：</strong> 孤筝</p>
-<p><strong>本文標題：</strong> 部落格建置總結(Hexo&#43;Github版）</p>
-
-<p><strong>本文發佈時間：</strong> 2022-09-10</p>
-<p><strong>本文更新時間：</strong> 2022-09-10</p>
-<p><strong>本文版權：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Thoughts</category></item></channel></rss>
+]]></description><category>OtherNotes</category></item></channel></rss>

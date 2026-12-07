@@ -1,5 +1,271 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>OtherNotes on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/en/categories/othernotes/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>en</language><managingEditor>lvbowen040427@163.com (孤筝)</managingEditor><webMaster>lvbowen040427@163.com (孤筝)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Sat, 28 Mar 2026 17:40:00 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/en/categories/othernotes/index.xml" rel="self" type="application/rss+xml"/><item><title>Ansys HFSS Beginner's Systematic Hands-On Tutorial</title><link>https://www.guzhengsvt.cn/en/post/othernotes/ansys-hfss-tutorial/</link><pubDate>Sat, 28 Mar 2026 17:40:00 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/ansys-hfss-tutorial/</guid><description>
-<![CDATA[<h1>Ansys HFSS Beginner's Systematic Hands-On Tutorial</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>OtherNotes on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/en/categories/othernotes/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>en</language><managingEditor>guzhengsvt@gmail.com (孤筝)</managingEditor><webMaster>guzhengsvt@gmail.com (孤筝)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Sat, 21 Nov 2026 23:05:12 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/en/categories/othernotes/index.xml" rel="self" type="application/rss+xml"/><item><title>Windows Customization Journey</title><link>https://www.guzhengsvt.cn/en/post/othernotes/windows%E7%BE%8E%E5%8C%96%E5%8E%86%E7%A8%8B/</link><pubDate>Sat, 07 Sep 2024 21:12:17 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/windows%E7%BE%8E%E5%8C%96%E5%8E%86%E7%A8%8B/</guid><description>
+<![CDATA[<h1>Windows Customization Journey</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <h2 id="preface">
+<a class="header-anchor" href="#preface"></a>
+Preface
+</h2><p>As the saying goes, <strong>the pinnacle of customization is the default</strong>.</p>
+<p>While the default Windows setup can efficiently handle all tasks, it’s undeniably <em>ugly</em>.</p>
+<p>With a performance-overkill PC at hand, it’s entirely justified to pursue some aesthetic refinements and simplifications to satisfy my <del>high-end taste</del> (lol).</p>
+<p>Below, I’ll share the customization software/solutions I’m currently using or have tried.</p>
+<h2 id="current-desktop-setup">
+<a class="header-anchor" href="#current-desktop-setup"></a>
+Current Desktop Setup
+</h2><ul>
+<li><strong>TranslucentTB</strong>: Transparent/acrylic taskbar effects</li>
+<li><strong>Sapphire</strong>: Desktop icon interaction optimization</li>
+<li><strong>Wallpaper Engine</strong>: To minimize GPU and memory usage, I’ve chosen a 4K video of Noa’s memory lobby from <em>Blue Archive</em> as the wallpaper. The entire Wallpaper Engine process consumes about 100 MB of RAM.</li>
+<li><strong>Rainmeter</strong>: Only using an audio visualizer for aesthetics because Noa is already beautiful enough 😋.<br>
+Previously tried hardware monitoring widgets but found them useless except for inducing anxiety—so I ditched them.</li>
+<li><strong>QQ customization</strong>, <strong>NetEase Cloud Music customization</strong>, <strong>cursor customization</strong>, <strong>Obsidian themes and plugins</strong>, plus <strong>Edge browser’s iTab new tab page</strong> and various practical extensions. My current workflow is perfectly comfortable.</li>
+</ul>
+<p>Here are some screenshots:<br>
+<img src="/ruri-media/remote/4189283242_11385466858186776659_hu_c2a2595a011e077d.webp" srcset="/ruri-media/remote/4189283242_11385466858186776659_hu_c4c98d92f9fa9112.webp 480w, /ruri-media/remote/4189283242_11385466858186776659_hu_a9995d94d5d440ce.webp 960w, /ruri-media/remote/4189283242_11385466858186776659_hu_c2a2595a011e077d.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="810" alt="Desktop Showcase 1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/4189283242_11385466858186776659.png" data-original-width="2560" data-original-height="1440">
+</p>
+<p><img src="/ruri-media/remote/1078908045_3081074253695838394_hu_3fe6eaaa77264220.webp" srcset="/ruri-media/remote/1078908045_3081074253695838394_hu_232a83d31cfa6eac.webp 480w, /ruri-media/remote/1078908045_3081074253695838394_hu_c37c8c60531d7c86.webp 960w, /ruri-media/remote/1078908045_3081074253695838394_hu_3fe6eaaa77264220.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="810" alt="Desktop Showcase 2.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1078908045_3081074253695838394.png" data-original-width="2560" data-original-height="1440">
+</p>
+<p><img src="https://cdn.jsdelivr.net/gh/GuZhengSVT/Hugo-media/2024/09/2569059367.png" alt="QQ Customization Showcase.png" loading="lazy" decoding="async" data-original-src="https://cdn.jsdelivr.net/gh/GuZhengSVT/Hugo-media/2024/09/2569059367.png">
+</p>
+<p><img src="/ruri-media/remote/2176031375_17299098837977384807_hu_5a1353f65f141635.webp" srcset="/ruri-media/remote/2176031375_17299098837977384807_hu_9534aeec6cd95872.webp 480w, /ruri-media/remote/2176031375_17299098837977384807_hu_b87b2ce4fb9f9d85.webp 960w, /ruri-media/remote/2176031375_17299098837977384807_hu_5a1353f65f141635.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Edge Showcase.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2176031375_17299098837977384807.png" data-original-width="2560" data-original-height="1380">
+</p>
+<p><img src="/ruri-media/remote/994680139_15508057509679814843_hu_be4fb475094867e4.webp" srcset="/ruri-media/remote/994680139_15508057509679814843_hu_9467d9960c1d0c23.webp 480w, /ruri-media/remote/994680139_15508057509679814843_hu_822f97ff12803a22.webp 960w, /ruri-media/remote/994680139_15508057509679814843_hu_be4fb475094867e4.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Obsidian Showcase.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/994680139_15508057509679814843.png" data-original-width="2560" data-original-height="1380">
+</p>
+<p><img src="/ruri-media/remote/130206377_7783107228382510183_hu_8ed0108c7054ece9.webp" srcset="/ruri-media/remote/130206377_7783107228382510183_hu_3693e775d1840950.webp 480w, /ruri-media/remote/130206377_7783107228382510183_hu_b2f7edb835396d81.webp 960w, /ruri-media/remote/130206377_7783107228382510183_hu_8ed0108c7054ece9.webp 1362w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1362" height="870" alt="Task Manager Showcase.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/130206377_7783107228382510183.png" data-original-width="1362" data-original-height="870">
+</p>
+<p>Under this workflow, the browser consumes the most memory, while Wallpaper Engine is the primary GPU load. From login to full autostart, it takes under 10 seconds, all within acceptable performance limits.</p>
+<p><strong>Specs:</strong></p>
+<ul>
+<li>12400 F</li>
+<li>7700 XT</li>
+<li>32G DDR4</li>
+<li>2K 180Hz HDR display</li>
+<li>Windows 11 Pro 23H2</li>
+</ul>
+<h2 id="qq-customization">
+<a class="header-anchor" href="#qq-customization"></a>
+QQ Customization
+</h2><p>==Highly recommended!==<br>
+QQ is something most Chinese people are forced to use yet despise—ads, pop-ups, unwanted entertainment pages, and a cluttered, dysfunctional interface.<br>
+The Windows client improved somewhat with QQ 9, but the annoying elements are creeping back. Old habits die hard.<br>
+To avoid enduring this daily torture, the great open-source-minded tinkerers of the Chinese internet have launched QQ overhaul projects. Today, I’ll introduce one such masterpiece: <strong>LiteLoaderQQNT</strong>.</p>
+<p>LiteLoader is a plugin platform for QQNT. After installation, you can download numerous plugins.<br>
+GitHub project: <a href="https://github.com/LiteLoaderQQNT/LiteLoaderQQNT">LiteLoaderQQNT: QQNT Plugin Loader: Lightweight · Minimalist · Open-Source · Furry</a></p>
+<p>Recommended plugins:</p>
+<ol>
+<li><a href="https://github.com/xinyihl/LiteLoaderQQNT-PluginInstaller/tree/main">PluginInstaller</a>: LiteLoaderQQNT plugin installer for easy updates and one-click install/restart. Install this first to simplify adding other plugins.</li>
+<li><a href="https://github.com/ltxhhz/LL-plugin-list-viewer/tree/main">LL-plugin-list-viewer</a>: Browse, install, and update LiteLoaderQQNT plugins. Lists most plugins with direct GitHub links. Installation is buggy—some plugins require manual setup, or QQ may fail to start. Best used as a plugin/theme viewer.</li>
+<li><a href="https://github.com/xiyuesaves/LiteLoaderQQNT-lite_tools/tree/v4">Lite Tools</a>: A multi-functional toolbox to avoid hunting for plugins. Key features:
+<ul>
+<li><strong>Chat interface美化</strong> (Telegram-style: avatars, timestamps, left-aligned messages)</li>
+<li>Remove badges, VIP tags, and other clutter.</li>
+<li>Right-click quick search for text/images, message-to-image conversion.</li>
+<li>Highlight options and special messages.</li>
+<li><strong>Mini-program links → URL cards</strong>, remember last position, quick &ldquo;+1&rdquo; (repeater).</li>
+<li><strong>Message preview</strong>: Generates Telegram-like preview cards from the first link in a message.</li>
+<li>Local emojis.</li>
+<li>Message suffixes.</li>
+<li><strong>Cache and highlight recalled messages</strong>.</li>
+<li><strong>Custom backgrounds</strong> with brightness, transparency, and blur effects.</li>
+<li><strong>Simplify sidebar</strong> (all features toggleable).</li>
+<li>Input box and message box toggles.</li>
+<li>…and more.</li>
+</ul>
+</li>
+<li><a href="https://github.com/xh321/LiteLoaderQQNT-QR-Decode/tree/master">QR Decode</a>: Decodes QR codes in QQNT chat images.</li>
+<li><a href="https://github.com/xh321/LiteLoaderQQNT-Directly-Jump/tree/master">Directly Jump</a>: Skips QQ’s link warning page.</li>
+<li><a href="https://github.com/MUKAPP/LiteLoaderQQNT-DeepL/tree/main">DeepL for QQNT</a>: Integrates DeepL translation.</li>
+<li><a href="https://github.com/d0j1a1701/LiteLoaderQQNT-Markdown/tree/v4">Markdown</a>: Adds Markdown support. Only renders for other QQNT users with this plugin, so mostly useless.</li>
+<li><a href="https://github.com/xh321/LiteLoaderQQNT-Kill-Update/tree/master">Kill-Update</a>: Blocks QQ update prompts (some plugins lag behind QQ updates).</li>
+<li><a href="https://github.com/mo-jinran/window-on-top/tree/v4">Window On Top</a>: Adds window pinning.</li>
+</ol>
+<p>Themes aren’t covered here—a decluttered QQNT is already decent-looking.<br>
+There are also AI plugins (e.g., ChatGPT), but I’m too lazy to set up APIs (<del>no money</del>).</p>
+<h2 id="netease-cloud-music-customization">
+<a class="header-anchor" href="#netease-cloud-music-customization"></a>
+NetEase Cloud Music Customization
+</h2><p>==Highly recommended!==<br>
+China’s music platforms love bloat: communities, short videos, VIP spam.<br>
+A music app needs just a few core features. While standalone players exist, they lack platform perks like song searches, comments, and collaborative listening. Sunk costs (playlists, artist follows, purchases) trap users in these ecosystems.</p>
+<p>Thankfully, NetEase Cloud Music has plugins. Here’s the loader: <strong>BetterNCM</strong></p>
+<ul>
+<li>Official site: <a href="https://microblock.cc/betterncm">MicroBlock | BetterNCM</a></li>
+<li>GitHub: <a href="https://github.com/MicroCBer/BetterNCM">GitHub - MicroCBer/BetterNCM</a></li>
+<li>Community guide: <a href="https://v2e2npdz15.feishu.cn/docx/UZkSd9d46o4fVOxaPNBcGXSenme">Feishu Doc</a></li>
+</ul>
+<p>BetterNCM lets you download/update themes and plugins in-app—no GitHub scavenger hunts.</p>
+<p><strong>Recommended themes:</strong></p>
+<ul>
+<li><strong>Materia You</strong>: Minimalist, solid-color backgrounds. Multiple color schemes.<br>
+<img src="/ruri-media/remote/1596889912_17981438090723528925_hu_3c2f32a5b56e94b.webp" srcset="/ruri-media/remote/1596889912_17981438090723528925_hu_a51be272d8fef956.webp 480w, /ruri-media/remote/1596889912_17981438090723528925_hu_8a108f9926f8678a.webp 960w, /ruri-media/remote/1596889912_17981438090723528925_hu_3c2f32a5b56e94b.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Materia You.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1596889912_17981438090723528925.png" data-original-width="2560" data-original-height="1380">
+</li>
+</ul>
+<p><strong>Recommended plugins:</strong></p>
+<ol>
+<li>
+<p><strong>RoundCornerNCM</strong>: Rounded corners (Windows 11 only).</p>
+</li>
+<li>
+<p><strong>MikuPlugin</strong>: Toggles UI elements (e.g., hide videos/livestreams).<br>
+<img src="/ruri-media/remote/439024086_5969369637370813642_hu_700b3bd139628a5.webp" srcset="/ruri-media/remote/439024086_5969369637370813642_hu_2c19d86a9af1b929.webp 480w, /ruri-media/remote/439024086_5969369637370813642_hu_7af53ad719210fff.webp 960w, /ruri-media/remote/439024086_5969369637370813642_hu_700b3bd139628a5.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="757" alt="MikuPlugin.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/439024086_5969369637370813642.png" data-original-width="2310" data-original-height="1214">
+</p>
+</li>
+<li>
+<p><strong>Apple-Style Lyrics</strong>: Apple Music-like layout + lyric source switching.<br>
+<img src="/ruri-media/remote/663279809_12988579456096726305_hu_ecdedbbb1b3a21e0.webp" srcset="/ruri-media/remote/663279809_12988579456096726305_hu_27768214d0b63f51.webp 480w, /ruri-media/remote/663279809_12988579456096726305_hu_2987930716ba2346.webp 960w, /ruri-media/remote/663279809_12988579456096726305_hu_ecdedbbb1b3a21e0.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Apple Lyrics.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/663279809_12988579456096726305.png" data-original-width="2560" data-original-height="1380">
+</p>
+</li>
+<li>
+<p><strong>What’s This Cover?</strong>: Adds thumbnails to song lists (may cause lag).<br>
+<img src="/ruri-media/remote/1807448404_12115428146021970020_hu_fb411a8b4d59d79b.webp" srcset="/ruri-media/remote/1807448404_12115428146021970020_hu_8a5b731ea3786fbc.webp 480w, /ruri-media/remote/1807448404_12115428146021970020_hu_dd2ea99fc808e13e.webp 960w, /ruri-media/remote/1807448404_12115428146021970020_hu_fb411a8b4d59d79b.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Cover Plugin.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1807448404_12115428146021970020.png" data-original-width="2560" data-original-height="1380">
+</p>
+</li>
+<li>
+<p><strong>RuLyrics</strong>: Desktop lyrics (word-by-word, dual-line). Custom fonts/colors. Taskbar embedding (may conflict with TranslucentTB).<br>
+<img src="/ruri-media/remote/285235071_9325165347740666261_hu_3a05785ddafd1d59.webp" srcset="/ruri-media/remote/285235071_9325165347740666261_hu_7be2dafa8bc181ac.webp 480w, /ruri-media/remote/285235071_9325165347740666261_hu_3a05785ddafd1d59.webp 683w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="683" height="147" alt="Desktop Lyrics.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/285235071_9325165347740666261.png" data-original-width="683" data-original-height="147">
+</p>
+</li>
+<li>
+<p>Explore more plugins—but check GitHub Issues for conflicts/dependencies.</p>
+</li>
+</ol>
+<h2 id="wallpaper-engine">
+<a class="header-anchor" href="#wallpaper-engine"></a>
+Wallpaper Engine
+</h2><p>==Essential!==<br>
+The legendary <em>Steam小红车</em>.</p>
+<p>Pros:</p>
+<ul>
+<li><strong>Vast library</strong>: Steam Workshop offers endless free wallpapers.</li>
+<li><strong>Diversity</strong>: Videos, GIFs, web pages, etc. Many include extras like music visualizers.</li>
+<li><strong>Easy discovery</strong>: Filter by resolution, type, age rating, etc.</li>
+<li><strong>User-friendly</strong>: Steam integration means no VPNs. Most wallpapers are plug-and-play.</li>
+<li><strong>Mobile sync</strong>: Android app mirrors PC wallpapers.</li>
+</ul>
+<p><strong>Warning</strong>: Complex web/4K wallpapers can hog GPU/VRAM. Tweak FPS/effects in settings.</p>
+<p>Only con: Costs 19 RMB on Steam—a fair price.</p>
+<p><a href="https://store.steampowered.com/app/431960/Wallpaper_Engine/">Steam Store Page</a></p>
+<h2 id="translucenttb">
+<a class="header-anchor" href="#translucenttb"></a>
+TranslucentTB
+</h2><p>==Highly recommended!==<br>
+Tiny tool for transparent/acrylic taskbars. Minimal resource usage.</p>
+<p>GitHub: <a href="https://github.com/TranslucentTB/TranslucentTB">TranslucentTB</a><br>
+Chinese localization: <a href="https://github.com/kasuganosoras/TranslucentTB-CN">TranslucentTB-CN</a></p>
+<h2 id="rainmeter">
+<a class="header-anchor" href="#rainmeter"></a>
+Rainmeter
+</h2><p>==Highly recommended!==<br>
+The OG desktop widget tool. Create or import <strong>skins</strong> for:</p>
+<ul>
+<li>Hardware monitors (CPU/GPU/RAM)</li>
+<li>Audio visualizers</li>
+<li>Media players</li>
+<li>Anime trackers</li>
+<li>Image galleries</li>
+<li>etc.</li>
+</ul>
+<p>Cons:</p>
+<ul>
+<li>Too many widgets = lag</li>
+<li>Some skins are resource-heavy</li>
+<li>Requires tinkering</li>
+</ul>
+<p>Official site: <a href="https://www.rainmeter.net/">Rainmeter</a><br>
+Chinese site: <a href="https://rainmeter.cn/">Rainmeter.cn</a><br>
+GitHub: <a href="https://github.com/rainmeter/rainmeter">Rainmeter</a><br>
+Chinese forum: <a href="https://bbs.rainmeter.cn/">BBS</a></p>
+<h2 id="start11">
+<a class="header-anchor" href="#start11"></a>
+Start11
+</h2><p>Start menu/taskbar customizer:</p>
+<ul>
+<li>Revert to Win7/10 styles. Adjust colors, transparency, spacing, alignment.</li>
+<li><strong>Enhanced search</strong>: Integrates Edge tabs into results. Option to hide web content!</li>
+<li>Custom start button icons, menu backgrounds, taskbar textures.</li>
+</ul>
+<p>Cons:</p>
+<ul>
+<li>Paid (35 RMB lifetime, 30-day trial).</li>
+<li>Felt sluggish for me.</li>
+<li>Conflicts with TranslucentTB.</li>
+</ul>
+<p>Official site: <a href="https://stardock-start11.com/">Start11</a><br>
+Chinese site: <a href="https://www.start11.cn/">Start11.cn</a><br>
+Steam (mixed reviews): <a href="https://store.steampowered.com/app/1694750/Start11_v2/">Start11 v2</a></p>
+<h2 id="maple-customization-toolbox">
+<a class="header-anchor" href="#maple-customization-toolbox"></a>
+Maple Customization Toolbox
+</h2><p>File Explorer/Start menu/window美化:<br>
+Features:</p>
+<ul>
+<li>Custom fonts, light/dark modes (experimental).</li>
+<li><strong>Background images</strong> for Explorer/Start Menu/Settings.</li>
+<li>Color schemes (title bars, headers, progress bars).</li>
+<li>Icon packs (desktop/Explorer).</li>
+<li><strong>Window effects</strong>: Transparency, blur, acrylic, Mica.</li>
+<li><strong>Title bar buttons</strong>: macOS-style, rounded tabs, scrollbars.</li>
+<li>Preset sharing.</li>
+<li>Plugins for extended functionality.</li>
+</ul>
+<p>Evaluation:</p>
+<ul>
+<li>Easy to use, moderate resource usage.</li>
+<li>Plugins/configs add replayability.</li>
+<li><strong>Incompatible with TranslucentTB</strong>.</li>
+<li>Explorer crashes, missing backgrounds, unthemed toolbars (may be fixed).</li>
+<li>Low-res backgrounds. Dark mode images can obscure text.</li>
+<li>Free but not fully open-source (account required).</li>
+</ul>
+<p>Download: <a href="https://winmoes.com/tools/12948.html">枫の主题社</a></p>
+<h2 id="sapphire">
+<a class="header-anchor" href="#sapphire"></a>
+Sapphire
+</h2><p>==Highly recommended!==<br>
+Desktop icon/layout overhaul. <strong>Revamps interaction</strong>:</p>
+<ul>
+<li>Adjust grid spacing.</li>
+<li><strong>Folders-as-grids</strong> (phone-style).</li>
+<li>Custom icon/grid size, rounding, transparency.</li>
+<li>Font changes.</li>
+<li><strong>Minimal mode</strong> (hide filenames).</li>
+<li>Animations.</li>
+<li><strong>Dock栏</strong> (Mac/phone-style, vertical/horizontal).</li>
+<li><strong>Folder previews</strong> (hover to peek, click to expand in-place).</li>
+<li><strong>Steam shortcut optimization</strong>.</li>
+<li><strong>Double-click to hide icons</strong> (per-item toggle).</li>
+<li>~100 MB RAM, negligible GPU.</li>
+<li>Custom wallpapers (partial Wallpaper Engine support).</li>
+<li>Multi-monitor.</li>
+</ul>
+<p>Cons:</p>
+<ul>
+<li><strong>Advanced folder preview crashes with many files</strong> (awaiting fixes).</li>
+<li>No layout saving (though crashes don’t reset it).</li>
+<li>Windows 11 only.</li>
+<li>Overrides desktop right-click (no customization yet).</li>
+</ul>
+<p>GitHub: <a href="https://github.com/hymnly133/Sapphire-EnhancedDesktop">Sapphire-EnhancedDesktop</a></p>
+<h2 id="cursor-customization">
+<a class="header-anchor" href="#cursor-customization"></a>
+Cursor Customization
+</h2><p>Many cursor packs are shared online. Pick your vibe. Installation is simple.</p>
+<p>Two recommendations (subtle yet unique):</p>
+<ol>
+<li><strong>Genshin Nahida cursor</strong>: <a href="https://www.bilibili.com/video/BV14P411c7ap/">Bilibili video</a></li>
+<li><strong>Blue Archive Millennium cursor</strong> (simple/cute, currently using):<br>
+GitHub: <a href="https://github.com/makipom/BlueArchive-Cursors">BlueArchive-Cursors</a></li>
+</ol>
+        
+        <hr><p>Published on 2024-09-07 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-11-21</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>Author: </strong> 孤筝</p>
+<p><strong>Title: </strong> Windows Customization Journey</p>
+
+<p><strong>Published: </strong> 2024-09-07</p>
+<p><strong>Updated: </strong> 2026-11-21</p>
+<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>OtherNotes</category></item><item><title>Ansys HFSS Beginner's Systematic Hands-On Tutorial</title><link>https://www.guzhengsvt.cn/en/post/othernotes/ansys-hfss-tutorial/</link><pubDate>Sat, 28 Mar 2026 17:40:00 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/ansys-hfss-tutorial/</guid><description>
+<![CDATA[<h1>Ansys HFSS Beginner's Systematic Hands-On Tutorial</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <blockquote>
 <p><strong>Design Note</strong>: Aimed at university students with strong learning ability, this tutorial outline deliberately de-emphasizes mechanical &ldquo;step-by-step screenshots&rdquo; and instead focuses on the underlying electromagnetics and numerical computation logic of <em>why</em> things are set up this way. Mastering the physical and mathematical core is the key to applying knowledge flexibly.</p>
@@ -710,16 +976,16 @@
 </li>
 </ul>
         
-        <hr><p>Published on 2026-03-28 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-03-28</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2026-03-28 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-08-18</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> Ansys HFSS Beginner&#39;s Systematic Hands-On Tutorial</p>
 
 <p><strong>Published: </strong> 2026-03-28</p>
-<p><strong>Updated: </strong> 2026-03-28</p>
+<p><strong>Updated: </strong> 2026-08-18</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>Getting into Amateur Radio from Scratch</title><link>https://www.guzhengsvt.cn/en/post/othernotes/the-path-to-amateur-radio-from-scratch/</link><pubDate>Tue, 03 Jun 2025 20:44:15 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/the-path-to-amateur-radio-from-scratch/</guid><description>
-<![CDATA[<h1>Getting into Amateur Radio from Scratch</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>OtherNotes</category></item><item><title>Getting into Amateur Radio from Scratch</title><link>https://www.guzhengsvt.cn/en/post/othernotes/the-path-to-amateur-radio-from-scratch/</link><pubDate>Tue, 03 Jun 2025 20:44:15 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/the-path-to-amateur-radio-from-scratch/</guid><description>
+<![CDATA[<h1>Getting into Amateur Radio from Scratch</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <h2 id="getting-the-class-a-operator-certificate">
 <a class="header-anchor" href="#getting-the-class-a-operator-certificate"></a>
@@ -857,16 +1123,113 @@ To take the Class C exam, one must have had an HF station established for 18 mon
 Maybe I will save up for a Xiegu, or perhaps build a μSDX myself.</p>
 
         
-        <hr><p>Published on 2025-06-03 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-11-11</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2025-06-03 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-03-27</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> Getting into Amateur Radio from Scratch</p>
 
 <p><strong>Published: </strong> 2025-06-03</p>
-<p><strong>Updated: </strong> 2025-11-11</p>
+<p><strong>Updated: </strong> 2026-03-27</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>Building a NAS with an Old Computer and fnOS</title><link>https://www.guzhengsvt.cn/en/post/othernotes/use-old-computers-and-fnos-to-build-your-own-nas/</link><pubDate>Thu, 16 Oct 2025 23:04:15 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/use-old-computers-and-fnos-to-build-your-own-nas/</guid><description>
-<![CDATA[<h1>Building a NAS with an Old Computer and fnOS</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>OtherNotes</category></item><item><title>QSL Card Gallery</title><link>https://www.guzhengsvt.cn/en/post/othernotes/qsl-card-exhibition/</link><pubDate>Thu, 21 Aug 2025 18:44:15 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/qsl-card-exhibition/</guid><description>
+<![CDATA[<h1>QSL Card Gallery</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <h2 id="1-noa-1">
+<a class="header-anchor" href="#1-noa-1"></a>
+1. Noa-1
+</h2><p><img src="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_36e935bd47987e3c.webp" srcset="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_3b53e1936817b96e.webp 480w, /ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_a753b4e593542a37.webp 960w, /ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_36e935bd47987e3c.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="Noa-1" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247.jpg" data-original-width="3402" data-original-height="2220">
+</p>
+<p><img src="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b42e51759bf3f7ba.webp" srcset="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_4cd3f3f4156e01a8.webp 480w, /ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b49b1225761340c0.webp 960w, /ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b42e51759bf3f7ba.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="Noa-2.jpeg" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341.jpg" data-original-width="3402" data-original-height="2220">
+</p>
+<h3 id="design-notes">
+<a class="header-anchor" href="#design-notes"></a>
+Design Notes
+</h3><p>This one is based on 生盐诺亚 from <em><strong>Blue Archive</strong></em>, one of my favorite characters.</p>
+<ul>
+<li>The front uses a screenshot from Noa&rsquo;s memorial lobby. She is writing by hand on the floor-to-ceiling window a line from <em>Le Spleen de Paris</em>, specifically &ldquo;The Stranger,&rdquo; by the nineteenth-century French modernist poet Charles Pierre Baudelaire.</li>
+</ul>
+<blockquote>
+<p>Qui aimes-tu le mieux, homme énigmatique, dis?<br>
+Enigmatic man, tell me, whom do you love best?</p>
+</blockquote>
+<p>After that line, I added the ITU zone, CQ zone, and Maidenhead grid. I tried to use a handwriting-style font and stretch it with perspective so the text would look like it had really been written on the glass.</p>
+<ul>
+<li>On the back, besides the standard QSO information fields, I added a QR code linking to my blog. The background image is a screenshot from an official BA Noa video.</li>
+<li><strong>Warning:</strong> I accidentally wrote <em>UCT</em> instead of <em>UTC</em> in the time-zone field. I did not notice it until the next card was already printed. If I ever print a second batch, I will fix it.</li>
+</ul>
+<h3 id="print-batch">
+<a class="header-anchor" href="#print-batch"></a>
+Print Batch
+</h3><ul>
+<li>Batch 1: 200 cards on 300g coated business-card stock, with rounded corners, printed by 久美印业 on Taobao.
+<ul>
+<li>The cards are not stiff enough, and the back side is hard to write on.</li>
+<li>Still plenty left.</li>
+</ul>
+</li>
+</ul>
+<h2 id="2-dfh">
+<a class="header-anchor" href="#2-dfh"></a>
+2. DFH
+</h2><p><img src="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070_hu_420808e398cf1f1c.webp" srcset="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070_hu_5efd2acb6c92e0f2.webp 480w, /ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070_hu_c9b4d196af04a95.webp 960w, /ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070_hu_420808e398cf1f1c.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="DFH-1" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070.png" data-original-width="3402" data-original-height="2220">
+</p>
+<p><img src="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270_hu_f89a0462aa04b56.webp" srcset="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270_hu_d7413c1fa7ff7344.webp 480w, /ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270_hu_40b8d0573b15d29c.webp 960w, /ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270_hu_f89a0462aa04b56.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="DFH-2" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270.png" data-original-width="3402" data-original-height="2220">
+</p>
+<h3 id="design-notes-1">
+<a class="header-anchor" href="#design-notes-1"></a>
+Design Notes
+</h3><p>The whole design draws from the space-history lyric adaptation song <a href="https://www.bilibili.com/video/BV129mGY3Efe/">《东方红的心脏》</a> by the BiliBili creator <strong>炙弹冰</strong>, itself based on <strong><a href="https://music.163.com/#/song?id=1907751320">シリウスの心臓(天狼星的心脏)</a></strong> by <a href="https://music.163.com/#/artist?id=51020133">ヰ世界情緒</a>.</p>
+<ul>
+<li>The girl on the right side of the front is the illustration used for 《东方红的心脏》, a personified version of the Dong Fang Hong satellite.</li>
+<li>On the left side of the front are two overlapping satellites. The solid one on the left is a screenshot of a 3D model of Dong Fang Hong 1. The colorful one on the right was generated from that image using the <a href="https://lab.magiconch.com/one-last-image/">One Last Image Louvre Generator</a>, producing a gradient look reminiscent of the <em><strong>One Last Kiss</strong></em> cover.</li>
+<li>The red and blue elliptical rings around the satellite are written in Morse code. The red one says &ldquo;Long live the People&rsquo;s Republic of China,&rdquo; and the blue one says &ldquo;Long live the great unity of the people of the world,&rdquo; following the wording in the 1955 <em>Standard Telegraph Codebook</em>.</li>
+<li>The date on the solid satellite marks the launch of Dong Fang Hong 1 on April 24, 1970, and the day it stopped broadcasting &ldquo;The East Is Red&rdquo; on May 14. That was the satellite&rsquo;s brief life, but also the beginning of China&rsquo;s rise in space.</li>
+<li>The date on the colored satellite refers to the British bombardment of Macau on June 21, 1840, which opened the First Opium War, and extends to the founding of the People&rsquo;s Republic of China on October 1, 1949, when the Chinese people finally stood up. It carries not only the humiliation of China&rsquo;s modern history, but also the broader anti-imperialist struggles of many Third World countries seeking independence.</li>
+<li>The satellite and the girl are separated by two sine curves symbolizing radio waves.</li>
+<li>Compared with <a href="/en/post/othernotes/qsl-card-exhibition/#1-noa-1">Noa-1</a>, this design adds an NFC mark on the back. I plan to add NFC tags to future cards so they can store card data, QSO data, or even trigger music and video playback automatically.</li>
+<li>The line below the email on the back, &ldquo;How is one to live through a life wrapped in haze? Cast off hesitation, for the morning sun is both you and me,&rdquo; is a lyric from 《东方红的心脏》 that I love very much.</li>
+<li>In the lower-right corner on the back, I added a short numbered score of <em>The East Is Red</em> to echo the Dong Fang Hong 1 theme of the card.</li>
+</ul>
+<p>I also designed a PCB version of this card. It includes an NFC chip and antenna coil, and I placed a red LED at the chest of the figure on the front. When a phone scans it at close range, the LED lights up, which fits the &ldquo;Heart of Dong Fang Hong&rdquo; theme perfectly.<br>
+Because the cost is high, I plan to give the PCB version only to the first station I work in each call area, or to the first station contacted through a given operating mode.</p>
+<p>The inscription on the Monument to the People&rsquo;s Heroes reads:</p>
+<blockquote>
+<p>Eternal glory to the people&rsquo;s heroes who laid down their lives in the People&rsquo;s Liberation War and the people&rsquo;s revolution over the past three years!<br>
+Eternal glory to the people&rsquo;s heroes who laid down their lives in the People&rsquo;s Liberation War and the people&rsquo;s revolution over the past thirty years!<br>
+Going back further to 1840, eternal glory to the people&rsquo;s heroes who laid down their lives in every struggle against internal and external enemies, for national independence and for the freedom and happiness of the people!</p>
+</blockquote>
+<p>Even today, the Dong Fang Hong satellite is still in orbit, quietly witnessing seas turn into mulberry fields.</p>
+<h3 id="print-batch-1">
+<a class="header-anchor" href="#print-batch-1"></a>
+Print Batch
+</h3><p><strong>Paper version:</strong></p>
+<ul>
+<li>Batch 1: 150 cards on 350g pearlescent paper, rounded corners, printed via 未来既是未来 on Xianyu
+<ul>
+<li>Plenty left</li>
+</ul>
+</li>
+</ul>
+<p><strong>PCB version:</strong></p>
+<ul>
+<li>Batch 1: 50 cards with colored silkscreen from JLCPCB, NT3H2111W0FHKH XQF, rounded corners
+<ul>
+<li>Plenty left</li>
+</ul>
+</li>
+</ul>
+
+        
+        <hr><p>Published on 2025-08-21 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-03-27</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>Author: </strong> 孤筝</p>
+<p><strong>Title: </strong> QSL Card Gallery</p>
+
+<p><strong>Published: </strong> 2025-08-21</p>
+<p><strong>Updated: </strong> 2026-03-27</p>
+<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>OtherNotes</category></item><item><title>Building a NAS with an Old Computer and fnOS</title><link>https://www.guzhengsvt.cn/en/post/othernotes/use-old-computers-and-fnos-to-build-your-own-nas/</link><pubDate>Thu, 16 Oct 2025 23:04:15 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/use-old-computers-and-fnos-to-build-your-own-nas/</guid><description>
+<![CDATA[<h1>Building a NAS with an Old Computer and fnOS</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <h2 id="preface">
 <a class="header-anchor" href="#preface"></a>
@@ -1017,266 +1380,287 @@ The next things I want to play with are dashboards, domain names, reverse proxyi
 </p>
 
         
-        <hr><p>Published on 2025-10-16 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-10-16</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2025-10-16 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-03-27</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> Building a NAS with an Old Computer and fnOS</p>
 
 <p><strong>Published: </strong> 2025-10-16</p>
-<p><strong>Updated: </strong> 2025-10-16</p>
+<p><strong>Updated: </strong> 2026-03-27</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>QSL Card Gallery</title><link>https://www.guzhengsvt.cn/en/post/othernotes/qsl-card-exhibition/</link><pubDate>Thu, 21 Aug 2025 18:44:15 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/qsl-card-exhibition/</guid><description>
-<![CDATA[<h1>QSL Card Gallery</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>OtherNotes</category></item><item><title>Obsidian Basics</title><link>https://www.guzhengsvt.cn/en/post/othernotes/obsidian%E5%9F%BA%E7%A1%80/</link><pubDate>Tue, 27 Jun 2023 00:41:26 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/obsidian%E5%9F%BA%E7%A1%80/</guid><description>
+<![CDATA[<h1>Obsidian Basics</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
-          <h2 id="1-noa-1">
-<a class="header-anchor" href="#1-noa-1"></a>
-1. Noa-1
-</h2><p><img src="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_36e935bd47987e3c.webp" srcset="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_3b53e1936817b96e.webp 480w, /ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_a753b4e593542a37.webp 960w, /ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_36e935bd47987e3c.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="Noa-1" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247.jpg" data-original-width="3402" data-original-height="2220">
-</p>
-<p><img src="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b42e51759bf3f7ba.webp" srcset="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_4cd3f3f4156e01a8.webp 480w, /ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b49b1225761340c0.webp 960w, /ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b42e51759bf3f7ba.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="Noa-2.jpeg" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341.jpg" data-original-width="3402" data-original-height="2220">
-</p>
-<h3 id="design-notes">
-<a class="header-anchor" href="#design-notes"></a>
-Design Notes
-</h3><p>This one is based on 生盐诺亚 from <em><strong>Blue Archive</strong></em>, one of my favorite characters.</p>
+          <p><a href="https://publish.obsidian.md/help-zh/%E7%94%B1%E6%AD%A4%E5%BC%80%E5%A7%8B">Obsidian Chinese Help</a></p>
+<h2 id="interface">
+<a class="header-anchor" href="#interface"></a>
+Interface
+</h2><p><a href="https://zhuanlan.zhihu.com/p/428519519">Want to master Obsidian in one hour? This guide is all you need. [Complete Step-by-Step Obsidian Tutorial] - Zhihu</a><br>
+Create vault folder → Create note category folders within vault → Organize notes<br>
+Obsidian Help<br>
+Top bar of notes → Vertical three-dot menu → Split view<br>
+<a href="https://zhuanlan.zhihu.com/p/409409946">Wyatt: Building Your Workspace [Complete Step-by-Step Obsidian Tutorial] 216 upvotes · 7 comments<img src="/ruri-media/remote/v2-2323eabf712e3ebaae40c322ec18dde0_180x120_15600716634514056245_hu_3ec85f0e5ea05d6a.webp" srcset="/ruri-media/remote/v2-2323eabf712e3ebaae40c322ec18dde0_180x120_15600716634514056245_hu_3ec85f0e5ea05d6a.webp 480w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="480" height="258" alt="" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/v2-2323eabf712e3ebaae40c322ec18dde0_180x120_15600716634514056245.png" data-original-width="480" data-original-height="258">
+</a><br>
+View outline in top-left corner</p>
+<h2 id="plugins-to-be-explored">
+<a class="header-anchor" href="#plugins-to-be-explored"></a>
+Plugins (To Be Explored)
+</h2><p><a href="https://zhuanlan.zhihu.com/p/403001135">Wyatt: How to Install Plugins? [Complete Step-by-Step Obsidian Tutorial] 264 upvotes · 63 comments<img src="/ruri-media/remote/v2-51f1cdbc1b5891f62958cdb379dc5561_180x120_16373956950207835607_hu_3b9343c3f8bdd418.webp" srcset="/ruri-media/remote/v2-51f1cdbc1b5891f62958cdb379dc5561_180x120_16373956950207835607_hu_3b9343c3f8bdd418.webp 480w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="480" height="258" alt="" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/v2-51f1cdbc1b5891f62958cdb379dc5561_180x120_16373956950207835607.png" data-original-width="480" data-original-height="258">
+</a></p>
+<h2 id="text-formatting">
+<a class="header-anchor" href="#text-formatting"></a>
+Text Formatting
+</h2><p>Use <code># + space</code> for headings. More <code>#</code> = lower heading level.</p>
+<h4 id="emphasis">
+<a class="header-anchor" href="#emphasis"></a>
+Emphasis
+</h4><p><em>Italic</em><br>
+<em>Alternative italic syntax (English underscores)</em></p>
+<h4 id="bold">
+<a class="header-anchor" href="#bold"></a>
+Bold
+</h4><p><strong>Bold example (double asterisks)</strong><br>
+<strong>Or double underscores</strong></p>
+<h4 id="combined-usage">
+<a class="header-anchor" href="#combined-usage"></a>
+Combined Usage
+</h4><p><em>This is <strong>italic + bold</strong></em></p>
+<h4 id="strikethrough">
+<a class="header-anchor" href="#strikethrough"></a>
+Strikethrough
+</h4><p><del>Since we&rsquo;re pursuing excitement, let&rsquo;s go all the way</del></p>
+<h4 id="highlight">
+<a class="header-anchor" href="#highlight"></a>
+Highlight
+</h4><p>==Sparse shadows slant across clear shallow water; subtle fragrance wafts under moonlit dusk==</p>
+<h4 id="footnotes">
+<a class="header-anchor" href="#footnotes"></a>
+Footnotes
+</h4><p>Text<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>Text</p>
+<h4 id="comments">
+<a class="header-anchor" href="#comments"></a>
+Comments
+</h4><ul>
+<li>Inline comments<br>
+%%This is an inline comment%%</li>
+<li>Multi-line comments<br>
+%%<br>
+You are the mist of an April dawn<br>
+Twilight carries the softness of wind<br>
+Stars twinkle unintentionally<br>
+Fine rain dots the flowers<br>
+%%</li>
+</ul>
+<h2 id="lists">
+<a class="header-anchor" href="#lists"></a>
+Lists
+</h2><ul>
+<li>Unordered list
 <ul>
-<li>The front uses a screenshot from Noa&rsquo;s memorial lobby. She is writing by hand on the floor-to-ceiling window a line from <em>Le Spleen de Paris</em>, specifically &ldquo;The Stranger,&rdquo; by the nineteenth-century French modernist poet Charles Pierre Baudelaire.</li>
+<li>Hyphen + space</li>
+<li>Tab + hyphen + space to indent as sub-item</li>
+</ul>
+</li>
+<li>Ordered list
+<ol>
+<li>Number + period + space</li>
+<li>Similarly, tab + number + period + space for indentation</li>
+<li></li>
+</ol>
+</li>
+</ul>
+<h2 id="images">
+<a class="header-anchor" href="#images"></a>
+Images
+</h2><ul>
+<li>
+$$![Engelbart](image_URL)$$</li>
+<li>![[Pasted image 20230625203344.png]]</li>
+<li>Adjust width
+<ul>
+<li>
+$$![Engelbart|100](image_link)$$</li>
+<li>![[Pasted image 20230625203536.png]]</li>
+</ul>
+</li>
+</ul>
+<h2 id="external-links">
+<a class="header-anchor" href="#external-links"></a>
+External Links
+</h2><h4 id="linking-to-notesimages-in-vault">
+<a class="header-anchor" href="#linking-to-notesimages-in-vault"></a>
+Linking to notes/images in vault
+</h4><ul>
+<li>$http://obsidian.md - automatic!$
+<ul>
+<li><em>Web link (URL displayed as-is, $ for formatting only)</em></li>
+</ul>
+</li>
+<li>$[obsidian](http://obsidian.md)$
+<ul>
+<li><em>Web link (display text in brackets)</em></li>
+</ul>
+</li>
+</ul>
+<h4 id="obsidian-url">
+<a class="header-anchor" href="#obsidian-url"></a>
+Obsidian URL
+</h4><p>Obsidian URIs typically follow this format:<br>
+</p>
+$$obsidian://action?param1=value&amp;param2=value$$<p><br>
+Where <code>action</code> specifies the operation and <code>value</code> are parameters.<br>
+Example for opening a note:<br>
+</p>
+$$[Note name alias](obsidian://open?path=absolute_note_path)$$<p><br>
+<strong>Note: Use correct brackets/colons (Chinese/English)</strong><br>
+Example:<br>
+<a href="#ZgotmplZ">Open Calculus</a><br>
+Here, <code>path</code> requires absolute file path.</p>
+<ul>
+<li><em>Open vault (folder only, no specific file)</em><br>
+
+$$[name](obsidian://open?vault=vault_name/vault_ID)$$<br>
+<a href="#ZgotmplZ">Open Notes Folder</a></li>
+<li><em>Open Calculus under Math folder (<strong>.md</strong> extension optional)</em><br>
+<a href="#ZgotmplZ">Calculus</a></li>
+</ul>
+<h4 id="others">
+<a class="header-anchor" href="#others"></a>
+Others
+</h4><ul>
+<li>
+<p>Escape spaces in URLs as <code>%20</code></p>
+<ul>
+<li>The <code>%</code> in <code>%20</code> must be escaped as <code>\%</code></li>
+</ul>
+</li>
+<li>
+<p>Alternatively, wrap space-containing content with <code>&lt;&gt;</code></p>
+</li>
+<li>
+<p>Blockquote<br>
+</p>
+$$&gt; Quoted content$$<p><br>
+</p>
+$$\ Source$$<p><br>
+Example:</p>
+</li>
 </ul>
 <blockquote>
-<p>Qui aimes-tu le mieux, homme énigmatique, dis?<br>
-Enigmatic man, tell me, whom do you love best?</p>
+<p>Time is a one-way journey; both good and bad are scenery.<br>
+\ — &ldquo;Time Thief&rdquo; by Jin Wenqi</p>
 </blockquote>
-<p>After that line, I added the ITU zone, CQ zone, and Maidenhead grid. I tried to use a handwriting-style font and stretch it with perspective so the text would look like it had really been written on the glass.</p>
 <ul>
-<li>On the back, besides the standard QSO information fields, I added a QR code linking to my blog. The background image is a screenshot from an official BA Noa video.</li>
-<li><strong>Warning:</strong> I accidentally wrote <em>UCT</em> instead of <em>UTC</em> in the time-zone field. I did not notice it until the next card was already printed. If I ever print a second batch, I will fix it.</li>
-</ul>
-<h3 id="print-batch">
-<a class="header-anchor" href="#print-batch"></a>
-Print Batch
-</h3><ul>
-<li>Batch 1: 200 cards on 300g coated business-card stock, with rounded corners, printed by 久美印业 on Taobao.
-<ul>
-<li>The cards are not stiff enough, and the back side is hard to write on.</li>
-<li>Still plenty left.</li>
-</ul>
+<li>
+<p>Inline code<br>
+<code>#include&lt;stdc++.h&gt;</code></p>
+</li>
+<li>
+<p>Code block<br>
+<em>Obsidian recognizes content wrapped in six backticks as code blocks and formats them accordingly. Code blocks support syntax highlighting—declare the language on the first line (after opening backticks) for specific highlighting.</em></p>
 </li>
 </ul>
-<h2 id="2-dfh">
-<a class="header-anchor" href="#2-dfh"></a>
-2. DFH
-</h2><p><img src="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070_hu_420808e398cf1f1c.webp" srcset="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070_hu_5efd2acb6c92e0f2.webp 480w, /ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070_hu_c9b4d196af04a95.webp 960w, /ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070_hu_420808e398cf1f1c.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="DFH-1" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-1_4813663219865379070.png" data-original-width="3402" data-original-height="2220">
-</p>
-<p><img src="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270_hu_f89a0462aa04b56.webp" srcset="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270_hu_d7413c1fa7ff7344.webp 480w, /ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270_hu_40b8d0573b15d29c.webp 960w, /ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270_hu_f89a0462aa04b56.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="DFH-2" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/%E4%B8%9C%E6%96%B9%E7%BA%A2%E7%9A%84%E5%BF%83%E8%84%8F-2-%E6%9B%B4%E6%AD%A3_3231317461034246270.png" data-original-width="3402" data-original-height="2220">
-</p>
-<h3 id="design-notes-1">
-<a class="header-anchor" href="#design-notes-1"></a>
-Design Notes
-</h3><p>The whole design draws from the space-history lyric adaptation song <a href="https://www.bilibili.com/video/BV129mGY3Efe/">《东方红的心脏》</a> by the BiliBili creator <strong>炙弹冰</strong>, itself based on <strong><a href="https://music.163.com/#/song?id=1907751320">シリウスの心臓(天狼星的心脏)</a></strong> by <a href="https://music.163.com/#/artist?id=51020133">ヰ世界情緒</a>.</p>
-<ul>
-<li>The girl on the right side of the front is the illustration used for 《东方红的心脏》, a personified version of the Dong Fang Hong satellite.</li>
-<li>On the left side of the front are two overlapping satellites. The solid one on the left is a screenshot of a 3D model of Dong Fang Hong 1. The colorful one on the right was generated from that image using the <a href="https://lab.magiconch.com/one-last-image/">One Last Image Louvre Generator</a>, producing a gradient look reminiscent of the <em><strong>One Last Kiss</strong></em> cover.</li>
-<li>The red and blue elliptical rings around the satellite are written in Morse code. The red one says &ldquo;Long live the People&rsquo;s Republic of China,&rdquo; and the blue one says &ldquo;Long live the great unity of the people of the world,&rdquo; following the wording in the 1955 <em>Standard Telegraph Codebook</em>.</li>
-<li>The date on the solid satellite marks the launch of Dong Fang Hong 1 on April 24, 1970, and the day it stopped broadcasting &ldquo;The East Is Red&rdquo; on May 14. That was the satellite&rsquo;s brief life, but also the beginning of China&rsquo;s rise in space.</li>
-<li>The date on the colored satellite refers to the British bombardment of Macau on June 21, 1840, which opened the First Opium War, and extends to the founding of the People&rsquo;s Republic of China on October 1, 1949, when the Chinese people finally stood up. It carries not only the humiliation of China&rsquo;s modern history, but also the broader anti-imperialist struggles of many Third World countries seeking independence.</li>
-<li>The satellite and the girl are separated by two sine curves symbolizing radio waves.</li>
-<li>Compared with <a href="/en/post/othernotes/qsl-card-exhibition/#1-noa-1">Noa-1</a>, this design adds an NFC mark on the back. I plan to add NFC tags to future cards so they can store card data, QSO data, or even trigger music and video playback automatically.</li>
-<li>The line below the email on the back, &ldquo;How is one to live through a life wrapped in haze? Cast off hesitation, for the morning sun is both you and me,&rdquo; is a lyric from 《东方红的心脏》 that I love very much.</li>
-<li>In the lower-right corner on the back, I added a short numbered score of <em>The East Is Red</em> to echo the Dong Fang Hong 1 theme of the card.</li>
-</ul>
-<p>I also designed a PCB version of this card. It includes an NFC chip and antenna coil, and I placed a red LED at the chest of the figure on the front. When a phone scans it at close range, the LED lights up, which fits the &ldquo;Heart of Dong Fang Hong&rdquo; theme perfectly.<br>
-Because the cost is high, I plan to give the PCB version only to the first station I work in each call area, or to the first station contacted through a given operating mode.</p>
-<p>The inscription on the Monument to the People&rsquo;s Heroes reads:</p>
-<blockquote>
-<p>Eternal glory to the people&rsquo;s heroes who laid down their lives in the People&rsquo;s Liberation War and the people&rsquo;s revolution over the past three years!<br>
-Eternal glory to the people&rsquo;s heroes who laid down their lives in the People&rsquo;s Liberation War and the people&rsquo;s revolution over the past thirty years!<br>
-Going back further to 1840, eternal glory to the people&rsquo;s heroes who laid down their lives in every struggle against internal and external enemies, for national independence and for the freedom and happiness of the people!</p>
-</blockquote>
-<p>Even today, the Dong Fang Hong satellite is still in orbit, quietly witnessing seas turn into mulberry fields.</p>
-<h3 id="print-batch-1">
-<a class="header-anchor" href="#print-batch-1"></a>
-Print Batch
-</h3><p><strong>Paper version:</strong></p>
-<ul>
-<li>Batch 1: 150 cards on 350g pearlescent paper, rounded corners, printed via 未来既是未来 on Xianyu
-<ul>
-<li>Plenty left</li>
-</ul>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-C++" data-lang="C++"><span class="line"><span class="cl"><span class="cp">#include&lt;stdc++.h&gt;  
+</span></span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="k">namespace</span> <span class="n">std</span><span class="p">;</span>  
+</span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">(){</span>  
+</span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">a</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>  
+</span></span><span class="line"><span class="cl">    <span class="k">for</span><span class="p">(</span><span class="kt">int</span> <span class="n">b</span><span class="o">=</span><span class="mi">2</span><span class="p">;</span><span class="n">b</span><span class="o">&lt;</span><span class="mi">10</span><span class="p">;</span><span class="n">b</span><span class="o">++</span><span class="p">){</span>  
+</span></span><span class="line"><span class="cl">        <span class="n">a</span><span class="o">+=</span><span class="n">b</span><span class="p">;</span>  
+</span></span><span class="line"><span class="cl">        <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="n">a</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>  
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>  
+</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>  
+</span></span><span class="line"><span class="cl"><span class="p">}</span>  
+</span></span></code></pre></div><p><a href="https://en.wikipedia.org/wiki/Percent-encoding">More encoding standards</a></p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Corresponding footnote<br>
+Footnotes can span multiple lines using indentation&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
 </li>
-</ul>
-<p><strong>PCB version:</strong></p>
-<ul>
-<li>Batch 1: 50 cards with colored silkscreen from JLCPCB, NT3H2111W0FHKH XQF, rounded corners
-<ul>
-<li>Plenty left</li>
-</ul>
-</li>
-</ul>
+</ol>
+</div>
 
         
-        <hr><p>Published on 2025-08-21 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-08-21</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2023-06-27 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> QSL Card Gallery</p>
+<p><strong>Title: </strong> Obsidian Basics</p>
 
-<p><strong>Published: </strong> 2025-08-21</p>
-<p><strong>Updated: </strong> 2025-08-21</p>
+<p><strong>Published: </strong> 2023-06-27</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>Typecho Comments Import to Waline</title><link>https://www.guzhengsvt.cn/en/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</link><pubDate>Sat, 19 Apr 2025 16:56:24 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</guid><description>
-<![CDATA[<h1>Typecho Comments Import to Waline</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>OtherNotes</category></item><item><title>Automatic Dial-up Internet Connection and Task Scheduler</title><link>https://www.guzhengsvt.cn/en/post/othernotes/%E8%87%AA%E5%8A%A8%E6%8B%A8%E5%8F%B7%E4%B8%8A%E7%BD%91%E4%B8%8E%E4%BB%BB%E5%8A%A1%E8%AE%A1%E5%88%92%E7%A8%8B%E5%BA%8F/</link><pubDate>Wed, 12 Jun 2024 19:34:52 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/%E8%87%AA%E5%8A%A8%E6%8B%A8%E5%8F%B7%E4%B8%8A%E7%BD%91%E4%B8%8E%E4%BB%BB%E5%8A%A1%E8%AE%A1%E5%88%92%E7%A8%8B%E5%BA%8F/</guid><description>
+<![CDATA[<h1>Automatic Dial-up Internet Connection and Task Scheduler</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
-          <p>A couple of days ago, I migrated my blog posts from Typecho to Hugo. Just setting up the Front Matter parameters and reconfiguring image links took considerable effort.<br>
-The value of a blog lies first in its articles, followed closely by its comments. Comments are proof that the blog has made an impact in both the digital and real worlds, carrying the interactions between people. More personally, comments from all corners of the globe are precious memories and a part of what makes &ldquo;me&rdquo;.<br>
-Thus, it&rsquo;s essential to copy the original comments to the corresponding articles on the new site.</p>
-<h2 id="configuring-waline">
-<a class="header-anchor" href="#configuring-waline"></a>
-Configuring Waline
-</h2><p>Unlike dynamic blogs like WordPress or Typecho, static blogs can only rely on external comment systems. There are many options, each with its pros and cons. After referring to <a href="https://cloud.tencent.com/developer/article/2196035">this article</a> and checking the official websites of various comment systems, I ultimately chose <a href="https://waline.js.org">Waline</a>.<br>
-Waline&rsquo;s <a href="https://waline.js.org/guide/get-started/">Chinese documentation</a> is detailed and comprehensive. After setting up the <a href="https://leancloud.app">LeanCloud</a> database and <a href="https://vercel.com/">Vercel</a> server, you can access the comment management dashboard at <code>https://&lt;your-server-domain&gt;/ui/</code>. Register as an administrator for the first time, where you can manage comments and users.</p>
-<h2 id="exporting-typecho-comments">
-<a class="header-anchor" href="#exporting-typecho-comments"></a>
-Exporting Typecho Comments
-</h2><p>Typecho is quite old, with a smaller user base compared to more active communities like Hexo or WordPress. There&rsquo;s also very little documentation available online.<br>
-The only solution I found was a plugin called <a href="https://github.com/lizheming/typecho-export-valine">Export2Valine</a> (also mentioned in Waline&rsquo;s documentation) by <a href="https://imnerd.org">Yi Hong Yuan Luo</a>, which exports Typecho comments to Valine.<br>
-However, it hasn&rsquo;t been updated in three years, and testing showed it only imports the first comment. Looking at the exported <code>jsonl</code> file, it&rsquo;s clear that all comment data was fully exported.</p>
-<p>First, install the plugin in Typecho (make sure to rename the plugin folder to &ldquo;Export2Valine&rdquo;!).</p>
-<p>Referencing <a href="https://www.imwxz.com/posts/74f52ab0.html">this article</a> about migrating from Typecho to Hexo, the plugin is outdated and requires some modifications.<br>
-Locate <code>Action.php</code> in the plugin folder and modify lines 42 onwards as follows (to track parent comments):</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-php" data-lang="php"><span class="line"><span class="cl"><span class="nv">$arr</span> <span class="o">=</span> <span class="k">array</span><span class="p">(</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;objectId&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;coid&#34;</span><span class="p">],</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;QQAvatar&#34;</span> <span class="o">=&gt;</span> <span class="s2">&#34;&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;comment&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;text&#34;</span><span class="p">],</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;insertedAt&#34;</span> <span class="o">=&gt;</span> <span class="k">array</span><span class="p">(</span>
-</span></span><span class="line"><span class="cl">    <span class="s2">&#34;__type&#34;</span> <span class="o">=&gt;</span> <span class="s2">&#34;Date&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="s2">&#34;iso&#34;</span> <span class="o">=&gt;</span> <span class="nv">$time</span>
-</span></span><span class="line"><span class="cl">  <span class="p">),</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;createdAt&#34;</span> <span class="o">=&gt;</span> <span class="nv">$time</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;updatedAt&#34;</span> <span class="o">=&gt;</span> <span class="nv">$time</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;ip&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;ip&#34;</span><span class="p">],</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;link&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;url&#34;</span><span class="p">],</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;mail&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;mail&#34;</span><span class="p">],</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;nick&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;author&#34;</span><span class="p">],</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;ua&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;agent&#34;</span><span class="p">],</span>
-</span></span><span class="line"><span class="cl">  <span class="s2">&#34;url&#34;</span> <span class="o">=&gt;</span> <span class="s2">&#34;/</span><span class="si">{</span><span class="nv">$slug</span><span class="si">}</span><span class="s2">.html&#34;</span>
-</span></span><span class="line"><span class="cl"><span class="p">);</span>
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="k">if</span><span class="p">(</span><span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;parent&#34;</span><span class="p">])</span> <span class="p">{</span>
-</span></span><span class="line"><span class="cl">  <span class="nv">$arr</span><span class="p">[</span><span class="s2">&#34;pid&#34;</span><span class="p">]</span> <span class="o">=</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;parent&#34;</span><span class="p">];</span>
-</span></span><span class="line"><span class="cl">  <span class="nv">$arr</span><span class="p">[</span><span class="s2">&#34;rid&#34;</span><span class="p">]</span> <span class="o">=</span> <span class="nv">$this</span><span class="o">-&gt;</span><span class="na">getRootId</span><span class="p">(</span><span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;coid&#34;</span><span class="p">]);</span>
-</span></span><span class="line"><span class="cl"><span class="p">}</span>
-</span></span></code></pre></div><p>No other changes are needed.<br>
-Next, go to Typecho&rsquo;s admin panel → Console → Export Comments. Open the downloaded <code>jsonl</code> file and delete the header line:<br>
-<code>#filetype:JSON-streaming {&quot;type&quot;:&quot;Class&quot;,&quot;class&quot;:&quot;Comment&quot;}\n\n</code>.<br>
-Save the file, close it, and change the file extension to <code>.json</code>.</p>
-<h2 id="fixing-the-json-format">
-<a class="header-anchor" href="#fixing-the-json-format"></a>
-Fixing the JSON Format
-</h2><p>The exported <code>jsonl</code> file contains escaped Chinese characters and is a single line, making it hard to read.<br>
-To convert it into a more readable, editable, and importable <code>json</code> format, use your editor&rsquo;s <strong>Find and Replace</strong> feature to replace <code>}\n{</code> with:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="err">},</span>
-</span></span><span class="line"><span class="cl"><span class="p">{</span>
-</span></span></code></pre></div><p>In Xcode, you can insert line breaks by clicking the small magnifying glass icon on the left.</p>
-<p>Now, each line represents one comment object.</p>
-<p>Similarly, to separate the fields within each comment object, replace <code>&quot;,&quot;</code> with:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;,
-</span></span></span><span class="line"><span class="cl"><span class="s2">    &#34;</span>
-</span></span></code></pre></div><p>Now, each comment object contains multiple data fields, structured like this:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span><span class="nt">&#34;objectId&#34;</span><span class="p">:</span><span class="s2">&#34;3&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;QQAvatar&#34;</span><span class="p">:</span><span class="s2">&#34;&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;comment&#34;</span><span class="p">:</span><span class="s2">&#34;\u6d4b\u8bd5\u4e00\u4e0b&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;insertedAt&#34;</span><span class="p">:{</span><span class="nt">&#34;__type&#34;</span><span class="p">:</span><span class="s2">&#34;Date&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;iso&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:37:07.000Z&#34;</span><span class="p">},</span><span class="nt">&#34;createdAt&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:37:07.000Z&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;updatedAt&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:37:07.000Z&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;ip&#34;</span><span class="p">:</span><span class="s2">&#34;223.104.150.16&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;link&#34;</span><span class="p">:</span><span class="kc">null</span><span class="p">,</span><span class="nt">&#34;mail&#34;</span><span class="p">:</span><span class="s2">&#34;2868301418@qq.com&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;nick&#34;</span><span class="p">:</span><span class="s2">&#34;2868301418&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;ua&#34;</span><span class="p">:</span><span class="s2">&#34;Mozilla\/5.0 (Linux; Android 13; V2171A Build\/TP1A.220624.014; wv) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/109.0.5414.86 MQQBrowser\/6.2 TBS\/046605 Mobile Safari\/537.36 V1_AND_SQ_8.9.63_4190_HDBM_T QQ\/8.9.63.11380 NetType\/4G WebP\/0.3.0 Ap&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;url&#34;</span><span class="p">:</span><span class="s2">&#34;\/\u4ea4\u53cb\u6807\u51c6-\u548c\u5e73\u5171\u5904\u4e94\u9879\u539f\u5219.html&#34;</span><span class="p">}</span><span class="err">,</span>
-</span></span><span class="line"><span class="cl">  <span class="p">{</span><span class="nt">&#34;objectId&#34;</span><span class="p">:</span><span class="s2">&#34;4&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;QQAvatar&#34;</span><span class="p">:</span><span class="s2">&#34;&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;comment&#34;</span><span class="p">:</span><span class="s2">&#34;\u600e\u4e48ip\u4e0d\u5bf9&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;insertedAt&#34;</span><span class="p">:{</span><span class="nt">&#34;__type&#34;</span><span class="p">:</span><span class="s2">&#34;Date&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;iso&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:38:15.000Z&#34;</span><span class="p">},</span><span class="nt">&#34;createdAt&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:38:15.000Z&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;updatedAt&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:38:15.000Z&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;ip&#34;</span><span class="p">:</span><span class="s2">&#34;223.104.150.16&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;link&#34;</span><span class="p">:</span><span class="kc">null</span><span class="p">,</span><span class="nt">&#34;mail&#34;</span><span class="p">:</span><span class="s2">&#34;2868301418@qq.com&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;nick&#34;</span><span class="p">:</span><span class="s2">&#34;2868301418&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;ua&#34;</span><span class="p">:</span><span class="s2">&#34;Mozilla\/5.0 (Linux; Android 13; V2171A Build\/TP1A.220624.014; wv) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/109.0.5414.86 MQQBrowser\/6.2 TBS\/046605 Mobile Safari\/537.36 V1_AND_SQ_8.9.63_4190_HDBM_T QQ\/8.9.63.11380 NetType\/4G WebP\/0.3.0 Ap&#34;</span><span class="p">,</span>
-</span></span><span class="line"><span class="cl">    <span class="nt">&#34;url&#34;</span><span class="p">:</span><span class="s2">&#34;\/\u4ea4\u53cb\u6807\u51c6-\u548c\u5e73\u5171\u5904\u4e94\u9879\u539f\u5219.html&#34;</span><span class="p">}</span><span class="err">,</span>
-</span></span></code></pre></div><h3 id="common-field-descriptions">
-<a class="header-anchor" href="#common-field-descriptions"></a>
-Common Field Descriptions
-</h3><ol>
-<li><strong>objectId</strong>: Unique identifier for the comment (e.g., &ldquo;4&rdquo; or &ldquo;5&rdquo;)</li>
-<li><strong>QQAvatar</strong>: QQ avatar link (currently empty)</li>
-<li><strong>comment</strong>: Comment content (contains Unicode escape sequences, e.g., <code>\u600e\u4e48</code> means &ldquo;how&rdquo;)</li>
-<li><strong>insertedAt/createdAt/updatedAt</strong>: Timestamp (ISO 8601 format)</li>
-<li><strong>ip</strong>: Commenter&rsquo;s IP address</li>
-<li><strong>link</strong>: Link provided by the commenter (may be <code>null</code>)</li>
-<li><strong>mail</strong>: Commenter&rsquo;s email address</li>
-<li><strong>nick</strong>: Commenter&rsquo;s nickname</li>
-<li><strong>ua</strong>: User agent (browser/device info)</li>
-<li><strong>url</strong>: Relative path of the commented post</li>
+          <h2 id="annoying-network-shenanigans">
+<a class="header-anchor" href="#annoying-network-shenanigans"></a>
+Annoying Network Shenanigans
+</h2><p>My desktop connects to the campus network via Ethernet but requires dial-up to get online. <strong>Hilariously</strong>, Tencent’s ancient, never-updated TIM client throws an error popup if it tries to log in without an internet connection.<br>
+<img src="/ruri-media/remote/2343467847_6498575073677898880_hu_d25e28b299af0a1f.webp" srcset="/ruri-media/remote/2343467847_6498575073677898880_hu_6d8034fbb9b4847c.webp 480w, /ruri-media/remote/2343467847_6498575073677898880_hu_d25e28b299af0a1f.webp 560w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="560" height="425" alt="TIM Error" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2343467847_6498575073677898880.png" data-original-width="560" data-original-height="425">
+</p>
+<p>Every time I boot up, I have to manually enable dial-up in the settings. TIM’s auto-start feature kicks in first, triggering the error and making the auto-start function look <strong>comically</strong> useless.</p>
+<p>So, I wrote a batch script to auto-connect and set it to run at startup via Task Manager. But it launches at the same priority as TIM, often failing to establish the connection before TIM auto-logins and throws the error.</p>
+<p>The workaround? Using Task Scheduler to delay TIM’s launch by 15 seconds after the auto-connect script runs.<br>
+<img src="/ruri-media/remote/2593746197_2643388595892255695_hu_e6bee855ef4a27ea.webp" srcset="/ruri-media/remote/2593746197_2643388595892255695_hu_f285634eb9718950.webp 480w, /ruri-media/remote/2593746197_2643388595892255695_hu_65ddb311389395b8.webp 960w, /ruri-media/remote/2593746197_2643388595892255695_hu_e6bee855ef4a27ea.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="727" alt="Delayed TIM Startup" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2593746197_2643388595892255695.png" data-original-width="2209" data-original-height="1115">
+</p>
+<p><img src="/ruri-media/remote/2438765248_6640562361321803196_hu_f468ad771b0fb4aa.webp" srcset="/ruri-media/remote/2438765248_6640562361321803196_hu_d82ed239b6abbb45.webp 480w, /ruri-media/remote/2438765248_6640562361321803196_hu_bac54e46d70da8d2.webp 960w, /ruri-media/remote/2438765248_6640562361321803196_hu_f468ad771b0fb4aa.webp 1233w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1233" height="885" alt="Reconnect Script" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2438765248_6640562361321803196.png" data-original-width="1233" data-original-height="885">
+<br>
+<em>(For convenience, I placed the batch file in the Startup folder. The hidden, highest-priority Task Scheduler job kept failing because <strong>brilliant</strong> Huorong security blocked undetectable scheduled tasks. After several debugging attempts where the script only ran after login, I almost thought my settings were wrong.)</em><br>
+<img src="/ruri-media/remote/2362191046_5794617296759687231_hu_e4d2f6a08b141d28.webp" srcset="/ruri-media/remote/2362191046_5794617296759687231_hu_b3957096d4b4a58d.webp 480w, /ruri-media/remote/2362191046_5794617296759687231_hu_bbd6d6acc61ebbb3.webp 960w, /ruri-media/remote/2362191046_5794617296759687231_hu_e4d2f6a08b141d28.webp 1025w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1025" height="675" alt="Hilarious Huorong" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2362191046_5794617296759687231.png" data-original-width="1025" data-original-height="675">
+</p>
+<p>Now, my ¥68 fingerprint reader feels <strong>utterly pointless</strong>.<br>
+Wondering if any tech-savvy folks in my contacts have a better solution.</p>
+<p>I do have a wireless card, but it’s unreliable. The campus network often requires web authentication. My VPN auto-start clashes with this—I have to:</p>
+<ol>
+<li>Disable VPN → 2. Complete web auth → 3. Re-enable VPN → 4. Close TIM’s error → 5. Restart TIM.<br>
+Infuriating doesn’t even begin to cover it.</li>
 </ol>
-<h3 id="special-fields">
-<a class="header-anchor" href="#special-fields"></a>
-Special Fields
-</h3><ol start="11">
-<li><strong>pid</strong>: Parent comment ID</li>
-<li><strong>rid</strong>: Root comment ID</li>
+<hr>
+<h2 id="dial-up-script">
+<a class="header-anchor" href="#dial-up-script"></a>
+Dial-Up Script
+</h2><p>Create a text file (<code>.txt</code>), paste the following, <strong>save it</strong>, then rename with a desired title (e.g., <code>reconnect_internet</code>, preferably in English) and change the extension to <code>.bat</code>.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bat" data-lang="bat"><span class="line"><span class="cl">rasdial <span class="s2">&#34;Your_Connection_Name&#34;</span> <span class="s2">&#34;Username&#34;</span> <span class="s2">&#34;Password&#34;</span>
+</span></span></code></pre></div><h2 id="auto-dial-on-boot--reconnect">
+<a class="header-anchor" href="#auto-dial-on-boot--reconnect"></a>
+Auto-Dial on Boot &amp; Reconnect
+</h2><ol>
+<li>Right-click Windows icon (Start) → <strong>Computer Management</strong> → <strong>Task Scheduler</strong> → <strong>Task Scheduler Library</strong>.</li>
+<li><strong>Create Task</strong> → Set name (e.g., &ldquo;Reconnect&rdquo;) →
+<ul>
+<li>Run whether user is logged on or not →</li>
+<li>Run with highest privileges (optional) →</li>
+<li><strong>DO NOT HIDE!</strong> →</li>
+<li>Configure for your OS (e.g., Windows 11 users select Windows 10).</li>
+</ul>
+</li>
+<li><strong>Triggers</strong> → New →
+<ul>
+<li>At startup (for auto-connect).</li>
+<li>New → On event →
+<ul>
+<li>Log: <strong>Application</strong> (scroll to second-last) →</li>
+<li>Source: <strong>RasClient</strong> → OK (for auto-reconnect).</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Actions</strong> → New → Start program → Browse to select your <code>.bat</code> → OK.</li>
 </ol>
-<p>If <code>&quot;link&quot;</code> is <code>null</code>, there&rsquo;s no line break between <code>&quot;link&quot;</code> and <code>&quot;mail&quot;</code>. JSON is insensitive to line breaks, so this can be ignored.<br>
-Now, wrap the entire content in <code>[ ]</code> at the beginning and end of the file, then save it.</p>
-<h2 id="modifying-comment-attributes">
-<a class="header-anchor" href="#modifying-comment-attributes"></a>
-Modifying Comment Attributes
-</h2><p>The file can now be imported into LeanCloud, but some adjustments are still needed.</p>
-<p><code>Export2Valine</code> sets the URL for comment associations as <code>\/slug</code>, e.g., <code>&quot;url&quot;: &quot;\/Summary-of-the-First-Semester-of-Junior-Year.html&quot;</code>, where <code>\/</code> is an escaped <code>/</code>.</p>
-<p>To link comments to the new blog&rsquo;s posts, manually update the <code>url</code> to match the new blog&rsquo;s post links.</p>
-<p>For example, my Hugo-generated site has folders like <code>zh-cn</code>, <code>zh-tw</code>, <code>en</code>, and <code>ja</code> (due to multi-language support). Chinese posts are under <code>/zh-cn/post/category/</code>.<br>
-In my local blog source files, posts are organized into folders by category, e.g., <code>/content/post/Thoughts/最近写的诗.md</code> generates a relative URL like <code>zh-cn/post/thoughts/最近写的诗</code>.</p>
-<p>If your new blog&rsquo;s posts are in the root directory with unchanged names, no URL modifications are needed.<br>
-If they&rsquo;re all under <code>/post/</code>, use Find and Replace to change:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/</span>
-</span></span></code></pre></div><p>to:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/post\/</span>
-</span></span></code></pre></div><p>For my case, I temporarily replaced it with:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/zh-cn\/post\/</span>
-</span></span></code></pre></div><p>Similarly, comments on standalone pages like &ldquo;Friends&rdquo; or &ldquo;Thoughts&rdquo; should be updated to their new relative URLs.<br>
-For example, the Friends page:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/links.html</span>
-</span></span></code></pre></div><p>should be replaced with:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/zh-cn\/friend\/</span>
-</span></span></code></pre></div><p>First, apply bulk replacements for <code>post</code> and standalone pages where possible. Otherwise, it&rsquo;ll be tedious to modify them after import.</p>
-<p>When using Find and Replace, try to target the largest common segments to avoid accidental changes.<br>
-<em><strong>Remember to escape <code>\/</code>!!!</strong></em></p>
-<h2 id="importing-to-leancloud">
-<a class="header-anchor" href="#importing-to-leancloud"></a>
-Importing to LeanCloud
-</h2><p>In LeanCloud&rsquo;s console → Data Storage → Import &amp; Export, select the modified JSON file, set <code>Class</code> to <code>Comment</code>, and import.</p>
-<p><em><strong>Note</strong></em>: If you&rsquo;ve previously tested Waline comments or attempted to import <code>Comment</code>, Waline may have already created the <code>Comment</code> class. Subsequent imports will fail silently (LeanCloud may claim success, but no new data appears).</p>
-<p>To fix this, go to the console → Structured Data, delete the <code>Comment</code> class, and try importing again. The LeanCloud page may not refresh immediately—use <code>Ctrl+F5</code> to force a cache refresh.</p>
-<p>After a successful import, manually adjust the <code>url</code> for each comment.<br>
-For example, my posts need to be categorized under <code>&quot;url&quot;:&quot;\/zh-cn\/post\/category\/</code>. Use LeanCloud&rsquo;s <strong>batch operations</strong> and <strong>filtering</strong> features to streamline this process.</p>
-<h2 id="afterword">
-<a class="header-anchor" href="#afterword"></a>
-Afterword
-</h2><p>Organizing comments didn&rsquo;t take too long—120 comments, mostly my own musings on the &ldquo;Thoughts&rdquo; page, allowed for bulk URL fixes. The handful of reader comments were scattered across just a few posts, making them easy to update via filtering. Whether that&rsquo;s a good or bad thing, I’m not sure (laughs).</p>
-<p>Whether they&rsquo;re my soliloquies or others&rsquo; remarks, each comment holds unique significance. Revisiting them periodically brings new reflections.<br>
-As I said at the beginning, they&rsquo;re traces of my growth, proof of my existence, and part of &ldquo;me&rdquo;.</p>
-<p>And you, dear reader, are the one who gives me value.</p>
-<p>If you have time, please leave a comment—it’ll genuinely make my day (as long as it’s kind, of course).</p>
-        
-        <hr><p>Published on 2025-04-19 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-19</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> Typecho Comments Import to Waline</p>
+<p>Confirm (requires entering your Microsoft account password, not PIN. If errors persist, check the &ldquo;General&rdquo; tab for correct user account matching.)</p>
 
-<p><strong>Published: </strong> 2025-04-19</p>
-<p><strong>Updated: </strong> 2025-04-19</p>
+        
+        <hr><p>Published on 2024-06-12 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>Author: </strong> 孤筝</p>
+<p><strong>Title: </strong> Automatic Dial-up Internet Connection and Task Scheduler</p>
+
+<p><strong>Published: </strong> 2024-06-12</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>Common Hugo Blog Resources</title><link>https://www.guzhengsvt.cn/en/post/othernotes/hugo%E5%8D%9A%E5%AE%A2%E5%B8%B8%E7%94%A8%E8%B5%84%E6%96%99/</link><pubDate>Tue, 15 Apr 2025 16:42:35 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/hugo%E5%8D%9A%E5%AE%A2%E5%B8%B8%E7%94%A8%E8%B5%84%E6%96%99/</guid><description>
-<![CDATA[<h1>Common Hugo Blog Resources</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>OtherNotes</category></item><item><title>Common Hugo Blog Resources</title><link>https://www.guzhengsvt.cn/en/post/othernotes/hugo%E5%8D%9A%E5%AE%A2%E5%B8%B8%E7%94%A8%E8%B5%84%E6%96%99/</link><pubDate>Tue, 15 Apr 2025 16:42:35 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/hugo%E5%8D%9A%E5%AE%A2%E5%B8%B8%E7%94%A8%E8%B5%84%E6%96%99/</guid><description>
+<![CDATA[<h1>Common Hugo Blog Resources</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <h2 id="hugo-common-commands">
 <a class="header-anchor" href="#hugo-common-commands"></a>
@@ -1678,549 +2062,165 @@ reimu Theme icon_font
 </table>
 
         
-        <hr><p>Published on 2025-04-15 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-15</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2025-04-15 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> Common Hugo Blog Resources</p>
 
 <p><strong>Published: </strong> 2025-04-15</p>
-<p><strong>Updated: </strong> 2025-04-15</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>OtherNotes</category></item><item><title>Windows Customization Journey</title><link>https://www.guzhengsvt.cn/en/post/othernotes/windows%E7%BE%8E%E5%8C%96%E5%8E%86%E7%A8%8B/</link><pubDate>Sat, 07 Sep 2024 21:12:17 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/windows%E7%BE%8E%E5%8C%96%E5%8E%86%E7%A8%8B/</guid><description>
-<![CDATA[<h1>Windows Customization Journey</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>OtherNotes</category></item><item><title>Typecho Comments Import to Waline</title><link>https://www.guzhengsvt.cn/en/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</link><pubDate>Sat, 19 Apr 2025 16:56:24 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/typecho%E8%AF%84%E8%AE%BA%E5%AF%BC%E5%85%A5waline/</guid><description>
+<![CDATA[<h1>Typecho Comments Import to Waline</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
-          <h2 id="preface">
-<a class="header-anchor" href="#preface"></a>
-Preface
-</h2><p>As the saying goes, <strong>the pinnacle of customization is the default</strong>.</p>
-<p>While the default Windows setup can efficiently handle all tasks, it’s undeniably <em>ugly</em>.</p>
-<p>With a performance-overkill PC at hand, it’s entirely justified to pursue some aesthetic refinements and simplifications to satisfy my <del>high-end taste</del> (lol).</p>
-<p>Below, I’ll share the customization software/solutions I’m currently using or have tried.</p>
-<h2 id="current-desktop-setup">
-<a class="header-anchor" href="#current-desktop-setup"></a>
-Current Desktop Setup
-</h2><ul>
-<li><strong>TranslucentTB</strong>: Transparent/acrylic taskbar effects</li>
-<li><strong>Sapphire</strong>: Desktop icon interaction optimization</li>
-<li><strong>Wallpaper Engine</strong>: To minimize GPU and memory usage, I’ve chosen a 4K video of Noa’s memory lobby from <em>Blue Archive</em> as the wallpaper. The entire Wallpaper Engine process consumes about 100 MB of RAM.</li>
-<li><strong>Rainmeter</strong>: Only using an audio visualizer for aesthetics because Noa is already beautiful enough 😋.<br>
-Previously tried hardware monitoring widgets but found them useless except for inducing anxiety—so I ditched them.</li>
-<li><strong>QQ customization</strong>, <strong>NetEase Cloud Music customization</strong>, <strong>cursor customization</strong>, <strong>Obsidian themes and plugins</strong>, plus <strong>Edge browser’s iTab new tab page</strong> and various practical extensions. My current workflow is perfectly comfortable.</li>
-</ul>
-<p>Here are some screenshots:<br>
-<img src="/ruri-media/remote/4189283242_11385466858186776659_hu_c2a2595a011e077d.webp" srcset="/ruri-media/remote/4189283242_11385466858186776659_hu_c4c98d92f9fa9112.webp 480w, /ruri-media/remote/4189283242_11385466858186776659_hu_a9995d94d5d440ce.webp 960w, /ruri-media/remote/4189283242_11385466858186776659_hu_c2a2595a011e077d.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="810" alt="Desktop Showcase 1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/4189283242_11385466858186776659.png" data-original-width="2560" data-original-height="1440">
-</p>
-<p><img src="/ruri-media/remote/1078908045_3081074253695838394_hu_3fe6eaaa77264220.webp" srcset="/ruri-media/remote/1078908045_3081074253695838394_hu_232a83d31cfa6eac.webp 480w, /ruri-media/remote/1078908045_3081074253695838394_hu_c37c8c60531d7c86.webp 960w, /ruri-media/remote/1078908045_3081074253695838394_hu_3fe6eaaa77264220.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="810" alt="Desktop Showcase 2.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1078908045_3081074253695838394.png" data-original-width="2560" data-original-height="1440">
-</p>
-<p><img src="https://cdn.jsdelivr.net/gh/GuZhengSVT/Hugo-media/2024/09/2569059367.png" alt="QQ Customization Showcase.png" loading="lazy" decoding="async" data-original-src="https://cdn.jsdelivr.net/gh/GuZhengSVT/Hugo-media/2024/09/2569059367.png">
-</p>
-<p><img src="/ruri-media/remote/2176031375_17299098837977384807_hu_5a1353f65f141635.webp" srcset="/ruri-media/remote/2176031375_17299098837977384807_hu_9534aeec6cd95872.webp 480w, /ruri-media/remote/2176031375_17299098837977384807_hu_b87b2ce4fb9f9d85.webp 960w, /ruri-media/remote/2176031375_17299098837977384807_hu_5a1353f65f141635.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Edge Showcase.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2176031375_17299098837977384807.png" data-original-width="2560" data-original-height="1380">
-</p>
-<p><img src="/ruri-media/remote/994680139_15508057509679814843_hu_be4fb475094867e4.webp" srcset="/ruri-media/remote/994680139_15508057509679814843_hu_9467d9960c1d0c23.webp 480w, /ruri-media/remote/994680139_15508057509679814843_hu_822f97ff12803a22.webp 960w, /ruri-media/remote/994680139_15508057509679814843_hu_be4fb475094867e4.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Obsidian Showcase.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/994680139_15508057509679814843.png" data-original-width="2560" data-original-height="1380">
-</p>
-<p><img src="/ruri-media/remote/130206377_7783107228382510183_hu_8ed0108c7054ece9.webp" srcset="/ruri-media/remote/130206377_7783107228382510183_hu_3693e775d1840950.webp 480w, /ruri-media/remote/130206377_7783107228382510183_hu_b2f7edb835396d81.webp 960w, /ruri-media/remote/130206377_7783107228382510183_hu_8ed0108c7054ece9.webp 1362w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1362" height="870" alt="Task Manager Showcase.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/130206377_7783107228382510183.png" data-original-width="1362" data-original-height="870">
-</p>
-<p>Under this workflow, the browser consumes the most memory, while Wallpaper Engine is the primary GPU load. From login to full autostart, it takes under 10 seconds, all within acceptable performance limits.</p>
-<p><strong>Specs:</strong></p>
-<ul>
-<li>12400 F</li>
-<li>7700 XT</li>
-<li>32G DDR4</li>
-<li>2K 180Hz HDR display</li>
-<li>Windows 11 Pro 23H2</li>
-</ul>
-<h2 id="qq-customization">
-<a class="header-anchor" href="#qq-customization"></a>
-QQ Customization
-</h2><p>==Highly recommended!==<br>
-QQ is something most Chinese people are forced to use yet despise—ads, pop-ups, unwanted entertainment pages, and a cluttered, dysfunctional interface.<br>
-The Windows client improved somewhat with QQ 9, but the annoying elements are creeping back. Old habits die hard.<br>
-To avoid enduring this daily torture, the great open-source-minded tinkerers of the Chinese internet have launched QQ overhaul projects. Today, I’ll introduce one such masterpiece: <strong>LiteLoaderQQNT</strong>.</p>
-<p>LiteLoader is a plugin platform for QQNT. After installation, you can download numerous plugins.<br>
-GitHub project: <a href="https://github.com/LiteLoaderQQNT/LiteLoaderQQNT">LiteLoaderQQNT: QQNT Plugin Loader: Lightweight · Minimalist · Open-Source · Furry</a></p>
-<p>Recommended plugins:</p>
-<ol>
-<li><a href="https://github.com/xinyihl/LiteLoaderQQNT-PluginInstaller/tree/main">PluginInstaller</a>: LiteLoaderQQNT plugin installer for easy updates and one-click install/restart. Install this first to simplify adding other plugins.</li>
-<li><a href="https://github.com/ltxhhz/LL-plugin-list-viewer/tree/main">LL-plugin-list-viewer</a>: Browse, install, and update LiteLoaderQQNT plugins. Lists most plugins with direct GitHub links. Installation is buggy—some plugins require manual setup, or QQ may fail to start. Best used as a plugin/theme viewer.</li>
-<li><a href="https://github.com/xiyuesaves/LiteLoaderQQNT-lite_tools/tree/v4">Lite Tools</a>: A multi-functional toolbox to avoid hunting for plugins. Key features:
-<ul>
-<li><strong>Chat interface美化</strong> (Telegram-style: avatars, timestamps, left-aligned messages)</li>
-<li>Remove badges, VIP tags, and other clutter.</li>
-<li>Right-click quick search for text/images, message-to-image conversion.</li>
-<li>Highlight options and special messages.</li>
-<li><strong>Mini-program links → URL cards</strong>, remember last position, quick &ldquo;+1&rdquo; (repeater).</li>
-<li><strong>Message preview</strong>: Generates Telegram-like preview cards from the first link in a message.</li>
-<li>Local emojis.</li>
-<li>Message suffixes.</li>
-<li><strong>Cache and highlight recalled messages</strong>.</li>
-<li><strong>Custom backgrounds</strong> with brightness, transparency, and blur effects.</li>
-<li><strong>Simplify sidebar</strong> (all features toggleable).</li>
-<li>Input box and message box toggles.</li>
-<li>…and more.</li>
-</ul>
-</li>
-<li><a href="https://github.com/xh321/LiteLoaderQQNT-QR-Decode/tree/master">QR Decode</a>: Decodes QR codes in QQNT chat images.</li>
-<li><a href="https://github.com/xh321/LiteLoaderQQNT-Directly-Jump/tree/master">Directly Jump</a>: Skips QQ’s link warning page.</li>
-<li><a href="https://github.com/MUKAPP/LiteLoaderQQNT-DeepL/tree/main">DeepL for QQNT</a>: Integrates DeepL translation.</li>
-<li><a href="https://github.com/d0j1a1701/LiteLoaderQQNT-Markdown/tree/v4">Markdown</a>: Adds Markdown support. Only renders for other QQNT users with this plugin, so mostly useless.</li>
-<li><a href="https://github.com/xh321/LiteLoaderQQNT-Kill-Update/tree/master">Kill-Update</a>: Blocks QQ update prompts (some plugins lag behind QQ updates).</li>
-<li><a href="https://github.com/mo-jinran/window-on-top/tree/v4">Window On Top</a>: Adds window pinning.</li>
+          <p>A couple of days ago, I migrated my blog posts from Typecho to Hugo. Just setting up the Front Matter parameters and reconfiguring image links took considerable effort.<br>
+The value of a blog lies first in its articles, followed closely by its comments. Comments are proof that the blog has made an impact in both the digital and real worlds, carrying the interactions between people. More personally, comments from all corners of the globe are precious memories and a part of what makes &ldquo;me&rdquo;.<br>
+Thus, it&rsquo;s essential to copy the original comments to the corresponding articles on the new site.</p>
+<h2 id="configuring-waline">
+<a class="header-anchor" href="#configuring-waline"></a>
+Configuring Waline
+</h2><p>Unlike dynamic blogs like WordPress or Typecho, static blogs can only rely on external comment systems. There are many options, each with its pros and cons. After referring to <a href="https://cloud.tencent.com/developer/article/2196035">this article</a> and checking the official websites of various comment systems, I ultimately chose <a href="https://waline.js.org">Waline</a>.<br>
+Waline&rsquo;s <a href="https://waline.js.org/guide/get-started/">Chinese documentation</a> is detailed and comprehensive. After setting up the <a href="https://leancloud.app">LeanCloud</a> database and <a href="https://vercel.com/">Vercel</a> server, you can access the comment management dashboard at <code>https://&lt;your-server-domain&gt;/ui/</code>. Register as an administrator for the first time, where you can manage comments and users.</p>
+<h2 id="exporting-typecho-comments">
+<a class="header-anchor" href="#exporting-typecho-comments"></a>
+Exporting Typecho Comments
+</h2><p>Typecho is quite old, with a smaller user base compared to more active communities like Hexo or WordPress. There&rsquo;s also very little documentation available online.<br>
+The only solution I found was a plugin called <a href="https://github.com/lizheming/typecho-export-valine">Export2Valine</a> (also mentioned in Waline&rsquo;s documentation) by <a href="https://imnerd.org">Yi Hong Yuan Luo</a>, which exports Typecho comments to Valine.<br>
+However, it hasn&rsquo;t been updated in three years, and testing showed it only imports the first comment. Looking at the exported <code>jsonl</code> file, it&rsquo;s clear that all comment data was fully exported.</p>
+<p>First, install the plugin in Typecho (make sure to rename the plugin folder to &ldquo;Export2Valine&rdquo;!).</p>
+<p>Referencing <a href="https://www.imwxz.com/posts/74f52ab0.html">this article</a> about migrating from Typecho to Hexo, the plugin is outdated and requires some modifications.<br>
+Locate <code>Action.php</code> in the plugin folder and modify lines 42 onwards as follows (to track parent comments):</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-php" data-lang="php"><span class="line"><span class="cl"><span class="nv">$arr</span> <span class="o">=</span> <span class="k">array</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;objectId&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;coid&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;QQAvatar&#34;</span> <span class="o">=&gt;</span> <span class="s2">&#34;&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;comment&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;text&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;insertedAt&#34;</span> <span class="o">=&gt;</span> <span class="k">array</span><span class="p">(</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;__type&#34;</span> <span class="o">=&gt;</span> <span class="s2">&#34;Date&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;iso&#34;</span> <span class="o">=&gt;</span> <span class="nv">$time</span>
+</span></span><span class="line"><span class="cl">  <span class="p">),</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;createdAt&#34;</span> <span class="o">=&gt;</span> <span class="nv">$time</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;updatedAt&#34;</span> <span class="o">=&gt;</span> <span class="nv">$time</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;ip&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;ip&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;link&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;url&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;mail&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;mail&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;nick&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;author&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;ua&#34;</span> <span class="o">=&gt;</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;agent&#34;</span><span class="p">],</span>
+</span></span><span class="line"><span class="cl">  <span class="s2">&#34;url&#34;</span> <span class="o">=&gt;</span> <span class="s2">&#34;/</span><span class="si">{</span><span class="nv">$slug</span><span class="si">}</span><span class="s2">.html&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="k">if</span><span class="p">(</span><span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;parent&#34;</span><span class="p">])</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">  <span class="nv">$arr</span><span class="p">[</span><span class="s2">&#34;pid&#34;</span><span class="p">]</span> <span class="o">=</span> <span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;parent&#34;</span><span class="p">];</span>
+</span></span><span class="line"><span class="cl">  <span class="nv">$arr</span><span class="p">[</span><span class="s2">&#34;rid&#34;</span><span class="p">]</span> <span class="o">=</span> <span class="nv">$this</span><span class="o">-&gt;</span><span class="na">getRootId</span><span class="p">(</span><span class="nv">$comment</span><span class="p">[</span><span class="s2">&#34;coid&#34;</span><span class="p">]);</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>No other changes are needed.<br>
+Next, go to Typecho&rsquo;s admin panel → Console → Export Comments. Open the downloaded <code>jsonl</code> file and delete the header line:<br>
+<code>#filetype:JSON-streaming {&quot;type&quot;:&quot;Class&quot;,&quot;class&quot;:&quot;Comment&quot;}\n\n</code>.<br>
+Save the file, close it, and change the file extension to <code>.json</code>.</p>
+<h2 id="fixing-the-json-format">
+<a class="header-anchor" href="#fixing-the-json-format"></a>
+Fixing the JSON Format
+</h2><p>The exported <code>jsonl</code> file contains escaped Chinese characters and is a single line, making it hard to read.<br>
+To convert it into a more readable, editable, and importable <code>json</code> format, use your editor&rsquo;s <strong>Find and Replace</strong> feature to replace <code>}\n{</code> with:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="err">},</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span></code></pre></div><p>In Xcode, you can insert line breaks by clicking the small magnifying glass icon on the left.</p>
+<p>Now, each line represents one comment object.</p>
+<p>Similarly, to separate the fields within each comment object, replace <code>&quot;,&quot;</code> with:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;,
+</span></span></span><span class="line"><span class="cl"><span class="s2">    &#34;</span>
+</span></span></code></pre></div><p>Now, each comment object contains multiple data fields, structured like this:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span><span class="nt">&#34;objectId&#34;</span><span class="p">:</span><span class="s2">&#34;3&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;QQAvatar&#34;</span><span class="p">:</span><span class="s2">&#34;&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;comment&#34;</span><span class="p">:</span><span class="s2">&#34;\u6d4b\u8bd5\u4e00\u4e0b&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;insertedAt&#34;</span><span class="p">:{</span><span class="nt">&#34;__type&#34;</span><span class="p">:</span><span class="s2">&#34;Date&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;iso&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:37:07.000Z&#34;</span><span class="p">},</span><span class="nt">&#34;createdAt&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:37:07.000Z&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;updatedAt&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:37:07.000Z&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;ip&#34;</span><span class="p">:</span><span class="s2">&#34;223.104.150.16&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;link&#34;</span><span class="p">:</span><span class="kc">null</span><span class="p">,</span><span class="nt">&#34;mail&#34;</span><span class="p">:</span><span class="s2">&#34;2868301418@qq.com&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;nick&#34;</span><span class="p">:</span><span class="s2">&#34;2868301418&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;ua&#34;</span><span class="p">:</span><span class="s2">&#34;Mozilla\/5.0 (Linux; Android 13; V2171A Build\/TP1A.220624.014; wv) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/109.0.5414.86 MQQBrowser\/6.2 TBS\/046605 Mobile Safari\/537.36 V1_AND_SQ_8.9.63_4190_HDBM_T QQ\/8.9.63.11380 NetType\/4G WebP\/0.3.0 Ap&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;url&#34;</span><span class="p">:</span><span class="s2">&#34;\/\u4ea4\u53cb\u6807\u51c6-\u548c\u5e73\u5171\u5904\u4e94\u9879\u539f\u5219.html&#34;</span><span class="p">}</span><span class="err">,</span>
+</span></span><span class="line"><span class="cl">  <span class="p">{</span><span class="nt">&#34;objectId&#34;</span><span class="p">:</span><span class="s2">&#34;4&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;QQAvatar&#34;</span><span class="p">:</span><span class="s2">&#34;&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;comment&#34;</span><span class="p">:</span><span class="s2">&#34;\u600e\u4e48ip\u4e0d\u5bf9&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;insertedAt&#34;</span><span class="p">:{</span><span class="nt">&#34;__type&#34;</span><span class="p">:</span><span class="s2">&#34;Date&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;iso&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:38:15.000Z&#34;</span><span class="p">},</span><span class="nt">&#34;createdAt&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:38:15.000Z&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;updatedAt&#34;</span><span class="p">:</span><span class="s2">&#34;2023-06-27T09:38:15.000Z&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;ip&#34;</span><span class="p">:</span><span class="s2">&#34;223.104.150.16&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;link&#34;</span><span class="p">:</span><span class="kc">null</span><span class="p">,</span><span class="nt">&#34;mail&#34;</span><span class="p">:</span><span class="s2">&#34;2868301418@qq.com&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;nick&#34;</span><span class="p">:</span><span class="s2">&#34;2868301418&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;ua&#34;</span><span class="p">:</span><span class="s2">&#34;Mozilla\/5.0 (Linux; Android 13; V2171A Build\/TP1A.220624.014; wv) AppleWebKit\/537.36 (KHTML, like Gecko) Version\/4.0 Chrome\/109.0.5414.86 MQQBrowser\/6.2 TBS\/046605 Mobile Safari\/537.36 V1_AND_SQ_8.9.63_4190_HDBM_T QQ\/8.9.63.11380 NetType\/4G WebP\/0.3.0 Ap&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;url&#34;</span><span class="p">:</span><span class="s2">&#34;\/\u4ea4\u53cb\u6807\u51c6-\u548c\u5e73\u5171\u5904\u4e94\u9879\u539f\u5219.html&#34;</span><span class="p">}</span><span class="err">,</span>
+</span></span></code></pre></div><h3 id="common-field-descriptions">
+<a class="header-anchor" href="#common-field-descriptions"></a>
+Common Field Descriptions
+</h3><ol>
+<li><strong>objectId</strong>: Unique identifier for the comment (e.g., &ldquo;4&rdquo; or &ldquo;5&rdquo;)</li>
+<li><strong>QQAvatar</strong>: QQ avatar link (currently empty)</li>
+<li><strong>comment</strong>: Comment content (contains Unicode escape sequences, e.g., <code>\u600e\u4e48</code> means &ldquo;how&rdquo;)</li>
+<li><strong>insertedAt/createdAt/updatedAt</strong>: Timestamp (ISO 8601 format)</li>
+<li><strong>ip</strong>: Commenter&rsquo;s IP address</li>
+<li><strong>link</strong>: Link provided by the commenter (may be <code>null</code>)</li>
+<li><strong>mail</strong>: Commenter&rsquo;s email address</li>
+<li><strong>nick</strong>: Commenter&rsquo;s nickname</li>
+<li><strong>ua</strong>: User agent (browser/device info)</li>
+<li><strong>url</strong>: Relative path of the commented post</li>
 </ol>
-<p>Themes aren’t covered here—a decluttered QQNT is already decent-looking.<br>
-There are also AI plugins (e.g., ChatGPT), but I’m too lazy to set up APIs (<del>no money</del>).</p>
-<h2 id="netease-cloud-music-customization">
-<a class="header-anchor" href="#netease-cloud-music-customization"></a>
-NetEase Cloud Music Customization
-</h2><p>==Highly recommended!==<br>
-China’s music platforms love bloat: communities, short videos, VIP spam.<br>
-A music app needs just a few core features. While standalone players exist, they lack platform perks like song searches, comments, and collaborative listening. Sunk costs (playlists, artist follows, purchases) trap users in these ecosystems.</p>
-<p>Thankfully, NetEase Cloud Music has plugins. Here’s the loader: <strong>BetterNCM</strong></p>
-<ul>
-<li>Official site: <a href="https://microblock.cc/betterncm">MicroBlock | BetterNCM</a></li>
-<li>GitHub: <a href="https://github.com/MicroCBer/BetterNCM">GitHub - MicroCBer/BetterNCM</a></li>
-<li>Community guide: <a href="https://v2e2npdz15.feishu.cn/docx/UZkSd9d46o4fVOxaPNBcGXSenme">Feishu Doc</a></li>
-</ul>
-<p>BetterNCM lets you download/update themes and plugins in-app—no GitHub scavenger hunts.</p>
-<p><strong>Recommended themes:</strong></p>
-<ul>
-<li><strong>Materia You</strong>: Minimalist, solid-color backgrounds. Multiple color schemes.<br>
-<img src="/ruri-media/remote/1596889912_17981438090723528925_hu_3c2f32a5b56e94b.webp" srcset="/ruri-media/remote/1596889912_17981438090723528925_hu_a51be272d8fef956.webp 480w, /ruri-media/remote/1596889912_17981438090723528925_hu_8a108f9926f8678a.webp 960w, /ruri-media/remote/1596889912_17981438090723528925_hu_3c2f32a5b56e94b.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Materia You.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1596889912_17981438090723528925.png" data-original-width="2560" data-original-height="1380">
-</li>
-</ul>
-<p><strong>Recommended plugins:</strong></p>
-<ol>
-<li>
-<p><strong>RoundCornerNCM</strong>: Rounded corners (Windows 11 only).</p>
-</li>
-<li>
-<p><strong>MikuPlugin</strong>: Toggles UI elements (e.g., hide videos/livestreams).<br>
-<img src="/ruri-media/remote/439024086_5969369637370813642_hu_700b3bd139628a5.webp" srcset="/ruri-media/remote/439024086_5969369637370813642_hu_2c19d86a9af1b929.webp 480w, /ruri-media/remote/439024086_5969369637370813642_hu_7af53ad719210fff.webp 960w, /ruri-media/remote/439024086_5969369637370813642_hu_700b3bd139628a5.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="757" alt="MikuPlugin.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/439024086_5969369637370813642.png" data-original-width="2310" data-original-height="1214">
-</p>
-</li>
-<li>
-<p><strong>Apple-Style Lyrics</strong>: Apple Music-like layout + lyric source switching.<br>
-<img src="/ruri-media/remote/663279809_12988579456096726305_hu_ecdedbbb1b3a21e0.webp" srcset="/ruri-media/remote/663279809_12988579456096726305_hu_27768214d0b63f51.webp 480w, /ruri-media/remote/663279809_12988579456096726305_hu_2987930716ba2346.webp 960w, /ruri-media/remote/663279809_12988579456096726305_hu_ecdedbbb1b3a21e0.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Apple Lyrics.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/663279809_12988579456096726305.png" data-original-width="2560" data-original-height="1380">
-</p>
-</li>
-<li>
-<p><strong>What’s This Cover?</strong>: Adds thumbnails to song lists (may cause lag).<br>
-<img src="/ruri-media/remote/1807448404_12115428146021970020_hu_fb411a8b4d59d79b.webp" srcset="/ruri-media/remote/1807448404_12115428146021970020_hu_8a5b731ea3786fbc.webp 480w, /ruri-media/remote/1807448404_12115428146021970020_hu_dd2ea99fc808e13e.webp 960w, /ruri-media/remote/1807448404_12115428146021970020_hu_fb411a8b4d59d79b.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Cover Plugin.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1807448404_12115428146021970020.png" data-original-width="2560" data-original-height="1380">
-</p>
-</li>
-<li>
-<p><strong>RuLyrics</strong>: Desktop lyrics (word-by-word, dual-line). Custom fonts/colors. Taskbar embedding (may conflict with TranslucentTB).<br>
-<img src="/ruri-media/remote/285235071_9325165347740666261_hu_3a05785ddafd1d59.webp" srcset="/ruri-media/remote/285235071_9325165347740666261_hu_7be2dafa8bc181ac.webp 480w, /ruri-media/remote/285235071_9325165347740666261_hu_3a05785ddafd1d59.webp 683w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="683" height="147" alt="Desktop Lyrics.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/285235071_9325165347740666261.png" data-original-width="683" data-original-height="147">
-</p>
-</li>
-<li>
-<p>Explore more plugins—but check GitHub Issues for conflicts/dependencies.</p>
-</li>
+<h3 id="special-fields">
+<a class="header-anchor" href="#special-fields"></a>
+Special Fields
+</h3><ol start="11">
+<li><strong>pid</strong>: Parent comment ID</li>
+<li><strong>rid</strong>: Root comment ID</li>
 </ol>
-<h2 id="wallpaper-engine">
-<a class="header-anchor" href="#wallpaper-engine"></a>
-Wallpaper Engine
-</h2><p>==Essential!==<br>
-The legendary <em>Steam小红车</em>.</p>
-<p>Pros:</p>
-<ul>
-<li><strong>Vast library</strong>: Steam Workshop offers endless free wallpapers.</li>
-<li><strong>Diversity</strong>: Videos, GIFs, web pages, etc. Many include extras like music visualizers.</li>
-<li><strong>Easy discovery</strong>: Filter by resolution, type, age rating, etc.</li>
-<li><strong>User-friendly</strong>: Steam integration means no VPNs. Most wallpapers are plug-and-play.</li>
-<li><strong>Mobile sync</strong>: Android app mirrors PC wallpapers.</li>
-</ul>
-<p><strong>Warning</strong>: Complex web/4K wallpapers can hog GPU/VRAM. Tweak FPS/effects in settings.</p>
-<p>Only con: Costs 19 RMB on Steam—a fair price.</p>
-<p><a href="https://store.steampowered.com/app/431960/Wallpaper_Engine/">Steam Store Page</a></p>
-<h2 id="translucenttb">
-<a class="header-anchor" href="#translucenttb"></a>
-TranslucentTB
-</h2><p>==Highly recommended!==<br>
-Tiny tool for transparent/acrylic taskbars. Minimal resource usage.</p>
-<p>GitHub: <a href="https://github.com/TranslucentTB/TranslucentTB">TranslucentTB</a><br>
-Chinese localization: <a href="https://github.com/kasuganosoras/TranslucentTB-CN">TranslucentTB-CN</a></p>
-<h2 id="rainmeter">
-<a class="header-anchor" href="#rainmeter"></a>
-Rainmeter
-</h2><p>==Highly recommended!==<br>
-The OG desktop widget tool. Create or import <strong>skins</strong> for:</p>
-<ul>
-<li>Hardware monitors (CPU/GPU/RAM)</li>
-<li>Audio visualizers</li>
-<li>Media players</li>
-<li>Anime trackers</li>
-<li>Image galleries</li>
-<li>etc.</li>
-</ul>
-<p>Cons:</p>
-<ul>
-<li>Too many widgets = lag</li>
-<li>Some skins are resource-heavy</li>
-<li>Requires tinkering</li>
-</ul>
-<p>Official site: <a href="https://www.rainmeter.net/">Rainmeter</a><br>
-Chinese site: <a href="https://rainmeter.cn/">Rainmeter.cn</a><br>
-GitHub: <a href="https://github.com/rainmeter/rainmeter">Rainmeter</a><br>
-Chinese forum: <a href="https://bbs.rainmeter.cn/">BBS</a></p>
-<h2 id="start11">
-<a class="header-anchor" href="#start11"></a>
-Start11
-</h2><p>Start menu/taskbar customizer:</p>
-<ul>
-<li>Revert to Win7/10 styles. Adjust colors, transparency, spacing, alignment.</li>
-<li><strong>Enhanced search</strong>: Integrates Edge tabs into results. Option to hide web content!</li>
-<li>Custom start button icons, menu backgrounds, taskbar textures.</li>
-</ul>
-<p>Cons:</p>
-<ul>
-<li>Paid (35 RMB lifetime, 30-day trial).</li>
-<li>Felt sluggish for me.</li>
-<li>Conflicts with TranslucentTB.</li>
-</ul>
-<p>Official site: <a href="https://stardock-start11.com/">Start11</a><br>
-Chinese site: <a href="https://www.start11.cn/">Start11.cn</a><br>
-Steam (mixed reviews): <a href="https://store.steampowered.com/app/1694750/Start11_v2/">Start11 v2</a></p>
-<h2 id="maple-customization-toolbox">
-<a class="header-anchor" href="#maple-customization-toolbox"></a>
-Maple Customization Toolbox
-</h2><p>File Explorer/Start menu/window美化:<br>
-Features:</p>
-<ul>
-<li>Custom fonts, light/dark modes (experimental).</li>
-<li><strong>Background images</strong> for Explorer/Start Menu/Settings.</li>
-<li>Color schemes (title bars, headers, progress bars).</li>
-<li>Icon packs (desktop/Explorer).</li>
-<li><strong>Window effects</strong>: Transparency, blur, acrylic, Mica.</li>
-<li><strong>Title bar buttons</strong>: macOS-style, rounded tabs, scrollbars.</li>
-<li>Preset sharing.</li>
-<li>Plugins for extended functionality.</li>
-</ul>
-<p>Evaluation:</p>
-<ul>
-<li>Easy to use, moderate resource usage.</li>
-<li>Plugins/configs add replayability.</li>
-<li><strong>Incompatible with TranslucentTB</strong>.</li>
-<li>Explorer crashes, missing backgrounds, unthemed toolbars (may be fixed).</li>
-<li>Low-res backgrounds. Dark mode images can obscure text.</li>
-<li>Free but not fully open-source (account required).</li>
-</ul>
-<p>Download: <a href="https://winmoes.com/tools/12948.html">枫の主题社</a></p>
-<h2 id="sapphire">
-<a class="header-anchor" href="#sapphire"></a>
-Sapphire
-</h2><p>==Highly recommended!==<br>
-Desktop icon/layout overhaul. <strong>Revamps interaction</strong>:</p>
-<ul>
-<li>Adjust grid spacing.</li>
-<li><strong>Folders-as-grids</strong> (phone-style).</li>
-<li>Custom icon/grid size, rounding, transparency.</li>
-<li>Font changes.</li>
-<li><strong>Minimal mode</strong> (hide filenames).</li>
-<li>Animations.</li>
-<li><strong>Dock栏</strong> (Mac/phone-style, vertical/horizontal).</li>
-<li><strong>Folder previews</strong> (hover to peek, click to expand in-place).</li>
-<li><strong>Steam shortcut optimization</strong>.</li>
-<li><strong>Double-click to hide icons</strong> (per-item toggle).</li>
-<li>~100 MB RAM, negligible GPU.</li>
-<li>Custom wallpapers (partial Wallpaper Engine support).</li>
-<li>Multi-monitor.</li>
-</ul>
-<p>Cons:</p>
-<ul>
-<li><strong>Advanced folder preview crashes with many files</strong> (awaiting fixes).</li>
-<li>No layout saving (though crashes don’t reset it).</li>
-<li>Windows 11 only.</li>
-<li>Overrides desktop right-click (no customization yet).</li>
-</ul>
-<p>GitHub: <a href="https://github.com/hymnly133/Sapphire-EnhancedDesktop">Sapphire-EnhancedDesktop</a></p>
-<h2 id="cursor-customization">
-<a class="header-anchor" href="#cursor-customization"></a>
-Cursor Customization
-</h2><p>Many cursor packs are shared online. Pick your vibe. Installation is simple.</p>
-<p>Two recommendations (subtle yet unique):</p>
-<ol>
-<li><strong>Genshin Nahida cursor</strong>: <a href="https://www.bilibili.com/video/BV14P411c7ap/">Bilibili video</a></li>
-<li><strong>Blue Archive Millennium cursor</strong> (simple/cute, currently using):<br>
-GitHub: <a href="https://github.com/makipom/BlueArchive-Cursors">BlueArchive-Cursors</a></li>
-</ol>
+<p>If <code>&quot;link&quot;</code> is <code>null</code>, there&rsquo;s no line break between <code>&quot;link&quot;</code> and <code>&quot;mail&quot;</code>. JSON is insensitive to line breaks, so this can be ignored.<br>
+Now, wrap the entire content in <code>[ ]</code> at the beginning and end of the file, then save it.</p>
+<h2 id="modifying-comment-attributes">
+<a class="header-anchor" href="#modifying-comment-attributes"></a>
+Modifying Comment Attributes
+</h2><p>The file can now be imported into LeanCloud, but some adjustments are still needed.</p>
+<p><code>Export2Valine</code> sets the URL for comment associations as <code>\/slug</code>, e.g., <code>&quot;url&quot;: &quot;\/Summary-of-the-First-Semester-of-Junior-Year.html&quot;</code>, where <code>\/</code> is an escaped <code>/</code>.</p>
+<p>To link comments to the new blog&rsquo;s posts, manually update the <code>url</code> to match the new blog&rsquo;s post links.</p>
+<p>For example, my Hugo-generated site has folders like <code>zh-cn</code>, <code>zh-tw</code>, <code>en</code>, and <code>ja</code> (due to multi-language support). Chinese posts are under <code>/zh-cn/post/category/</code>.<br>
+In my local blog source files, posts are organized into folders by category, e.g., <code>/content/post/Thoughts/最近写的诗.md</code> generates a relative URL like <code>zh-cn/post/thoughts/最近写的诗</code>.</p>
+<p>If your new blog&rsquo;s posts are in the root directory with unchanged names, no URL modifications are needed.<br>
+If they&rsquo;re all under <code>/post/</code>, use Find and Replace to change:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/</span>
+</span></span></code></pre></div><p>to:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/post\/</span>
+</span></span></code></pre></div><p>For my case, I temporarily replaced it with:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/zh-cn\/post\/</span>
+</span></span></code></pre></div><p>Similarly, comments on standalone pages like &ldquo;Friends&rdquo; or &ldquo;Thoughts&rdquo; should be updated to their new relative URLs.<br>
+For example, the Friends page:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/links.html</span>
+</span></span></code></pre></div><p>should be replaced with:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;url&#34;</span><span class="err">:&#34;\/zh-cn\/friend\/</span>
+</span></span></code></pre></div><p>First, apply bulk replacements for <code>post</code> and standalone pages where possible. Otherwise, it&rsquo;ll be tedious to modify them after import.</p>
+<p>When using Find and Replace, try to target the largest common segments to avoid accidental changes.<br>
+<em><strong>Remember to escape <code>\/</code>!!!</strong></em></p>
+<h2 id="importing-to-leancloud">
+<a class="header-anchor" href="#importing-to-leancloud"></a>
+Importing to LeanCloud
+</h2><p>In LeanCloud&rsquo;s console → Data Storage → Import &amp; Export, select the modified JSON file, set <code>Class</code> to <code>Comment</code>, and import.</p>
+<p><em><strong>Note</strong></em>: If you&rsquo;ve previously tested Waline comments or attempted to import <code>Comment</code>, Waline may have already created the <code>Comment</code> class. Subsequent imports will fail silently (LeanCloud may claim success, but no new data appears).</p>
+<p>To fix this, go to the console → Structured Data, delete the <code>Comment</code> class, and try importing again. The LeanCloud page may not refresh immediately—use <code>Ctrl+F5</code> to force a cache refresh.</p>
+<p>After a successful import, manually adjust the <code>url</code> for each comment.<br>
+For example, my posts need to be categorized under <code>&quot;url&quot;:&quot;\/zh-cn\/post\/category\/</code>. Use LeanCloud&rsquo;s <strong>batch operations</strong> and <strong>filtering</strong> features to streamline this process.</p>
+<h2 id="afterword">
+<a class="header-anchor" href="#afterword"></a>
+Afterword
+</h2><p>Organizing comments didn&rsquo;t take too long—120 comments, mostly my own musings on the &ldquo;Thoughts&rdquo; page, allowed for bulk URL fixes. The handful of reader comments were scattered across just a few posts, making them easy to update via filtering. Whether that&rsquo;s a good or bad thing, I’m not sure (laughs).</p>
+<p>Whether they&rsquo;re my soliloquies or others&rsquo; remarks, each comment holds unique significance. Revisiting them periodically brings new reflections.<br>
+As I said at the beginning, they&rsquo;re traces of my growth, proof of my existence, and part of &ldquo;me&rdquo;.</p>
+<p>And you, dear reader, are the one who gives me value.</p>
+<p>If you have time, please leave a comment—it’ll genuinely make my day (as long as it’s kind, of course).</p>
         
-        <hr><p>Published on 2024-09-07 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2024-09-07</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2025-04-19 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> Windows Customization Journey</p>
+<p><strong>Title: </strong> Typecho Comments Import to Waline</p>
 
-<p><strong>Published: </strong> 2024-09-07</p>
-<p><strong>Updated: </strong> 2024-09-07</p>
-<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>OtherNotes</category></item><item><title>Automatic Dial-up Internet Connection and Task Scheduler</title><link>https://www.guzhengsvt.cn/en/post/othernotes/%E8%87%AA%E5%8A%A8%E6%8B%A8%E5%8F%B7%E4%B8%8A%E7%BD%91%E4%B8%8E%E4%BB%BB%E5%8A%A1%E8%AE%A1%E5%88%92%E7%A8%8B%E5%BA%8F/</link><pubDate>Wed, 12 Jun 2024 19:34:52 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/%E8%87%AA%E5%8A%A8%E6%8B%A8%E5%8F%B7%E4%B8%8A%E7%BD%91%E4%B8%8E%E4%BB%BB%E5%8A%A1%E8%AE%A1%E5%88%92%E7%A8%8B%E5%BA%8F/</guid><description>
-<![CDATA[<h1>Automatic Dial-up Internet Connection and Task Scheduler</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
-        
-          <h2 id="annoying-network-shenanigans">
-<a class="header-anchor" href="#annoying-network-shenanigans"></a>
-Annoying Network Shenanigans
-</h2><p>My desktop connects to the campus network via Ethernet but requires dial-up to get online. <strong>Hilariously</strong>, Tencent’s ancient, never-updated TIM client throws an error popup if it tries to log in without an internet connection.<br>
-<img src="/ruri-media/remote/2343467847_6498575073677898880_hu_d25e28b299af0a1f.webp" srcset="/ruri-media/remote/2343467847_6498575073677898880_hu_6d8034fbb9b4847c.webp 480w, /ruri-media/remote/2343467847_6498575073677898880_hu_d25e28b299af0a1f.webp 560w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="560" height="425" alt="TIM Error" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2343467847_6498575073677898880.png" data-original-width="560" data-original-height="425">
-</p>
-<p>Every time I boot up, I have to manually enable dial-up in the settings. TIM’s auto-start feature kicks in first, triggering the error and making the auto-start function look <strong>comically</strong> useless.</p>
-<p>So, I wrote a batch script to auto-connect and set it to run at startup via Task Manager. But it launches at the same priority as TIM, often failing to establish the connection before TIM auto-logins and throws the error.</p>
-<p>The workaround? Using Task Scheduler to delay TIM’s launch by 15 seconds after the auto-connect script runs.<br>
-<img src="/ruri-media/remote/2593746197_2643388595892255695_hu_e6bee855ef4a27ea.webp" srcset="/ruri-media/remote/2593746197_2643388595892255695_hu_f285634eb9718950.webp 480w, /ruri-media/remote/2593746197_2643388595892255695_hu_65ddb311389395b8.webp 960w, /ruri-media/remote/2593746197_2643388595892255695_hu_e6bee855ef4a27ea.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="727" alt="Delayed TIM Startup" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2593746197_2643388595892255695.png" data-original-width="2209" data-original-height="1115">
-</p>
-<p><img src="/ruri-media/remote/2438765248_6640562361321803196_hu_f468ad771b0fb4aa.webp" srcset="/ruri-media/remote/2438765248_6640562361321803196_hu_d82ed239b6abbb45.webp 480w, /ruri-media/remote/2438765248_6640562361321803196_hu_bac54e46d70da8d2.webp 960w, /ruri-media/remote/2438765248_6640562361321803196_hu_f468ad771b0fb4aa.webp 1233w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1233" height="885" alt="Reconnect Script" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2438765248_6640562361321803196.png" data-original-width="1233" data-original-height="885">
-<br>
-<em>(For convenience, I placed the batch file in the Startup folder. The hidden, highest-priority Task Scheduler job kept failing because <strong>brilliant</strong> Huorong security blocked undetectable scheduled tasks. After several debugging attempts where the script only ran after login, I almost thought my settings were wrong.)</em><br>
-<img src="/ruri-media/remote/2362191046_5794617296759687231_hu_e4d2f6a08b141d28.webp" srcset="/ruri-media/remote/2362191046_5794617296759687231_hu_b3957096d4b4a58d.webp 480w, /ruri-media/remote/2362191046_5794617296759687231_hu_bbd6d6acc61ebbb3.webp 960w, /ruri-media/remote/2362191046_5794617296759687231_hu_e4d2f6a08b141d28.webp 1025w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1025" height="675" alt="Hilarious Huorong" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2362191046_5794617296759687231.png" data-original-width="1025" data-original-height="675">
-</p>
-<p>Now, my ¥68 fingerprint reader feels <strong>utterly pointless</strong>.<br>
-Wondering if any tech-savvy folks in my contacts have a better solution.</p>
-<p>I do have a wireless card, but it’s unreliable. The campus network often requires web authentication. My VPN auto-start clashes with this—I have to:</p>
-<ol>
-<li>Disable VPN → 2. Complete web auth → 3. Re-enable VPN → 4. Close TIM’s error → 5. Restart TIM.<br>
-Infuriating doesn’t even begin to cover it.</li>
-</ol>
-<hr>
-<h2 id="dial-up-script">
-<a class="header-anchor" href="#dial-up-script"></a>
-Dial-Up Script
-</h2><p>Create a text file (<code>.txt</code>), paste the following, <strong>save it</strong>, then rename with a desired title (e.g., <code>reconnect_internet</code>, preferably in English) and change the extension to <code>.bat</code>.</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bat" data-lang="bat"><span class="line"><span class="cl">rasdial <span class="s2">&#34;Your_Connection_Name&#34;</span> <span class="s2">&#34;Username&#34;</span> <span class="s2">&#34;Password&#34;</span>
-</span></span></code></pre></div><h2 id="auto-dial-on-boot--reconnect">
-<a class="header-anchor" href="#auto-dial-on-boot--reconnect"></a>
-Auto-Dial on Boot &amp; Reconnect
-</h2><ol>
-<li>Right-click Windows icon (Start) → <strong>Computer Management</strong> → <strong>Task Scheduler</strong> → <strong>Task Scheduler Library</strong>.</li>
-<li><strong>Create Task</strong> → Set name (e.g., &ldquo;Reconnect&rdquo;) →
-<ul>
-<li>Run whether user is logged on or not →</li>
-<li>Run with highest privileges (optional) →</li>
-<li><strong>DO NOT HIDE!</strong> →</li>
-<li>Configure for your OS (e.g., Windows 11 users select Windows 10).</li>
-</ul>
-</li>
-<li><strong>Triggers</strong> → New →
-<ul>
-<li>At startup (for auto-connect).</li>
-<li>New → On event →
-<ul>
-<li>Log: <strong>Application</strong> (scroll to second-last) →</li>
-<li>Source: <strong>RasClient</strong> → OK (for auto-reconnect).</li>
-</ul>
-</li>
-</ul>
-</li>
-<li><strong>Actions</strong> → New → Start program → Browse to select your <code>.bat</code> → OK.</li>
-</ol>
-<p>Confirm (requires entering your Microsoft account password, not PIN. If errors persist, check the &ldquo;General&rdquo; tab for correct user account matching.)</p>
-
-        
-        <hr><p>Published on 2024-06-12 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2024-06-12</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> Automatic Dial-up Internet Connection and Task Scheduler</p>
-
-<p><strong>Published: </strong> 2024-06-12</p>
-<p><strong>Updated: </strong> 2024-06-12</p>
-<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>OtherNotes</category></item><item><title>Obsidian Basics</title><link>https://www.guzhengsvt.cn/en/post/othernotes/obsidian%E5%9F%BA%E7%A1%80/</link><pubDate>Tue, 27 Jun 2023 00:41:26 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/obsidian%E5%9F%BA%E7%A1%80/</guid><description>
-<![CDATA[<h1>Obsidian Basics</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
-        
-          <p><a href="https://publish.obsidian.md/help-zh/%E7%94%B1%E6%AD%A4%E5%BC%80%E5%A7%8B">Obsidian Chinese Help</a></p>
-<h2 id="interface">
-<a class="header-anchor" href="#interface"></a>
-Interface
-</h2><p><a href="https://zhuanlan.zhihu.com/p/428519519">Want to master Obsidian in one hour? This guide is all you need. [Complete Step-by-Step Obsidian Tutorial] - Zhihu</a><br>
-Create vault folder → Create note category folders within vault → Organize notes<br>
-Obsidian Help<br>
-Top bar of notes → Vertical three-dot menu → Split view<br>
-<a href="https://zhuanlan.zhihu.com/p/409409946">Wyatt: Building Your Workspace [Complete Step-by-Step Obsidian Tutorial] 216 upvotes · 7 comments<img src="/ruri-media/remote/v2-2323eabf712e3ebaae40c322ec18dde0_180x120_15600716634514056245_hu_3ec85f0e5ea05d6a.webp" srcset="/ruri-media/remote/v2-2323eabf712e3ebaae40c322ec18dde0_180x120_15600716634514056245_hu_3ec85f0e5ea05d6a.webp 480w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="480" height="258" alt="" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/v2-2323eabf712e3ebaae40c322ec18dde0_180x120_15600716634514056245.png" data-original-width="480" data-original-height="258">
-</a><br>
-View outline in top-left corner</p>
-<h2 id="plugins-to-be-explored">
-<a class="header-anchor" href="#plugins-to-be-explored"></a>
-Plugins (To Be Explored)
-</h2><p><a href="https://zhuanlan.zhihu.com/p/403001135">Wyatt: How to Install Plugins? [Complete Step-by-Step Obsidian Tutorial] 264 upvotes · 63 comments<img src="/ruri-media/remote/v2-51f1cdbc1b5891f62958cdb379dc5561_180x120_16373956950207835607_hu_3b9343c3f8bdd418.webp" srcset="/ruri-media/remote/v2-51f1cdbc1b5891f62958cdb379dc5561_180x120_16373956950207835607_hu_3b9343c3f8bdd418.webp 480w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="480" height="258" alt="" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/v2-51f1cdbc1b5891f62958cdb379dc5561_180x120_16373956950207835607.png" data-original-width="480" data-original-height="258">
-</a></p>
-<h2 id="text-formatting">
-<a class="header-anchor" href="#text-formatting"></a>
-Text Formatting
-</h2><p>Use <code># + space</code> for headings. More <code>#</code> = lower heading level.</p>
-<h4 id="emphasis">
-<a class="header-anchor" href="#emphasis"></a>
-Emphasis
-</h4><p><em>Italic</em><br>
-<em>Alternative italic syntax (English underscores)</em></p>
-<h4 id="bold">
-<a class="header-anchor" href="#bold"></a>
-Bold
-</h4><p><strong>Bold example (double asterisks)</strong><br>
-<strong>Or double underscores</strong></p>
-<h4 id="combined-usage">
-<a class="header-anchor" href="#combined-usage"></a>
-Combined Usage
-</h4><p><em>This is <strong>italic + bold</strong></em></p>
-<h4 id="strikethrough">
-<a class="header-anchor" href="#strikethrough"></a>
-Strikethrough
-</h4><p><del>Since we&rsquo;re pursuing excitement, let&rsquo;s go all the way</del></p>
-<h4 id="highlight">
-<a class="header-anchor" href="#highlight"></a>
-Highlight
-</h4><p>==Sparse shadows slant across clear shallow water; subtle fragrance wafts under moonlit dusk==</p>
-<h4 id="footnotes">
-<a class="header-anchor" href="#footnotes"></a>
-Footnotes
-</h4><p>Text<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>Text</p>
-<h4 id="comments">
-<a class="header-anchor" href="#comments"></a>
-Comments
-</h4><ul>
-<li>Inline comments<br>
-%%This is an inline comment%%</li>
-<li>Multi-line comments<br>
-%%<br>
-You are the mist of an April dawn<br>
-Twilight carries the softness of wind<br>
-Stars twinkle unintentionally<br>
-Fine rain dots the flowers<br>
-%%</li>
-</ul>
-<h2 id="lists">
-<a class="header-anchor" href="#lists"></a>
-Lists
-</h2><ul>
-<li>Unordered list
-<ul>
-<li>Hyphen + space</li>
-<li>Tab + hyphen + space to indent as sub-item</li>
-</ul>
-</li>
-<li>Ordered list
-<ol>
-<li>Number + period + space</li>
-<li>Similarly, tab + number + period + space for indentation</li>
-<li></li>
-</ol>
-</li>
-</ul>
-<h2 id="images">
-<a class="header-anchor" href="#images"></a>
-Images
-</h2><ul>
-<li>
-$$![Engelbart](image_URL)$$</li>
-<li>![[Pasted image 20230625203344.png]]</li>
-<li>Adjust width
-<ul>
-<li>
-$$![Engelbart|100](image_link)$$</li>
-<li>![[Pasted image 20230625203536.png]]</li>
-</ul>
-</li>
-</ul>
-<h2 id="external-links">
-<a class="header-anchor" href="#external-links"></a>
-External Links
-</h2><h4 id="linking-to-notesimages-in-vault">
-<a class="header-anchor" href="#linking-to-notesimages-in-vault"></a>
-Linking to notes/images in vault
-</h4><ul>
-<li>$http://obsidian.md - automatic!$
-<ul>
-<li><em>Web link (URL displayed as-is, $ for formatting only)</em></li>
-</ul>
-</li>
-<li>$[obsidian](http://obsidian.md)$
-<ul>
-<li><em>Web link (display text in brackets)</em></li>
-</ul>
-</li>
-</ul>
-<h4 id="obsidian-url">
-<a class="header-anchor" href="#obsidian-url"></a>
-Obsidian URL
-</h4><p>Obsidian URIs typically follow this format:<br>
-</p>
-$$obsidian://action?param1=value&amp;param2=value$$<p><br>
-Where <code>action</code> specifies the operation and <code>value</code> are parameters.<br>
-Example for opening a note:<br>
-</p>
-$$[Note name alias](obsidian://open?path=absolute_note_path)$$<p><br>
-<strong>Note: Use correct brackets/colons (Chinese/English)</strong><br>
-Example:<br>
-<a href="#ZgotmplZ">Open Calculus</a><br>
-Here, <code>path</code> requires absolute file path.</p>
-<ul>
-<li><em>Open vault (folder only, no specific file)</em><br>
-
-$$[name](obsidian://open?vault=vault_name/vault_ID)$$<br>
-<a href="#ZgotmplZ">Open Notes Folder</a></li>
-<li><em>Open Calculus under Math folder (<strong>.md</strong> extension optional)</em><br>
-<a href="#ZgotmplZ">Calculus</a></li>
-</ul>
-<h4 id="others">
-<a class="header-anchor" href="#others"></a>
-Others
-</h4><ul>
-<li>
-<p>Escape spaces in URLs as <code>%20</code></p>
-<ul>
-<li>The <code>%</code> in <code>%20</code> must be escaped as <code>\%</code></li>
-</ul>
-</li>
-<li>
-<p>Alternatively, wrap space-containing content with <code>&lt;&gt;</code></p>
-</li>
-<li>
-<p>Blockquote<br>
-</p>
-$$&gt; Quoted content$$<p><br>
-</p>
-$$\ Source$$<p><br>
-Example:</p>
-</li>
-</ul>
-<blockquote>
-<p>Time is a one-way journey; both good and bad are scenery.<br>
-\ — &ldquo;Time Thief&rdquo; by Jin Wenqi</p>
-</blockquote>
-<ul>
-<li>
-<p>Inline code<br>
-<code>#include&lt;stdc++.h&gt;</code></p>
-</li>
-<li>
-<p>Code block<br>
-<em>Obsidian recognizes content wrapped in six backticks as code blocks and formats them accordingly. Code blocks support syntax highlighting—declare the language on the first line (after opening backticks) for specific highlighting.</em></p>
-</li>
-</ul>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-C++" data-lang="C++"><span class="line"><span class="cl"><span class="cp">#include&lt;stdc++.h&gt;  
-</span></span></span><span class="line"><span class="cl"><span class="k">using</span> <span class="k">namespace</span> <span class="n">std</span><span class="p">;</span>  
-</span></span><span class="line"><span class="cl"><span class="kt">int</span> <span class="nf">main</span><span class="p">(){</span>  
-</span></span><span class="line"><span class="cl">    <span class="kt">int</span> <span class="n">a</span><span class="o">=</span><span class="mi">1</span><span class="p">;</span>  
-</span></span><span class="line"><span class="cl">    <span class="k">for</span><span class="p">(</span><span class="kt">int</span> <span class="n">b</span><span class="o">=</span><span class="mi">2</span><span class="p">;</span><span class="n">b</span><span class="o">&lt;</span><span class="mi">10</span><span class="p">;</span><span class="n">b</span><span class="o">++</span><span class="p">){</span>  
-</span></span><span class="line"><span class="cl">        <span class="n">a</span><span class="o">+=</span><span class="n">b</span><span class="p">;</span>  
-</span></span><span class="line"><span class="cl">        <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="n">a</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>  
-</span></span><span class="line"><span class="cl">    <span class="p">}</span>  
-</span></span><span class="line"><span class="cl">    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>  
-</span></span><span class="line"><span class="cl"><span class="p">}</span>  
-</span></span></code></pre></div><p><a href="https://en.wikipedia.org/wiki/Percent-encoding">More encoding standards</a></p>
-<div class="footnotes" role="doc-endnotes">
-<hr>
-<ol>
-<li id="fn:1">
-<p>Corresponding footnote<br>
-Footnotes can span multiple lines using indentation&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
-</li>
-</ol>
-</div>
-
-        
-        <hr><p>Published on 2023-06-27 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2023-06-27</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> Obsidian Basics</p>
-
-<p><strong>Published: </strong> 2023-06-27</p>
-<p><strong>Updated: </strong> 2023-06-27</p>
+<p><strong>Published: </strong> 2025-04-19</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
 ]]></description><category>OtherNotes</category></item></channel></rss>

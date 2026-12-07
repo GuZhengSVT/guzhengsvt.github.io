@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ansys on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/en/tags/ansys/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>en</language><managingEditor>lvbowen040427@163.com (孤筝)</managingEditor><webMaster>lvbowen040427@163.com (孤筝)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Sat, 28 Mar 2026 17:40:00 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/en/tags/ansys/index.xml" rel="self" type="application/rss+xml"/><item><title>Ansys HFSS Beginner's Systematic Hands-On Tutorial</title><link>https://www.guzhengsvt.cn/en/post/othernotes/ansys-hfss-tutorial/</link><pubDate>Sat, 28 Mar 2026 17:40:00 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/ansys-hfss-tutorial/</guid><description>
-<![CDATA[<h1>Ansys HFSS Beginner's Systematic Hands-On Tutorial</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ansys on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/en/tags/ansys/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>en</language><managingEditor>guzhengsvt@gmail.com (孤筝)</managingEditor><webMaster>guzhengsvt@gmail.com (孤筝)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Tue, 18 Aug 2026 03:15:38 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/en/tags/ansys/index.xml" rel="self" type="application/rss+xml"/><item><title>Ansys HFSS Beginner's Systematic Hands-On Tutorial</title><link>https://www.guzhengsvt.cn/en/post/othernotes/ansys-hfss-tutorial/</link><pubDate>Sat, 28 Mar 2026 17:40:00 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/othernotes/ansys-hfss-tutorial/</guid><description>
+<![CDATA[<h1>Ansys HFSS Beginner's Systematic Hands-On Tutorial</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <blockquote>
 <p><strong>Design Note</strong>: Aimed at university students with strong learning ability, this tutorial outline deliberately de-emphasizes mechanical &ldquo;step-by-step screenshots&rdquo; and instead focuses on the underlying electromagnetics and numerical computation logic of <em>why</em> things are set up this way. Mastering the physical and mathematical core is the key to applying knowledge flexibly.</p>
@@ -710,12 +710,12 @@
 </li>
 </ul>
         
-        <hr><p>Published on 2026-03-28 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-03-28</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2026-03-28 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-08-18</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> Ansys HFSS Beginner&#39;s Systematic Hands-On Tutorial</p>
 
 <p><strong>Published: </strong> 2026-03-28</p>
-<p><strong>Updated: </strong> 2026-03-28</p>
+<p><strong>Updated: </strong> 2026-08-18</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
 ]]></description><category>OtherNotes</category></item></channel></rss>

@@ -127,7 +127,280 @@ AI 生成内容的缺陷
 <p><strong>本文更新时间：</strong> 2026-10-23</p>
 <p><strong>本文版权：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>Thoughts</category></item><item><title>数据结构实验笔记</title><link>https://www.guzhengsvt.cn/zh-cn/post/code/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E9%AA%8C%E7%AC%94%E8%AE%B0/</link><pubDate>Tue, 12 Dec 2023 14:31:17 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-cn/post/code/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E9%AA%8C%E7%AC%94%E8%AE%B0/</guid><description>
+]]></description><category>Thoughts</category></item><item><title>Windows美化历程</title><link>https://www.guzhengsvt.cn/zh-cn/post/othernotes/windows%E7%BE%8E%E5%8C%96%E5%8E%86%E7%A8%8B/</link><pubDate>Sat, 07 Sep 2024 21:12:17 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-cn/post/othernotes/windows%E7%BE%8E%E5%8C%96%E5%8E%86%E7%A8%8B/</guid><description>
+<![CDATA[<h1>Windows美化历程</h1><p>作者：孤筝（lvbowen040427@163.com）</p>
+        
+          <h2 id="前言">
+<a class="header-anchor" href="#%e5%89%8d%e8%a8%80"></a>
+前言
+</h2><p>俗话说的好，<strong>美化的尽头是默认</strong>。</p>
+<p>虽然默认的 Windows 已经能高效地胜任各项工作，但它确实 ugly 啊。</p>
+<p>在拥有一台性能过剩 PC 的情况下，适度追求美化和简化，满足本私斋的<del>高端审美</del>是极有必要的（）</p>
+<p>下面来说说我在用/用过的美化软件/方案。</p>
+<h2 id="当前桌面方案">
+<a class="header-anchor" href="#%e5%bd%93%e5%89%8d%e6%a1%8c%e9%9d%a2%e6%96%b9%e6%a1%88"></a>
+当前桌面方案
+</h2><ul>
+<li>TranslucentTB：任务栏透明/亚克力效果</li>
+<li>Sapphire：桌面图标交互优化</li>
+<li>Wallpaper Engine：为减少 GPU 消耗和内存占用，只选了 Blue Archive 中 Noa 的记忆大厅作为壁纸，几秒的 4 K 视频，整个 Wallpaper 内存占用约 100 Mb。</li>
+<li>Rainmeter：只用了一个音频条作为美化，因为 Noa 已经够美了😋
+原来用过查看硬件信息的组件，发现除了增加焦虑外没什么用，遂放弃。</li>
+<li>QQ 美化、网易云音乐美化、光标美化、Obsidian 主题、插件安排上。再加上 Edge 浏览器的 iTab 标签页和各类实用插件，目前的工作流完全舒适。</li>
+</ul>
+<p>贴几张图
+<img src="/ruri-media/remote/4189283242_11385466858186776659_hu_c2a2595a011e077d.webp" srcset="/ruri-media/remote/4189283242_11385466858186776659_hu_c4c98d92f9fa9112.webp 480w, /ruri-media/remote/4189283242_11385466858186776659_hu_a9995d94d5d440ce.webp 960w, /ruri-media/remote/4189283242_11385466858186776659_hu_c2a2595a011e077d.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="810" alt="桌面展示1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/4189283242_11385466858186776659.png" data-original-width="2560" data-original-height="1440">
+</p>
+<p><img src="/ruri-media/remote/1078908045_3081074253695838394_hu_3fe6eaaa77264220.webp" srcset="/ruri-media/remote/1078908045_3081074253695838394_hu_232a83d31cfa6eac.webp 480w, /ruri-media/remote/1078908045_3081074253695838394_hu_c37c8c60531d7c86.webp 960w, /ruri-media/remote/1078908045_3081074253695838394_hu_3fe6eaaa77264220.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="810" alt="桌面展示2.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1078908045_3081074253695838394.png" data-original-width="2560" data-original-height="1440">
+</p>
+<p><img src="https://cdn.jsdelivr.net/gh/GuZhengSVT/Hugo-media/2024/09/2569059367.png" alt="QQ美化展示.png" loading="lazy" decoding="async" data-original-src="https://cdn.jsdelivr.net/gh/GuZhengSVT/Hugo-media/2024/09/2569059367.png">
+</p>
+<p><img src="/ruri-media/remote/2176031375_17299098837977384807_hu_5a1353f65f141635.webp" srcset="/ruri-media/remote/2176031375_17299098837977384807_hu_9534aeec6cd95872.webp 480w, /ruri-media/remote/2176031375_17299098837977384807_hu_b87b2ce4fb9f9d85.webp 960w, /ruri-media/remote/2176031375_17299098837977384807_hu_5a1353f65f141635.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Edge展示.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2176031375_17299098837977384807.png" data-original-width="2560" data-original-height="1380">
+</p>
+<p><img src="/ruri-media/remote/994680139_15508057509679814843_hu_be4fb475094867e4.webp" srcset="/ruri-media/remote/994680139_15508057509679814843_hu_9467d9960c1d0c23.webp 480w, /ruri-media/remote/994680139_15508057509679814843_hu_822f97ff12803a22.webp 960w, /ruri-media/remote/994680139_15508057509679814843_hu_be4fb475094867e4.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Obsidian展示.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/994680139_15508057509679814843.png" data-original-width="2560" data-original-height="1380">
+</p>
+<p><img src="/ruri-media/remote/130206377_7783107228382510183_hu_8ed0108c7054ece9.webp" srcset="/ruri-media/remote/130206377_7783107228382510183_hu_3693e775d1840950.webp 480w, /ruri-media/remote/130206377_7783107228382510183_hu_b2f7edb835396d81.webp 960w, /ruri-media/remote/130206377_7783107228382510183_hu_8ed0108c7054ece9.webp 1362w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1362" height="870" alt="任务管理器展示.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/130206377_7783107228382510183.png" data-original-width="1362" data-original-height="870">
+
+在以上正常工作流下，内存占大头的是浏览器，GPU 消耗主要来自 wallpaper，从登录到完全自启动耗时 10s 内，均在可接受负载范围内。</p>
+<p><strong>配置：</strong></p>
+<ul>
+<li>12400 F</li>
+<li>7700 XT</li>
+<li>32G DDR4</li>
+<li>2K 180Hz HDR显示器</li>
+<li>Windows 11 专业版 23H2</li>
+</ul>
+<h2 id="qq-美化">
+<a class="header-anchor" href="#qq-%e7%be%8e%e5%8c%96"></a>
+QQ 美化
+</h2><p>==特别推荐！==
+QQ 是大部分中国人不得不用又恨之入骨的东西——广告、弹窗、不想看的娱乐页面、花里胡哨功能性差的界面。
+Windows 端自从推出 QQ 9，上述情况改善了不少，然而恶心人的东西最近逐渐加回来了，只能说本性难移。
+为了不被迫在这个常用软件上天天吃屎，伟大的具有开源精神和折腾精神的中文互联网人纷纷投入 QQ 改造计划，而今天我要介绍的就是其中一个伟大项目——<strong>LiteLoaderQQNT</strong>。
+好了说正事，liteloader 是 QQNT 的插件平台，安装后可以下载众多插件。
+GitHub 项目地址：<a href="https://github.com/LiteLoaderQQNT/LiteLoaderQQNT">LiteLoaderQQNT: QQNT 插件加载器：轻量 · 简洁 · 开源 · 福瑞</a></p>
+<p>部分推荐插件如下：</p>
+<ol>
+<li><a href="https://github.com/xinyihl/LiteLoaderQQNT-PluginInstaller/tree/main">PluginInstaller</a>：LiteLoaderQQNT 插件安装器，可检查更新和一键安装/重启。先安装这个再安装其他插件省事很多。</li>
+<li><a href="https://github.com/ltxhhz/LL-plugin-list-viewer/tree/main">LL-plugin-list-viewer</a>: LiteLoaderQQNT Plugin 插件列表查看·安装·更新。收录了大部分插件，可直达 GitHub 项目地址。安装功能存在问题，部分插件需要手动安装和更新，否则会报错无法启动 QQ，建议作为插件/主题查看器。</li>
+<li><a href="https://github.com/xiyuesaves/LiteLoaderQQNT-lite_tools/tree/v4">轻量工具箱 —— 轻量 · 优雅 · 高效 · 福瑞</a>：聚合了大量功能的工具箱，免于四处寻找插件。部分可选功能如下：
+<ul>
+<li><strong>美化聊天界面</strong>实现类 tg 效果（显示头像，加时间戳，消息靠左等）</li>
+<li>移除称号、VIP 、推荐标签等乱七八糟的东西。</li>
+<li>右键快捷搜索文字/图片，消息转图片发送</li>
+<li>选项高亮，特殊消息高亮</li>
+<li><strong>小程序分享转 URL 卡片</strong>，记录离开时位置，快捷+1（复读机）</li>
+<li><strong>消息预览</strong>：根据消息中第一个链接生成一张类 tg 的预览卡片</li>
+<li>本地表情</li>
+<li>消息后缀</li>
+<li><strong>撤回消息缓存并高亮</strong></li>
+<li><strong>设置背景</strong>，调整亮度、透明度，可加磨砂等效果</li>
+<li><strong>精简侧边栏</strong>，所有功能可开关</li>
+<li>输入框、消息框功能开关</li>
+<li>……</li>
+</ul>
+</li>
+<li><a href="https://github.com/xh321/LiteLoaderQQNT-QR-Decode/tree/master">二维码解析</a>：对 QQNT 聊天中的图片进行二维码解析</li>
+<li><a href="https://github.com/xh321/LiteLoaderQQNT-Directly-Jump/tree/master">使用自定义浏览器打开链接并跳过拦截页</a></li>
+<li><a href="https://github.com/MUKAPP/LiteLoaderQQNT-DeepL/tree/main">将 DeepL 翻译接入你的 QQNT</a></li>
+<li><a href="https://github.com/d0j1a1701/LiteLoaderQQNT-Markdown/tree/v4">Markdown</a>：为 QQ 添加 Markdown 渲染支持。发出的消息只有安装了该插件的 QQNT 能渲染 markdown，所以大部分情况下没用。</li>
+<li><a href="https://github.com/xh321/LiteLoaderQQNT-Kill-Update/tree/master">Kill-Update</a>：关闭 QQ自动更新弹窗，有些插件不会第一时间支持最新版 QQ，所以禁止更新是有用的。</li>
+<li><a href="https://github.com/mo-jinran/window-on-top/tree/v4">window-on-top</a>：让窗口有置顶功能</li>
+</ol>
+<p>还有一些主题我没有介绍，因为去除垃圾之后部分美化的 QQNT 已经很好看了。
+另外 ChatGPT 等 AI 接入插件也有，懒得折腾 API（<del>没钱</del>）。</p>
+<h2 id="网易云音乐美化">
+<a class="header-anchor" href="#%e7%bd%91%e6%98%93%e4%ba%91%e9%9f%b3%e4%b9%90%e7%be%8e%e5%8c%96"></a>
+网易云音乐美化
+</h2><p>==特别推荐！==
+众所周知，国内几大音乐平台巨头都在走复杂化、流量化路线，今天加一个社区，明天加一个短视频，长期 VIP 跳脸。
+作为听音乐的软件，有几项基本功能就够了。国内外都有很多做得好的音乐播放器，但“播放器”和“音乐平台”之间还是有很多差距的。比如便捷搜索歌曲，查看评论，一起听等。建立歌单、关注歌手、充值购买等沉没成本也迫使用户继续吃屎。
+我一直用的网易云音乐有一群伟大的互联网人做了插件，美化后确实美观好用。
+首先是插件平台 <strong>betterncm</strong></p>
+<ul>
+<li>官网：<a href="https://microblock.cc/betterncm">MicroBlock | BetterNCM</a></li>
+<li>GitHub 项目地址：<a href="https://github.com/MicroCBer/BetterNCM">GitHub - MicroCBer/BetterNCM: NCM 软件插件管理器</a></li>
+<li>社区：<a href="https://v2e2npdz15.feishu.cn/docx/UZkSd9d46o4fVOxaPNBcGXSenme">关于 BetterNCM 最全面的介绍以及疑难解答 - 飞书云文档</a></li>
+</ul>
+<p>优点是安装 betterncm 后，所有的主题、插件可以从网易云内平台下载、更新，不用一个个去查找翻 GitHub。
+<strong>推荐主题：</strong></p>
+<ul>
+<li>Materia You：比较简洁的主题，纯色背景没有背景图片。配色方案多样。
+<img src="/ruri-media/remote/1596889912_17981438090723528925_hu_3c2f32a5b56e94b.webp" srcset="/ruri-media/remote/1596889912_17981438090723528925_hu_a51be272d8fef956.webp 480w, /ruri-media/remote/1596889912_17981438090723528925_hu_8a108f9926f8678a.webp 960w, /ruri-media/remote/1596889912_17981438090723528925_hu_3c2f32a5b56e94b.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="Matreia You.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1596889912_17981438090723528925.png" data-original-width="2560" data-original-height="1380">
+</li>
+</ul>
+<p><strong>推荐插件：</strong></p>
+<ol>
+<li>
+<p>RoundCornerNCM：网易云音乐窗口圆角，仅 Windows 11。</p>
+</li>
+<li>
+<p>MikuPlugin：管理各元素是否显示，可以关闭恼人的视频、直播等元素。
+<img src="/ruri-media/remote/439024086_5969369637370813642_hu_700b3bd139628a5.webp" srcset="/ruri-media/remote/439024086_5969369637370813642_hu_2c19d86a9af1b929.webp 480w, /ruri-media/remote/439024086_5969369637370813642_hu_7af53ad719210fff.webp 960w, /ruri-media/remote/439024086_5969369637370813642_hu_700b3bd139628a5.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="757" alt="MikuPlugin.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/439024086_5969369637370813642.png" data-original-width="2310" data-original-height="1214">
+</p>
+</li>
+<li>
+<p>类苹果歌词：将歌曲页面改为类 Apple Music 的样式，还可更改歌词源。
+<img src="/ruri-media/remote/663279809_12988579456096726305_hu_ecdedbbb1b3a21e0.webp" srcset="/ruri-media/remote/663279809_12988579456096726305_hu_27768214d0b63f51.webp 480w, /ruri-media/remote/663279809_12988579456096726305_hu_2987930716ba2346.webp 960w, /ruri-media/remote/663279809_12988579456096726305_hu_ecdedbbb1b3a21e0.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="类苹果歌词.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/663279809_12988579456096726305.png" data-original-width="2560" data-original-height="1380">
+</p>
+</li>
+<li>
+<p>这首歌的封面是什么？：歌曲列表添加封面，增加储存占用，易造成卡顿
+<img src="/ruri-media/remote/1807448404_12115428146021970020_hu_fb411a8b4d59d79b.webp" srcset="/ruri-media/remote/1807448404_12115428146021970020_hu_8a5b731ea3786fbc.webp 480w, /ruri-media/remote/1807448404_12115428146021970020_hu_dd2ea99fc808e13e.webp 960w, /ruri-media/remote/1807448404_12115428146021970020_hu_fb411a8b4d59d79b.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="776" alt="这首歌的封面是什么？.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1807448404_12115428146021970020.png" data-original-width="2560" data-original-height="1380">
+</p>
+</li>
+<li>
+<p>RuLyrics：桌面歌词插件，支持逐词，主副歌词，更改字体，分别更改前景色（已唱）、背景色（未唱），支持嵌入任务栏（与 TranslucentTB 同时使用似乎有点问题）
+<img src="/ruri-media/remote/285235071_9325165347740666261_hu_3a05785ddafd1d59.webp" srcset="/ruri-media/remote/285235071_9325165347740666261_hu_7be2dafa8bc181ac.webp 480w, /ruri-media/remote/285235071_9325165347740666261_hu_3a05785ddafd1d59.webp 683w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="683" height="147" alt="桌面歌词.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/285235071_9325165347740666261.png" data-original-width="683" data-original-height="147">
+</p>
+</li>
+<li>
+<p>更多好用插件自行探索下载</p>
+</li>
+<li>
+<p>部分插件对其他插件有依赖、冲突，注意在 GitHub Issues 查看甄别。</p>
+</li>
+</ol>
+<h2 id="wallpaper-engine">
+<a class="header-anchor" href="#wallpaper-engine"></a>
+Wallpaper Engine
+</h2><p>==必备好物！==
+鼎鼎大名的万能小红车，开启××√享受崭新人生（bushi）
+作为最常用最好用的壁纸软件，wallpaper 有许多优点：</p>
+<ul>
+<li>资源丰富。steam 创意工坊每时每刻都有大量优质壁纸上架，且几乎全部免费下载使用。</li>
+<li>资源种类多。视频、图片、动图、网页……壁纸种类极多，且不少壁纸功能丰富，聚合了音乐歌词、特效、频谱等功能，一键装点桌面。</li>
+<li>找资源方便。Wallpaper 搜索和筛选规则完善丰富，可筛选壁纸分辨率、类型、适用年龄等。</li>
+<li>使用简便。基于 steam 创意工坊，能访问 steam 就能下载壁纸，无需翻墙，下载速度有保障。大部分壁纸，即使功能复杂，在 wallpaper 界面也能轻松设置。</li>
+<li>串联手机。Wallpaper 推出了安卓应用，可通过 PC 向手机传输使用壁纸。</li>
+</ul>
+<p><strong>Warning</strong>：部分复杂特效网页、高清视频壁纸较为消耗 GPU 性能，占显存较多。可以在 wallpaper 设置里调整帧率、特效和应用行为等改善。</p>
+<p>唯一的缺点是在 steam 购买 wallpaper 需要 19 RMB，不过这价格真不高吧。</p>
+<p>Steam：<a href="https://store.steampowered.com/app/431960/Wallpaper_Engine/">Steam 上的 Wallpaper Engine：壁纸引擎</a></p>
+<h2 id="translucenttb">
+<a class="header-anchor" href="#translucenttb"></a>
+TranslucentTB
+</h2><p>==特别推荐！==
+任务栏透明工具，可以全透、亚克力、不透，换主题色等。
+占用内存、储存极小，几乎不消耗 CPU 性能。</p>
+<p>GitHub 项目地址：<a href="https://github.com/TranslucentTB/TranslucentTB">GitHub - TranslucentTB</a>
+GitHub 中文翻译项目地址：<a href="https://github.com/kasuganosoras/TranslucentTB-CN">GitHub - kasuganosoras/TranslucentTB-CN</a></p>
+<h2 id="rainmeter">
+<a class="header-anchor" href="#rainmeter"></a>
+Rainmeter
+</h2><p>==特别推荐！==
+久负盛名的桌面组件工具，可以自制功能多样的<strong>小部件</strong>放在桌面，也可以方便地导入他人制作的部件（即皮肤）。
+常见的功能有：</p>
+<ul>
+<li>显示 CPU、GPU、内存等硬件信息（实时更新）</li>
+<li>音频识别生成各式各样的律动频谱条</li>
+<li>媒体播放器</li>
+<li>一键追番、查看新番</li>
+<li>放置图片、轮播图库等</li>
+<li>……</li>
+</ul>
+<p>缺点</p>
+<ul>
+<li>组件放多了会卡</li>
+<li>部分组件资源消耗大</li>
+<li>选择太多了需要折腾</li>
+</ul>
+<p>官网：<a href="https://www.rainmeter.net/">Rainmeter</a>
+中国官网：<a href="https://rainmeter.cn/">个人分享 Rainmeter</a>
+GitHub 项目地址：<a href="https://github.com/rainmeter/rainmeter">GitHub - rainmeter</a>
+中国社区：<a href="https://bbs.rainmeter.cn/">雨滴美化社区</a></p>
+<h2 id="start-11">
+<a class="header-anchor" href="#start-11"></a>
+Start 11
+</h2><p>任务栏及开始菜单美化工具</p>
+<ul>
+<li>可以将开始菜单改为 Windows 7-11 的风格，可改变颜色、透明度、间距、对齐方式等。</li>
+<li><strong>高级索引功能</strong>：与 Edge 浏览器配对时，打开的选项卡也会显示在搜索内容中，最常用的内容在结果中的显示位置会更高。<strong>移除本地搜索结果旁边显示的 Web 内容的选项！</strong></li>
+<li>更改开始按钮图标，开始菜单背景图，任务栏颜色、纹理。</li>
+</ul>
+<p>缺点</p>
+<ul>
+<li>付费</li>
+<li>我用起来有卡顿、启动慢等现象。</li>
+<li>和 TranslucentTB 不兼容。</li>
+</ul>
+<p>官网终身版售价 35 RMB，小贵，30 天免费试用。有许多代理，存在学习版（不推荐）。</p>
+<p>官网：<a href="https://stardock-start11.com/">Start11</a>
+中国官网： <a href="https://www.start11.cn/">Start 11</a>
+Steam（褒贬不一）：<a href="https://store.steampowered.com/app/1694750/Start11_v2/">Steam 上的 Start11 v2</a></p>
+<h2 id="枫の美化工具箱">
+<a class="header-anchor" href="#%e6%9e%ab%e3%81%ae%e7%be%8e%e5%8c%96%e5%b7%a5%e5%85%b7%e7%ae%b1"></a>
+枫の美化工具箱
+</h2><p>文件资源管理器、开始菜单、全局窗口美化工具
+目前拥有的功能：</p>
+<ul>
+<li>主页面：自定义文件资源管理器窗口字体、局部颜色模式 Light、Dark (实验性局部Dark模式存在小的视觉bug)</li>
+<li>背景设置：自定义文件资源管理器、开始菜单、系统设置的<strong>背景图片</strong></li>
+<li>颜色设置：自定义文件资源管理器配色(标题、组、页眉、详细信息、硬盘进度条)、圆角化硬盘进度条</li>
+<li>图标设置：自定义桌面、文件资源管理器图标组图标</li>
+<li>窗口设置：自定义文件资源管理器窗口<strong>背景效果</strong>半透明、Blur、Acrylic、Mica效果 win11圆角类型、开始菜单、系统设置Acrylic背景效果</li>
+<li>控件样式：自定义全局窗口<strong>标题栏按钮样式</strong>、macOS样式按钮、文件资源管理器Tab标签页、<strong>工具栏</strong>、地址栏配色、自绘圆角滚动条</li>
+<li>预设列表：保存、导入、分享你的配置文件</li>
+<li>插件列表：安装插件增强和扩展工具箱的功能</li>
+</ul>
+<p>Evaluations：</p>
+<ul>
+<li>还算是简单易用，内存和 GPU 占用尚可接受。</li>
+<li>可装插件和导入配置文件，有一定可玩性。</li>
+<li>不兼容 TranslucentTB</li>
+<li>我用起来文件资源管理器常崩溃、不显示背景图片、工具栏配色未更改，可能已经优化稳定了。</li>
+<li>背景图片清晰度不高，在 dark 模式下背景图片容易干扰正常阅读文件信息</li>
+<li>软件免费，不完全开源，需要注册登录账号。</li>
+</ul>
+<p>发布地址：<a href="https://winmoes.com/tools/12948.html">win美化工具箱 ★ 枫の主题社</a></p>
+<h2 id="sapphire">
+<a class="header-anchor" href="#sapphire"></a>
+Sapphire
+</h2><p>==特别推荐！==
+桌面图标、布局美化，<strong>更改交互体验</strong>。</p>
+<ul>
+<li>可调整桌面图标布局，更改横纵网格数</li>
+<li>放置格子（类手机上的文件夹），将桌面各类文件直接放进文件夹，分类同一管理</li>
+<li>调整图标、格子大小（网格数整数倍），圆角，背景，透明度</li>
+<li>更改文件名的字体</li>
+<li>精简模式去除文件名，可每个图标单独设置</li>
+<li>可设置交互动效</li>
+<li><strong>Dock 栏</strong>，类 Mac/手机下方的 dock，可竖置，改变长宽、背景色</li>
+<li>开启文件夹高级交互后可以文件夹鼠标悬停预览内容，单击原地展开，不必开文件资源管理器窗口。</li>
+<li><strong>针对 steam 内应用的快捷方式优化</strong></li>
+<li><strong>双击隐藏图标</strong>，每个可单独设置是否隐藏。</li>
+<li>后台内存占用 100 mb 左右，尚可接受。几乎不消耗 GPU</li>
+<li>可自定义图片、动图作为壁纸。初步兼容 WallpaperEngine（需在设置中设置当其他程序成为焦点时为始终运行）。</li>
+<li>多屏支持</li>
+</ul>
+<p>缺点：</p>
+<ul>
+<li>我的电脑开启高级文件交互后，只要文件夹内文件数稍多，sapphire 会直接卡死。观望作者更新。</li>
+<li>暂时还没有保存桌面布局的功能，好在即使卡退也会记录最新布局。</li>
+<li>只保证兼容 Windows 11</li>
+<li>更改桌面右键交互但目前还不能自定义</li>
+</ul>
+<p>GitHub 项目地址：<a href="https://github.com/hymnly133/Sapphire-EnhancedDesktop">Sapphire-EnhancedDesktop: Windows桌面取代软件</a></p>
+<h2 id="光标美化">
+<a class="header-anchor" href="#%e5%85%89%e6%a0%87%e7%be%8e%e5%8c%96"></a>
+光标美化
+</h2><p>网上有很多分享光标美化文件的，根据个人喜好挑选。安装也不难。
+分享两款，不影响视野同时具有个性化设计的：</p>
+<ol>
+<li>原神纳西妲光标：<a href="https://www.bilibili.com/video/BV14P411c7ap/">纳西妲同款鼠标光标4.0版来咯_原神</a></li>
+<li>蔚蓝档案千年光标，简约可爱，在用。
+GitHub项目地址：<a href="https://github.com/makipom/BlueArchive-Cursors">BlueArchive-Cursors</a></li>
+</ol>
+        
+        <hr><p>本文2024-09-07首发于<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最后修改于2026-10-16</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>本文作者：</strong> 孤筝</p>
+<p><strong>本文标题：</strong> Windows美化历程</p>
+
+<p><strong>本文发布时间：</strong> 2024-09-07</p>
+<p><strong>本文更新时间：</strong> 2026-10-16</p>
+<p><strong>本文版权：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>OtherNotes</category></item><item><title>数据结构实验笔记</title><link>https://www.guzhengsvt.cn/zh-cn/post/code/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E9%AA%8C%E7%AC%94%E8%AE%B0/</link><pubDate>Tue, 12 Dec 2023 14:31:17 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-cn/post/code/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E9%AA%8C%E7%AC%94%E8%AE%B0/</guid><description>
 <![CDATA[<h1>数据结构实验笔记</h1><p>作者：孤筝（lvbowen040427@163.com）</p>
         
           <p>本文合并了原先的八篇数据结构上机实验报告，去掉了重复的套话和完整源码，只保留每个实验的<strong>核心思路、关键数据结构和算法要点</strong>，作为复习提纲使用。代码片段为 C++。</p>
@@ -4131,151 +4404,4 @@ C. 作为“对自然的重塑”
 <p><strong>本文更新时间：</strong> 2025-12-20</p>
 <p><strong>本文版权：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>Thoughts</category></item><item><title>从零入门业余无线电之路</title><link>https://www.guzhengsvt.cn/zh-cn/post/othernotes/the-path-to-amateur-radio-from-scratch/</link><pubDate>Tue, 03 Jun 2025 20:44:15 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-cn/post/othernotes/the-path-to-amateur-radio-from-scratch/</guid><description>
-<![CDATA[<h1>从零入门业余无线电之路</h1><p>作者：孤筝（lvbowen040427@163.com）</p>
-        
-          <h2 id="取得a类操作证">
-<a class="header-anchor" href="#%e5%8f%96%e5%be%97a%e7%b1%bb%e6%93%8d%e4%bd%9c%e8%af%81"></a>
-取得A类操作证
-</h2><p>去年(2024)在西安考试取得 A 证，买了泉盛 UV-K6 手台，第一次正式收听到业余无线电通话是在西电海八宿舍阳台 $483.100 \text{MHz}$。由于当时并未取得呼号，发射是非法的，所以并没有聊也没有记录通联。</p>
-<p>A 证考试并没有什么难度，最难的是抢考试资格。西安近来半年考一次 A 证，每次预约考试都是手慢无，报名系统也经常出问题。有心的建议先关注户籍地或常住地的无线电学会，挑一个组织考试频次高、名额多、办证快的地方预约考试。</p>
-<p>对于想快速拿 A 证的同学，留足 3 天左右的时间提前刷题就够稳妥了（实际上一天就够）。可以在智谱 app、HAM 小程序等平台刷题或模拟考试，建议先过一遍这篇 2018 年<a href="https://www.jimmytian.com/archives/crac-aro-licence-a-review-guide.html">博文</a> 。</p>
-<p><strong>==Waring==</strong>：2025年更换了新题库，上文提到的博文可能已不适用。但刷新题库题还是有用的。</p>
-<h2 id="取得呼号和电台执照">
-<a class="header-anchor" href="#%e5%8f%96%e5%be%97%e5%91%bc%e5%8f%b7%e5%92%8c%e7%94%b5%e5%8f%b0%e6%89%a7%e7%85%a7"></a>
-取得呼号和电台执照
-</h2><p>考取操作证后就能购买/自制设备并申请设台、取得呼号了。刚入门我选择业内较火的 5 W 手台泉盛 UV-K 6，全新百来块钱，应该够用。等考到 B 后再购买更好的设备和天线玩短波。</p>
-<p>西安这地界，行政真的慢。我三月初去学会申请设台，五月末才收到电台执照，间隔近三个月。
-看执照盖章日期，5 月 8 日就下来了，不知道为啥这么能拖，非得一个月发一次。</p>
-<p>有呼号就能合法 RTT，有电台执照就能用自己报备的设备在合法频段收发。</p>
-<p><img src="/ruri-media/remote/%E7%94%B5%E5%8F%B0%E6%89%A7%E7%85%A7-%E6%AD%A3%E9%9D%A2_15832234994066995588_hu_3d362d707e060406.webp" srcset="/ruri-media/remote/%E7%94%B5%E5%8F%B0%E6%89%A7%E7%85%A7-%E6%AD%A3%E9%9D%A2_15832234994066995588_hu_2aed5dd2788bf1d1.webp 480w, /ruri-media/remote/%E7%94%B5%E5%8F%B0%E6%89%A7%E7%85%A7-%E6%AD%A3%E9%9D%A2_15832234994066995588_hu_45e4931eb27287a5.webp 960w, /ruri-media/remote/%E7%94%B5%E5%8F%B0%E6%89%A7%E7%85%A7-%E6%AD%A3%E9%9D%A2_15832234994066995588_hu_3d362d707e060406.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="1920" alt="电台执照-正面.jpeg" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/%E7%94%B5%E5%8F%B0%E6%89%A7%E7%85%A7-%E6%AD%A3%E9%9D%A2_15832234994066995588.jpg" data-original-width="3024" data-original-height="4032">
-</p>
-<h2 id="关于qsl卡片和呼号章设计">
-<a class="header-anchor" href="#%e5%85%b3%e4%ba%8eqsl%e5%8d%a1%e7%89%87%e5%92%8c%e5%91%bc%e5%8f%b7%e7%ab%a0%e8%ae%be%e8%ae%a1"></a>
-关于QSL卡片和呼号章设计
-</h2><p>严格来说，QSL 卡片和呼号章是业余无线电文化的一部分，并非必备品。但入乡随俗，制作有意义｜好看的 QSL 卡片和呼号章便于为自己与他人通联留下记录、纪念。</p>
-<p>这两者的设计自然有些“行业规范”。</p>
-<h3 id="qsl卡片">
-<a class="header-anchor" href="#qsl%e5%8d%a1%e7%89%87"></a>
-QSL卡片
-</h3><p>QSL 卡片为便于邮寄通常取明信片大小，即 $14 \text{cm} \times 9 \text{cm}$。生产印刷时需要裁剪，所以预留一定的余量。比如 BG9GXM 淘宝店，他建议我设置画布 $14.4\text{cm} \times 9.4\text{cm}$ ，设置四周参考线（裁切线） $3 \text{mm}$，内容（除背景图）都需要放到裁切线内。</p>
-<p>我用的是免费开源绘画软件 Krita，大部分人应该用 Photoshop，导出 psd 文件可以方便店主修改。</p>
-<p>QSL 卡片可以是单面、双面甚至折叠的，只要写明了必要信息就可以。可以参考一下 HamCQ 社区的 <a href="https://forum.hamcq.cn/qslCardShow">QSL卡片展</a> ，以及以下几篇博文</p>
-<ul>
-<li><a href="https://forum.hamcq.cn/d/1882">设计自己的 QSL 卡片 —— 来自广告从业者的分享 - HamCQ 社区</a></li>
-<li><a href="https://www.hellocq.net/forum/read.php?tid=207871">哈罗CQ火腿社区 - QSL卡展板 - QSL卡片制作【新手必看Q&amp;A】</a></li>
-<li><a href="https://forum.hamcq.cn/d/418">分享一版自己设计的 QSL 卡片背面模板 - HamCQ 社区</a></li>
-</ul>
-<p>或者咨询淘宝店 BG9GXM 的久美印业。我第一次在这家印卡，印刷清晰，沟通也很耐心。</p>
-<p>下面是我设计的第一款 QSL 卡片，</p>
-<p><img src="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_36e935bd47987e3c.webp" srcset="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_3b53e1936817b96e.webp 480w, /ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_a753b4e593542a37.webp 960w, /ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247_hu_36e935bd47987e3c.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="QSL-标-1.jpeg" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/QSL-%E6%A0%87-1_13376534617557348247.jpg" data-original-width="3402" data-original-height="2220">
-</p>
-<p><img src="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b42e51759bf3f7ba.webp" srcset="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_4cd3f3f4156e01a8.webp 480w, /ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b49b1225761340c0.webp 960w, /ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341_hu_b42e51759bf3f7ba.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="940" alt="QSL-标-2.jpeg" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/QSL-%E6%A0%87-2_18168054228219117341.jpg" data-original-width="3402" data-original-height="2220">
-</p>
-<p>问题：</p>
-<ol>
-<li>正面BA 式呼号 Logo 缩得太小了，黑色部分需要细看才能看清，下次应该注意摆放位置，与背景色调相反。</li>
-<li>窗户上的文字我想做成 Noa 手写在玻璃窗上的效果，字体不太接近手写体（但 Krita 里找不到更好的手写体了），下次得改改。</li>
-<li>背面加了背景后，制作 QSL 卡片就只能选用双面铜版纸，或者高价艺术纸。选用铜版纸吸油不吸墨，一般中性笔书写困难。测试使用圆珠笔效果不错，即写即擦不会擦出墨痕。</li>
-<li>背面背景不透明度 80% ，还是太高了，下次应该试试 60%。实际印刷出来，黑色小字阅读困难。</li>
-<li>“To Radio:” 后面预留书写高度不够，与上面白边和下面表格间距太小。</li>
-<li>$300 \text{g}$ 名片用铜版纸太软，应该选用硬一点的卡纸。</li>
-</ol>
-<h3 id="呼号章与眼球章">
-<a class="header-anchor" href="#%e5%91%bc%e5%8f%b7%e7%ab%a0%e4%b8%8e%e7%9c%bc%e7%90%83%e7%ab%a0"></a>
-呼号章与眼球章
-</h3><p>一般的定制印章店印章直径在 $40 \text{mm}$ 左右，自制的话就建立一个 $40\text{mm} \times 40\text{mm}$ 的画布，剩下的内容可以参考现有的各种呼号章设计。当然制作呼号章比一定要用 PS 类软件，对于矢量图可能有更好用的工具。<a href="https://forum.hamcq.cn/d/5865">使用 Visio 制作呼号章的手把手教学 - HamCQ 社区</a></p>
-<p><img src="/ruri-media/remote/%E5%91%BC%E5%8F%B7%E7%AB%A0_7080071223429338788_hu_7252e7908384e025.webp" srcset="/ruri-media/remote/%E5%91%BC%E5%8F%B7%E7%AB%A0_7080071223429338788_hu_e734e6b7548a485c.webp 480w, /ruri-media/remote/%E5%91%BC%E5%8F%B7%E7%AB%A0_7080071223429338788_hu_7252e7908384e025.webp 500w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="500" height="500" alt="呼号章.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/%E5%91%BC%E5%8F%B7%E7%AB%A0_7080071223429338788.png" data-original-width="500" data-original-height="500">
-</p>
-<p>上面面是我设计的呼号章，加入了以下元素：</p>
-<ol>
-<li>外圈齿轮装饰，代表工人（工科）。</li>
-<li>中英文的“中国业余无线电台”，呼号，英文&quot;Shaan Xi&quot;标注陕西省份。</li>
-<li>五角星装饰</li>
-<li>电台（以及屏幕上的电波），北斗卫星（打卫星的玩法），代表火箭飞机等飞行器的箭头（航空频段），地面信号站（架天线），信号图标（空间电波）。</li>
-</ol>
-<p>笔者比较关注航天领域，所以对这个箭头情有独钟。我们学院以及学院科协的徽标都用到了箭头标志，其实应该再加几颗星星表示星空，但转念一想——要是以后我也走上了打飞机（收听机场塔台和航空波段）的路子，单单航天火箭的箭头就显得太单一了。<br>
-所以最后还是选择了更加通用的表达：箭头既可以指航天火箭，也可以指航空飞机，其倾角介于垂直升空和平飞之间。</p>
-<p>比起 QSL 卡片，呼号章对内容没有要求，也不是必须要在 QSL 卡片上盖章。说到底盖章只是一种文化或者彰显个性的方式。</p>
-<p>眼球章（EyeBall QSO）是用于<strong>非无线电通联</strong>交换 QSL 卡片的情景，比如线下见面、论坛换卡等。</p>
-<p>有时候需要发的卡片过多，一个个签名很麻烦，也可以准备一个签名章。</p>
-<p>以我之见，<strong>业余无线电的本质在于交流技术、提高能力、服务社会，卡片也好印章也好，都是服务于社区文化发展的，不应该过分追求，否则便是本末倒置了。</strong></p>
-<h2 id="通联记录">
-<a class="header-anchor" href="#%e9%80%9a%e8%81%94%e8%ae%b0%e5%bd%95"></a>
-通联记录
-</h2><p>每次通联应及时记录以下内容：</p>
-<ul>
-<li>Requird:
-<ol>
-<li>通联开始和结束时间（注意时区）</li>
-<li>双方呼号</li>
-<li>双方QTH</li>
-<li>双方信号报告</li>
-<li>通联模式</li>
-<li>通联频率（中继、亚音等情况）</li>
-</ol>
-</li>
-<li>Optional:
-<ol>
-<li>设备</li>
-<li>天线</li>
-<li>发射功率</li>
-<li>当地天气</li>
-<li>询问是否交换卡片</li>
-</ol>
-</li>
-</ul>
-<p>妥善保存记录，可以上传到LoTW(Logbook of The Word)等平台。</p>
-<h2 id="收发qsl卡片">
-<a class="header-anchor" href="#%e6%94%b6%e5%8f%91qsl%e5%8d%a1%e7%89%87"></a>
-收发QSL卡片
-</h2><h3 id="中国大陆">
-<a class="header-anchor" href="#%e4%b8%ad%e5%9b%bd%e5%a4%a7%e9%99%86"></a>
-中国大陆
-</h3><p>中国大陆地区，省内/市内邮寄平信需邮资0.8元，挂号信需邮资3.8元（3+0.8）。<br>
-跨省/直辖市寄平信需邮资1.2元，挂号信4.2元（3+1.2）。<br>
-首重20g，每超出20g（不足20g以20g计），需增加邮资0.8（省内）/1.2（跨省）元。</p>
-<p>缴纳邮资有三种方式：</p>
-<ol>
-<li>到邮政寄信投递给工作人员，直接支付，由工作人员贴上邮票</li>
-<li>自己购买邮票并张贴到信封、明信片处</li>
-<li>自己购买<strong>邮资信封</strong>（信封自带邮资）</li>
-</ol>
-<h3 id="邮票购买">
-<a class="header-anchor" href="#%e9%82%ae%e7%a5%a8%e8%b4%ad%e4%b9%b0"></a>
-邮票购买
-</h3><ol>
-<li>当地邮局：种类一般较少，原价</li>
-<li>邮政主题邮局：邮票种类多，有特色邮票，原价</li>
-<li>邮政官网/APP：邮票种类多且全，原价</li>
-<li>电商平台：普通票一般5～9折有售，价格便宜适合寄信用</li>
-<li>个人交易：闲鱼、个人卖家等，风险较大</li>
-</ol>
-<p><strong>Warning：</strong> 非邮政官方渠道购买需注意鉴别真伪，低于5折邮票不建议购买。<br>
-我一般在淘宝挑选销量大的店家购买打折邮票，用紫外灯鉴别。</p>
-<p><img src="/ruri-media/remote/%E9%B9%B0%E7%A5%A8_11156510823031475376_hu_4042195807aba6cf.webp" srcset="/ruri-media/remote/%E9%B9%B0%E7%A5%A8_11156510823031475376_hu_4085cc976845dfc7.webp 480w, /ruri-media/remote/%E9%B9%B0%E7%A5%A8_11156510823031475376_hu_19ea2dd8340ef844.webp 960w, /ruri-media/remote/%E9%B9%B0%E7%A5%A8_11156510823031475376_hu_4042195807aba6cf.webp 1440w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="1440" height="1920" alt="一张很帅的老鹰，紫外灯照射后会显示红色荧光骨架" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/%E9%B9%B0%E7%A5%A8_11156510823031475376.jpg" data-original-width="3024" data-original-height="4032">
-</p>
-<h2 id="考取b证">
-<a class="header-anchor" href="#%e8%80%83%e5%8f%96b%e8%af%81"></a>
-考取B证
-</h2><p>2025年陕西B类操作证考试是11月8日，我的电台执照发照日是5月8日，刚好满6个月，否则还赶不上一年一次的考试。<br>
-这是改题库后的第一次考试，相比于A类，老B题库是六百多道题，新B是1100+，几乎翻倍。难度自是高了不少。</p>
-<p>不过改题库也并非完全坏事，作为第一批吃螃蟹的人，这次出的题十分简单。<br>
-刷题时各种频率题、计算题看得头疼，尤其频率题全是数字，相比于简语题难背许多；连带各种天馈系统、信号调制解调、无线电波知识，让我好好回忆了一把两年前学的《电磁场与电磁波》；顺带学了点没学的《通信原理》。<br>
-题库乱序刷一遍，标记的难题刷n遍直到看一行题目就知道选什么，错题再刷一遍。饶是如此时间依然紧张，模拟考试一次都没做，心里没底。</p>
-<p>做足了准备，没想到拿到试卷竟没有一个难题，60道题十几分钟刷刷选完再检查一遍，涂答题卡的时间都比做题时间长。<br>
-半小时交卷，在楼底又等了一小时多出成绩，58/60轻松拿下。一起考的同学即使只刷完了700+题也考了50+。没办法，题库后面的题几乎没考。</p>
-<p>接下来就是等发证了，不知道会发新式B证还是老款。这里的老款指的是样式，老B证一般指新规出来前取得的能发短波100W的老B登。<br>
-考C类需要设立短波台18个月，我是想尽快设台的，奈何囊中羞涩，短波台动辄大几千上万，天馈也不便宜。<br>
-或许会攒一攒米买协谷，或者自制μSDX。</p>
-
-        
-        <hr><p>本文2025-06-03首发于<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最后修改于2025-11-11</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>本文作者：</strong> 孤筝</p>
-<p><strong>本文标题：</strong> 从零入门业余无线电之路</p>
-
-<p><strong>本文发布时间：</strong> 2025-06-03</p>
-<p><strong>本文更新时间：</strong> 2025-11-11</p>
-<p><strong>本文版权：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>OtherNotes</category></item></channel></rss>
+]]></description><category>Thoughts</category></item></channel></rss>

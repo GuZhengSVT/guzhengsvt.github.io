@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Math on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/en/categories/math/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>en</language><managingEditor>lvbowen040427@163.com (孤筝)</managingEditor><webMaster>lvbowen040427@163.com (孤筝)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Sat, 10 May 2025 18:48:10 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/en/categories/math/index.xml" rel="self" type="application/rss+xml"/><item><title>Optimization Theory and Methods</title><link>https://www.guzhengsvt.cn/en/post/math/%E6%9C%80%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%E4%B8%8E%E6%96%B9%E6%B3%95/</link><pubDate>Sat, 10 May 2025 18:48:10 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E6%9C%80%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%E4%B8%8E%E6%96%B9%E6%B3%95/</guid><description>
-<![CDATA[<h1>Optimization Theory and Methods</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Math on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/en/categories/math/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>en</language><managingEditor>guzhengsvt@gmail.com (孤筝)</managingEditor><webMaster>guzhengsvt@gmail.com (孤筝)</webMaster><copyright>All articles on this blog are licensed under the BY-NC-SA license agreement unless otherwise stated. Please indicate the source when reprinting!</copyright><lastBuildDate>Fri, 27 Mar 2026 23:47:44 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/en/categories/math/index.xml" rel="self" type="application/rss+xml"/><item><title>Optimization Theory and Methods</title><link>https://www.guzhengsvt.cn/en/post/math/%E6%9C%80%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%E4%B8%8E%E6%96%B9%E6%B3%95/</link><pubDate>Sat, 10 May 2025 18:48:10 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E6%9C%80%E4%BC%98%E5%8C%96%E7%90%86%E8%AE%BA%E4%B8%8E%E6%96%B9%E6%B3%95/</guid><description>
+<![CDATA[<h1>Optimization Theory and Methods</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <h2 id="optimization-problems">
 <a class="header-anchor" href="#optimization-problems"></a>
@@ -505,16 +505,425 @@ Substitute them into the objective function to obtain the optimal value, whether
 Sensitivity Analysis
 </h2>
         
-        <hr><p>Published on 2025-05-10 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-05-10</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2025-05-10 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2026-03-27</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> Optimization Theory and Methods</p>
 
 <p><strong>Published: </strong> 2025-05-10</p>
-<p><strong>Updated: </strong> 2025-05-10</p>
+<p><strong>Updated: </strong> 2026-03-27</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>Math</category></item><item><title>Probability Theory and Mathematical Statistics</title><link>https://www.guzhengsvt.cn/en/post/math/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/</link><pubDate>Tue, 10 Sep 2024 01:14:05 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/</guid><description>
-<![CDATA[<h1>Probability Theory and Mathematical Statistics</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>Math</category></item><item><title>Complex Analysis</title><link>https://www.guzhengsvt.cn/en/post/math/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/</link><pubDate>Fri, 17 Nov 2023 19:42:47 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/</guid><description>
+<![CDATA[<h1>Complex Analysis</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <h2 id="complex-numbers">
+<a class="header-anchor" href="#complex-numbers"></a>
+Complex Numbers
+</h2><ol>
+<li>Representation of complex numbers:
+$$z = r\cdot e^{i\theta} = r(\cos\theta +i\cdot \sin\theta)$$</li>
+<li>Elementary functions
+<ol>
+<li>Exponential function: $e^z = e^x(\cos y + i \sin y)$
+<ol>
+<li>$e^z$ is merely shorthand for $\exp z$ and does not imply exponentiation.</li>
+<li>$|e^z| = e^x$, $\text{Arg}(e^z) = y + 2k\pi$</li>
+</ol>
+</li>
+<li>Logarithmic function: $\text{Ln}\,z = \ln|r| + i\,\text{Arg}\,z$
+<ol>
+<li>The function is analytic everywhere except at the origin and the negative real axis, and $(\text{Ln}\,z)' = \frac{1}{z}$.</li>
+</ol>
+</li>
+<li>Trigonometric functions
+<ol>
+<li>$\cos z = \frac{e^{iz} + e^{-iz}}{2}$, $\sin z = \frac{e^{iz} - e^{-iz}}{2i}$</li>
+<li>$\text{ch}\,z = \frac{e^z + e^{-z}}{2}$, $\text{sh}\,z = \frac{e^z - e^{-z}}{2}$</li>
+</ol>
+</li>
+</ol>
+</li>
+</ol>
+<h2 id="analytic-functions">
+<a class="header-anchor" href="#analytic-functions"></a>
+Analytic Functions
+</h2><ol>
+<li>Definition of differentiability:<br>
+
+$$\lim_{\Delta z \to 0} \frac{f(z_0 + \Delta z) - f(z_0)}{\Delta z} \text{ exists, then } f(z) \text{ is differentiable at } z_0.$$</li>
+<li>Definition of analyticity:<br>
+
+$$f(z) \text{ is analytic at } z_0 \text{ if it is differentiable at } z_0 \text{ and in some neighborhood of } z_0.$$<br>
+Corollary: The sum, difference, product, and quotient of analytic functions are also analytic. The composition of analytic functions is analytic.</li>
+<li>Necessary and sufficient conditions for differentiability and analyticity:<br>
+$u(x, y)$ and $v(x, y)$ are differentiable and satisfy the <strong>Cauchy-Riemann equations</strong>:<br>
+
+$$\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \quad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x}.$$<br>
+If either condition fails, the function is neither differentiable nor analytic.<br>
+Corollary:<br>
+
+$$f'(z) = \frac{\partial u}{\partial x} + i \frac{\partial v}{\partial x} = \frac{1}{i} \frac{\partial u}{\partial y} + \frac{\partial v}{\partial y}.$$</li>
+</ol>
+<h2 id="complex-integration">
+<a class="header-anchor" href="#complex-integration"></a>
+Complex Integration
+</h2><p><strong>Key Formula</strong><br>
+</p>
+$$\oint_{|z - z_0| = r} \frac{1}{(z - z_0)^n} dz = \begin{cases}  
+2\pi i, &amp; n = 1 \\  
+0, &amp; n \neq 1  
+\end{cases}$$<ol>
+<li>Cauchy-Goursat Theorem<br>
+For a <strong>simply connected, analytic</strong> region, the integral over any closed contour is zero:<br>
+
+$$\oint_C f(z) dz = 0.$$</li>
+<li>Composite Contour Theorem—Extension to <strong>multiply connected</strong> regions<br>
+Let $C$ be a simple closed curve in an analytic, multiply connected region, and $C_1, C_2, \dots, C_n$ be simple closed curves inside $C$ with the same orientation. Then:<br>
+
+$$\oint_C f(z) dz = \sum_{k=1}^n \oint_{C_k} f(z) dz.$$</li>
+<li>Cauchy Integral Formula—Expressing the value of a function inside a contour in terms of its boundary values<br>
+If $f(z)$ is analytic in a region $D$ and $C$ is a positively oriented simple closed curve in $D$:<br>
+
+$$2\pi i \cdot f(z_0) = \oint_C \frac{f(z)}{z - z_0} dz.$$</li>
+<li>Generalized Cauchy Integral Formula—Using higher-order derivatives to compute integrals<br>
+
+$$f^{(n)}(z_0) = \frac{n!}{2\pi i} \oint_C \frac{f(z)}{(z - z_0)^{n+1}} dz.$$</li>
+</ol>
+<h2 id="series">
+<a class="header-anchor" href="#series"></a>
+Series
+</h2><h3 id="power-series">
+<a class="header-anchor" href="#power-series"></a>
+Power Series
+</h3><ol>
+<li>Two properties of analytic functions
+<ol>
+<li>Analytic functions have derivatives of all orders.</li>
+<li>Every analytic function can be represented by a power series.</li>
+</ol>
+</li>
+<li>Taylor expansion:<br>
+
+$$f(z) = \sum_{n=0}^\infty \frac{f^{(n)}(0)}{n!} z^n.$$</li>
+<li>Methods for finding Taylor expansions [[Advanced Mathematics#Expansion of Functions into Power Series]]</li>
+</ol>
+<h3 id="laurent-series">
+<a class="header-anchor" href="#laurent-series"></a>
+Laurent Series
+</h3><ol>
+<li>Bilateral power series
+<ol>
+<li>The region of convergence is an annulus $R_1  \lt  |z - z_0|  \lt  R_2$.</li>
+</ol>
+</li>
+<li>Laurent expansion:<br>
+
+$$f(z) = \sum_{n=-\infty}^\infty c_n (z - z_0)^n, \quad c_n = \frac{1}{2\pi i} \oint_C \frac{f(z)}{(z - z_0)^{n+1}} dz.$$<br>
+Corollary: When $n = -1$, $c_{-1} \cdot 2\pi i = \oint_C f(z) dz$.</li>
+<li>Methods for finding Laurent expansions
+<ol>
+<li>Compute $c_n$ directly using the definition (rarely used).</li>
+<li>Use algebraic operations or substitutions to transform the Laurent series into the <strong>form and convergence domain</strong> of a Taylor series.</li>
+</ol>
+</li>
+</ol>
+<h2 id="residues">
+<a class="header-anchor" href="#residues"></a>
+Residues
+</h2><h3 id="isolated-singularities">
+<a class="header-anchor" href="#isolated-singularities"></a>
+Isolated Singularities
+</h3><ol>
+<li>Definition: $f(z)$ is not analytic at $z_0$ but is analytic in some punctured neighborhood of $z_0$.</li>
+<li>Classification of isolated singularities (based on negative power terms in the Laurent series)
+<ol>
+<li>Removable singularity: No negative power terms. As $z \to z_0$, $f(z)$ approaches a finite limit.</li>
+<li>Pole: Finite number of negative power terms (if there are $m$ such terms, $z_0$ is called an $m$-th order pole). As $z \to z_0$, $f(z) \to \infty$.</li>
+<li>Essential singularity: Infinite number of negative power terms. The limit of $f(z)$ does not exist.</li>
+</ol>
+</li>
+<li>Relationship between poles and zeros
+<ol>
+<li>Definition of zeros: For a non-zero analytic function $f(z)$, if it can be expressed as $f(z) = (z - z_0)^m \varphi(z)$, then $z_0$ is called an $m$-th order zero of $f(z)$.<br>
+Necessary and sufficient condition: $f^{(n)}(z_0) = 0$ for $n  \lt  m$, and $f^{(m)}(z_0) \neq 0$.</li>
+<li>If $z_0$ is an $m$-th order zero of $f(z)$, then $z_0$ is an $m$-th order pole of $\frac{1}{f(z)}$.</li>
+</ol>
+</li>
+</ol>
+<h3 id="residues-1">
+<a class="header-anchor" href="#residues-1"></a>
+Residues
+</h3><ol>
+<li>Definition:<br>
+
+$$\text{Res}[f(z), z_0] = c_{-1} = \frac{1}{2\pi i} \oint_C f(z) dz.$$</li>
+<li>Rules for computing residues
+<ol>
+<li>If $z_0$ is a simple pole of $f(z)$:<br>
+
+$$\text{Res}[f(z), z_0] = \lim_{z \to z_0} (z - z_0) f(z).$$</li>
+<li>If $z_0$ is an $m$-th order pole of $f(z)$:<br>
+
+$$\text{Res}[f(z), z_0] = \frac{1}{(m-1)!} \lim_{z \to z_0} \frac{d^{m-1}}{dz^{m-1}} \left( (z - z_0)^m f(z) \right).$$</li>
+<li>If $f(z) = \frac{P(z)}{Q(z)}$, where $P(z_0) \neq 0$, $Q(z_0) = 0$, and $Q'(z_0) \neq 0$:<br>
+
+$$\text{Res}[f(z), z_0] = \frac{P(z_0)}{Q'(z_0)}.$$</li>
+<li></li>
+</ol>
+</li>
+</ol>
+$$\text{Res}[f(z), \infty] = -\text{Res}\left[ f\left( \frac{1}{z} \right) \cdot \frac{1}{z^2}, 0 \right].$$
+        
+        <hr><p>Published on 2023-11-17 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-28</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>Author: </strong> 孤筝</p>
+<p><strong>Title: </strong> Complex Analysis</p>
+
+<p><strong>Published: </strong> 2023-11-17</p>
+<p><strong>Updated: </strong> 2025-04-28</p>
+<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Math</category></item><item><title>Real Number Construction Reading Report</title><link>https://www.guzhengsvt.cn/en/post/math/%E5%AE%9E%E6%95%B0%E5%BB%BA%E7%AB%8B%E8%AF%BB%E4%B9%A6%E6%8A%A5%E5%91%8A/</link><pubDate>Wed, 27 Dec 2023 21:40:17 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E5%AE%9E%E6%95%B0%E5%BB%BA%E7%AB%8B%E8%AF%BB%E4%B9%A6%E6%8A%A5%E5%91%8A/</guid><description>
+<![CDATA[<h1>Real Number Construction Reading Report</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
+        
+          <h2 id="foundations-of-real-numbers-book-report">
+<a class="header-anchor" href="#foundations-of-real-numbers-book-report"></a>
+Foundations of Real Numbers Book Report
+</h2><p>Taking advantage of this mathematical analysis assignment, I&rsquo;d like to document the construction of real numbers.</p>
+<p>The establishment of real numbers forms part of the foundational theories in mathematics, intersecting with multiple branches such as mathematical logic, set theory, and algebraic structures. Through rigorous derivation of these fundamental concepts and properties, mathematicians have constructed the real number system, providing a solid foundation for mathematical development. This process has evolved over a long history with contributions from numerous mathematicians.</p>
+<h3 id="1-book-information">
+<a class="header-anchor" href="#1-book-information"></a>
+1. Book Information
+</h3><h4 id="11-mathematical-analysis">
+<a class="header-anchor" href="#11-mathematical-analysis"></a>
+1.1 Mathematical Analysis
+</h4><ul>
+<li><strong>Author:</strong> Tom A. Apostol</li>
+<li><strong>Year of Publication:</strong> 1973</li>
+<li><strong>Introduction:</strong> <em>Mathematical Analysis</em> is a classic work by Tom M. Apostol, systematically introducing foundational knowledge in mathematical analysis, including the real number system, limits, continuity, and more. With clear logic and profound insight, the author helps readers develop a deep understanding of real numbers.</li>
+</ul>
+<h4 id="12-real-analysis-and-functional-analysis">
+<a class="header-anchor" href="#12-real-analysis-and-functional-analysis"></a>
+1.2 Real Analysis and Functional Analysis
+</h4><ul>
+<li><strong>Author:</strong> Kuang Jichang</li>
+<li><strong>Year of Publication:</strong> 2002</li>
+<li><strong>Introduction:</strong> <em>Real Analysis and Functional Analysis</em> is an advanced mathematics textbook by Professor Kuang Jichang, primarily covering the basic concepts, theories, and methods of real analysis and functional analysis. A distinctive feature of this book is its integration of traditional real-variable function theory, measure theory, and functional analysis into a modern foundational course using sets and mappings.</li>
+</ul>
+<h4 id="13-real-and-complex-analysis">
+<a class="header-anchor" href="#13-real-and-complex-analysis"></a>
+1.3 Real and Complex Analysis
+</h4><ul>
+<li><strong>Author:</strong> Walter Rudin</li>
+<li><strong>Year of Publication:</strong> 2006</li>
+<li><strong>Introduction:</strong> This book is a classic in the field of analysis. Its elegant structure and practical utility are complemented by concise and brilliant examples. Both the real and complex analysis sections rigorously prove nearly all propositions presented.</li>
+</ul>
+<h4 id="14-real-analysis">
+<a class="header-anchor" href="#14-real-analysis"></a>
+1.4 Real Analysis
+</h4><ul>
+<li><strong>Author:</strong> Halsey Royden, Patrick Fitzpatrick</li>
+<li><strong>Year of Publication:</strong> 2010</li>
+<li><strong>Introduction:</strong> This book has become a classic in mathematical analysis, offering students a profound theoretical foundation. The fifth edition includes significant updates, comprehensively covering measure theory, integration theory, and topics essential for modern analysts, such as metric, topological, Hilbert, and Banach spaces.</li>
+</ul>
+<h3 id="2-the-real-number-system">
+<a class="header-anchor" href="#2-the-real-number-system"></a>
+2. The Real Number System
+</h3><p>The real number system is the cornerstone of mathematical analysis. Apostol&rsquo;s book details the <strong>definition</strong> and <strong>properties</strong> of real numbers. Key features such as <strong>completeness</strong> and <strong>density</strong> make real numbers fundamental to mathematical analysis.</p>
+<p>The <strong>construction of real numbers</strong> involves basic mathematical concepts and systematic development. The real number system provides a complete description of quantities, <strong>including integers, rational numbers, and irrational numbers</strong>.</p>
+<h4 id="21-introduction-to-rational-numbers">
+<a class="header-anchor" href="#21-introduction-to-rational-numbers"></a>
+2.1 Introduction to Rational Numbers
+</h4><ol>
+<li>
+<p><strong>Natural Numbers:</strong> The starting point is the natural numbers: 1, 2, 3, 4, &hellip;, used for counting and ordering.</p>
+</li>
+<li>
+<p><strong>Integers:</strong> To address subtraction, zero and negative integers are introduced, forming the integer system: positive integers, zero, and negative integers.</p>
+</li>
+<li>
+<p><strong>Rational Numbers:</strong> While integers solve subtraction, division remains limited. For example, calculating $\frac{1}{3}$ or $\frac{2}{7}$ reveals numbers not expressible as integers. Rational numbers extend the integer system, ensuring any ratio of two integers belongs to this new set. The rational number system addresses gaps in the integer system, ensuring density—between any two rational numbers lies another rational number.</p>
+</li>
+<li>
+<p><strong>Properties of Rational Numbers:</strong> Rational numbers are closed under addition, subtraction, multiplication, and division (except by zero). These properties make rational numbers a complete number system.</p>
+</li>
+</ol>
+<h4 id="22-introduction-to-irrational-numbers">
+<a class="header-anchor" href="#22-introduction-to-irrational-numbers"></a>
+2.2 Introduction to Irrational Numbers
+</h4><ol>
+<li>
+<p><strong>Limitations of Rational Numbers:</strong> Although rational numbers represent most quantities, some numbers, like $\sqrt{2}$, cannot be expressed as a ratio of integers. No integers $a$ and $b$ satisfy $\frac{a}{b} = \sqrt{2}$.</p>
+</li>
+<li>
+<p><strong>Definition of Irrational Numbers:</strong> To fill this gap, irrational numbers are introduced—numbers <strong>not expressible as ratios of integers</strong>, i.e., non-rational numbers.</p>
+</li>
+<li>
+<p><strong>Transcendental Irrational Numbers:</strong> These are irrational numbers that cannot be roots of any algebraic equation, e.g., $e$ and $\pi$. They cannot be derived through finite algebraic operations.</p>
+</li>
+</ol>
+<h4 id="23-proof-of-real-number-completeness">
+<a class="header-anchor" href="#23-proof-of-real-number-completeness"></a>
+2.3 Proof of Real Number Completeness
+</h4><p>The real number system is complete: any infinite sequence on the real line has a limit. This property is crucial in mathematical analysis, especially for limits, continuity, and convergence.</p>
+<h5 id="methods-of-proof">
+<a class="header-anchor" href="#methods-of-proof"></a>
+Methods of Proof
+</h5><h5 id="supremum-principle">
+<a class="header-anchor" href="#supremum-principle"></a>
+Supremum Principle
+</h5><h5 id="definition-of-supremum">
+<a class="header-anchor" href="#definition-of-supremum"></a>
+Definition of Supremum:
+</h5><p>For a set $S$ of real numbers, if a real number $M$ is an upper bound of $S$ and any number less than $M$ is not an upper bound, then $M$ is the supremum of $S$.</p>
+<h5 id="example">
+<a class="header-anchor" href="#example"></a>
+Example:
+</h5><p>For $S = \{ x \in \mathbb{R} \mid 0  \lt  x  \lt  1 \}$, the supremum is 1.</p>
+<h5 id="completeness-of-real-numbers">
+<a class="header-anchor" href="#completeness-of-real-numbers"></a>
+Completeness of Real Numbers:
+</h5><ul>
+<li><strong>Monotone Convergence Theorem:</strong> A bounded monotonic sequence converges.</li>
+<li><strong>Existence of Supremum:</strong> Every non-empty bounded set of real numbers has a supremum.</li>
+</ul>
+<h5 id="monotone-convergence-theorem">
+<a class="header-anchor" href="#monotone-convergence-theorem"></a>
+Monotone Convergence Theorem
+</h5><p>A bounded monotonic (increasing or decreasing) sequence of real numbers has a limit.</p>
+<h5 id="nested-interval-theorem">
+<a class="header-anchor" href="#nested-interval-theorem"></a>
+Nested Interval Theorem
+</h5><p>For a sequence of closed intervals $[a_n, b_n]$ where each interval is contained within the previous one, there exists a real number $x$ common to all intervals.</p>
+<h5 id="finite-covering-theorem-heine-borel-theorem">
+<a class="header-anchor" href="#finite-covering-theorem-heine-borel-theorem"></a>
+Finite Covering Theorem (Heine-Borel Theorem)
+</h5><p>Any open cover of a closed bounded interval has a finite subcover.</p>
+<h5 id="bolzano-weierstrass-theorem">
+<a class="header-anchor" href="#bolzano-weierstrass-theorem"></a>
+Bolzano-Weierstrass Theorem
+</h5><p>Every bounded infinite subset of real numbers has at least one accumulation point.</p>
+<h5 id="cauchy-convergence-criterion">
+<a class="header-anchor" href="#cauchy-convergence-criterion"></a>
+Cauchy Convergence Criterion
+</h5><p>A sequence of real numbers converges if and only if it is a Cauchy sequence.</p>
+<h4 id="24-algebraic-structure-of-real-numbers">
+<a class="header-anchor" href="#24-algebraic-structure-of-real-numbers"></a>
+2.4 Algebraic Structure of Real Numbers
+</h4><p>The real number system adheres to algebraic properties:</p>
+<ol>
+<li><strong>Addition:</strong> Commutative, associative, identity element (0), and inverses.</li>
+<li><strong>Multiplication:</strong> Commutative, associative, identity element (1), and inverses (for non-zero elements).</li>
+<li><strong>Distributive Property:</strong> Multiplication distributes over addition.</li>
+<li><strong>Order Relation:</strong> Real numbers are ordered, with properties like transitivity and antisymmetry.</li>
+</ol>
+<p>These properties make real numbers an ordered field, providing robust tools for mathematical analysis.</p>
+<h3 id="3-limits-and-continuity">
+<a class="header-anchor" href="#3-limits-and-continuity"></a>
+3. Limits and Continuity
+</h3><p>Limits and continuity are central to mathematical analysis.</p>
+<h4 id="31-limits-of-real-numbers">
+<a class="header-anchor" href="#31-limits-of-real-numbers"></a>
+3.1 Limits of Real Numbers
+</h4><h5 id="definition">
+<a class="header-anchor" href="#definition"></a>
+Definition:
+</h5><p>A sequence $\{a_n\}$ converges to $L$ if, for any $\varepsilon \gt 0$, there exists $N$ such that for all $n \gt N$, $|a_n - L|  \lt  \varepsilon$.</p>
+<h5 id="example-1">
+<a class="header-anchor" href="#example-1"></a>
+Example:
+</h5><p>$\lim_{n \to \infty} \frac{1}{n} = 0$.</p>
+<h5 id="properties">
+<a class="header-anchor" href="#properties"></a>
+Properties:
+</h5><ul>
+<li>Uniqueness of limits.</li>
+<li>Bounded monotonic sequences converge.</li>
+</ul>
+<h4 id="32-continuity-of-real-numbers">
+<a class="header-anchor" href="#32-continuity-of-real-numbers"></a>
+3.2 Continuity of Real Numbers
+</h4><h5 id="definition-1">
+<a class="header-anchor" href="#definition-1"></a>
+Definition:
+</h5><p>A function $f(x)$ is continuous at $x = a$ if:</p>
+<ol>
+<li>$f(a)$ exists.</li>
+<li>$\lim_{x \to a} f(x)$ exists.</li>
+<li>$\lim_{x \to a} f(x) = f(a)$.</li>
+</ol>
+<h5 id="properties-1">
+<a class="header-anchor" href="#properties-1"></a>
+Properties:
+</h5><ul>
+<li>Sums, products, and compositions of continuous functions are continuous.</li>
+</ul>
+<h4 id="33-key-theorems">
+<a class="header-anchor" href="#33-key-theorems"></a>
+3.3 Key Theorems
+</h4><h5 id="intermediate-value-theorem">
+<a class="header-anchor" href="#intermediate-value-theorem"></a>
+Intermediate Value Theorem:
+</h5><p>If $f$ is continuous on $[a, b]$ and $f(a) \neq f(b)$, then for any $c$ between $f(a)$ and $f(b)$, there exists $x_0 \in (a, b)$ such that $f(x_0) = c$.</p>
+<h5 id="extreme-value-theorem">
+<a class="header-anchor" href="#extreme-value-theorem"></a>
+Extreme Value Theorem:
+</h5><p>A continuous function on a closed interval attains its maximum and minimum.</p>
+<h3 id="4-comparative-analysis">
+<a class="header-anchor" href="#4-comparative-analysis"></a>
+4. Comparative Analysis
+</h3><h4 id="41-mathematical-analysis">
+<a class="header-anchor" href="#41-mathematical-analysis"></a>
+4.1 <strong>Mathematical Analysis</strong>:
+</h4><ul>
+<li>Covers basic real analysis: construction of real numbers, continuity, limits, derivatives, and integrals.</li>
+<li>Emphasizes mathematical logic and set theory.<br>
+<img src="/ruri-media/remote/330423610_7786234799151779068_hu_a62b5620ea64e133.webp" srcset="/ruri-media/remote/330423610_7786234799151779068_hu_7859a36aa549b201.webp 480w, /ruri-media/remote/330423610_7786234799151779068_hu_a62b5620ea64e133.webp 567w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="567" height="899" alt="Mathematical Analysis-1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/330423610_7786234799151779068.png" data-original-width="567" data-original-height="899">
+</li>
+</ul>
+<h4 id="42-real-analysis-and-functional-analysis">
+<a class="header-anchor" href="#42-real-analysis-and-functional-analysis"></a>
+4.2 <strong>Real Analysis and Functional Analysis</strong>:
+</h4><ul>
+<li>Discusses advanced constructions like Dedekind cuts.</li>
+<li>Includes measure theory and functional analysis basics.<br>
+<img src="/ruri-media/remote/1611562658_15279999996016899375_hu_b9c20c62684e88a2.webp" srcset="/ruri-media/remote/1611562658_15279999996016899375_hu_c101d97f7f937937.webp 480w, /ruri-media/remote/1611562658_15279999996016899375_hu_b9c20c62684e88a2.webp 625w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="625" height="850" alt="实分析与泛函分析-1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1611562658_15279999996016899375.png" data-original-width="625" data-original-height="850">
+</li>
+</ul>
+<h4 id="43-real-and-complex-analysis">
+<a class="header-anchor" href="#43-real-and-complex-analysis"></a>
+4.3 <strong>Real and Complex Analysis</strong>:
+</h4><ul>
+<li>Comprehensive coverage of real and complex analysis.</li>
+<li>Highlights measure theory and holomorphic functions.<br>
+<img src="/ruri-media/remote/3544421365_9496932330775554833_hu_ba475fcbfa947f65.webp" srcset="/ruri-media/remote/3544421365_9496932330775554833_hu_989343236babb746.webp 480w, /ruri-media/remote/3544421365_9496932330775554833_hu_ba475fcbfa947f65.webp 700w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="700" height="962" alt="实分析与复分析-1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/3544421365_9496932330775554833.png" data-original-width="700" data-original-height="962">
+</li>
+</ul>
+<h4 id="44-real-analysis">
+<a class="header-anchor" href="#44-real-analysis"></a>
+4.4 <strong>Real Analysis</strong>:
+</h4><ul>
+<li>Focuses on the real number system&rsquo;s construction and completeness.</li>
+<li>Explores metric spaces for deeper understanding.<br>
+<img src="/ruri-media/remote/2948448354_14863161528087234966_hu_e97ff94581cd2f59.webp" srcset="/ruri-media/remote/2948448354_14863161528087234966_hu_f569c0743db98165.webp 480w, /ruri-media/remote/2948448354_14863161528087234966_hu_e97ff94581cd2f59.webp 503w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="503" height="797" alt="Real Analysis-1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2948448354_14863161528087234966.png" data-original-width="503" data-original-height="797">
+</li>
+</ul>
+<h3 id="7-personal-reflection">
+<a class="header-anchor" href="#7-personal-reflection"></a>
+7. Personal Reflection
+</h3><p>Studying the construction of real numbers has expanded my mathematical perspective. Understanding the transition from rational to irrational numbers and proofs like the supremum principle has deepened my appreciation for the completeness of real numbers.</p>
+<p>The concepts of limits and continuity reveal a profound and elegant aspect of mathematics. Limits provide tools for analyzing trends, while continuity ensures smooth transitions in functions, forming the backbone of mathematical analysis.</p>
+
+        
+        <hr><p>Published on 2023-12-27 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-28</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>Author: </strong> 孤筝</p>
+<p><strong>Title: </strong> Real Number Construction Reading Report</p>
+
+<p><strong>Published: </strong> 2023-12-27</p>
+<p><strong>Updated: </strong> 2025-04-28</p>
+<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Math</category></item><item><title>Probability Theory and Mathematical Statistics</title><link>https://www.guzhengsvt.cn/en/post/math/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/</link><pubDate>Tue, 10 Sep 2024 01:14:05 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/</guid><description>
+<![CDATA[<h1>Probability Theory and Mathematical Statistics</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <h2 id="preface">
 <a class="header-anchor" href="#preface"></a>
@@ -1195,256 +1604,16 @@ Here:</p>
 </ul>
 
         
-        <hr><p>Published on 2024-09-10 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2024-09-10</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2024-09-10 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-28</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> Probability Theory and Mathematical Statistics</p>
 
 <p><strong>Published: </strong> 2024-09-10</p>
-<p><strong>Updated: </strong> 2024-09-10</p>
+<p><strong>Updated: </strong> 2025-04-28</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
-]]></description><category>Math</category></item><item><title>Real Number Construction Reading Report</title><link>https://www.guzhengsvt.cn/en/post/math/%E5%AE%9E%E6%95%B0%E5%BB%BA%E7%AB%8B%E8%AF%BB%E4%B9%A6%E6%8A%A5%E5%91%8A/</link><pubDate>Wed, 27 Dec 2023 21:40:17 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E5%AE%9E%E6%95%B0%E5%BB%BA%E7%AB%8B%E8%AF%BB%E4%B9%A6%E6%8A%A5%E5%91%8A/</guid><description>
-<![CDATA[<h1>Real Number Construction Reading Report</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
-        
-          <h2 id="foundations-of-real-numbers-book-report">
-<a class="header-anchor" href="#foundations-of-real-numbers-book-report"></a>
-Foundations of Real Numbers Book Report
-</h2><p>Taking advantage of this mathematical analysis assignment, I&rsquo;d like to document the construction of real numbers.</p>
-<p>The establishment of real numbers forms part of the foundational theories in mathematics, intersecting with multiple branches such as mathematical logic, set theory, and algebraic structures. Through rigorous derivation of these fundamental concepts and properties, mathematicians have constructed the real number system, providing a solid foundation for mathematical development. This process has evolved over a long history with contributions from numerous mathematicians.</p>
-<h3 id="1-book-information">
-<a class="header-anchor" href="#1-book-information"></a>
-1. Book Information
-</h3><h4 id="11-mathematical-analysis">
-<a class="header-anchor" href="#11-mathematical-analysis"></a>
-1.1 Mathematical Analysis
-</h4><ul>
-<li><strong>Author:</strong> Tom A. Apostol</li>
-<li><strong>Year of Publication:</strong> 1973</li>
-<li><strong>Introduction:</strong> <em>Mathematical Analysis</em> is a classic work by Tom M. Apostol, systematically introducing foundational knowledge in mathematical analysis, including the real number system, limits, continuity, and more. With clear logic and profound insight, the author helps readers develop a deep understanding of real numbers.</li>
-</ul>
-<h4 id="12-real-analysis-and-functional-analysis">
-<a class="header-anchor" href="#12-real-analysis-and-functional-analysis"></a>
-1.2 Real Analysis and Functional Analysis
-</h4><ul>
-<li><strong>Author:</strong> Kuang Jichang</li>
-<li><strong>Year of Publication:</strong> 2002</li>
-<li><strong>Introduction:</strong> <em>Real Analysis and Functional Analysis</em> is an advanced mathematics textbook by Professor Kuang Jichang, primarily covering the basic concepts, theories, and methods of real analysis and functional analysis. A distinctive feature of this book is its integration of traditional real-variable function theory, measure theory, and functional analysis into a modern foundational course using sets and mappings.</li>
-</ul>
-<h4 id="13-real-and-complex-analysis">
-<a class="header-anchor" href="#13-real-and-complex-analysis"></a>
-1.3 Real and Complex Analysis
-</h4><ul>
-<li><strong>Author:</strong> Walter Rudin</li>
-<li><strong>Year of Publication:</strong> 2006</li>
-<li><strong>Introduction:</strong> This book is a classic in the field of analysis. Its elegant structure and practical utility are complemented by concise and brilliant examples. Both the real and complex analysis sections rigorously prove nearly all propositions presented.</li>
-</ul>
-<h4 id="14-real-analysis">
-<a class="header-anchor" href="#14-real-analysis"></a>
-1.4 Real Analysis
-</h4><ul>
-<li><strong>Author:</strong> Halsey Royden, Patrick Fitzpatrick</li>
-<li><strong>Year of Publication:</strong> 2010</li>
-<li><strong>Introduction:</strong> This book has become a classic in mathematical analysis, offering students a profound theoretical foundation. The fifth edition includes significant updates, comprehensively covering measure theory, integration theory, and topics essential for modern analysts, such as metric, topological, Hilbert, and Banach spaces.</li>
-</ul>
-<h3 id="2-the-real-number-system">
-<a class="header-anchor" href="#2-the-real-number-system"></a>
-2. The Real Number System
-</h3><p>The real number system is the cornerstone of mathematical analysis. Apostol&rsquo;s book details the <strong>definition</strong> and <strong>properties</strong> of real numbers. Key features such as <strong>completeness</strong> and <strong>density</strong> make real numbers fundamental to mathematical analysis.</p>
-<p>The <strong>construction of real numbers</strong> involves basic mathematical concepts and systematic development. The real number system provides a complete description of quantities, <strong>including integers, rational numbers, and irrational numbers</strong>.</p>
-<h4 id="21-introduction-to-rational-numbers">
-<a class="header-anchor" href="#21-introduction-to-rational-numbers"></a>
-2.1 Introduction to Rational Numbers
-</h4><ol>
-<li>
-<p><strong>Natural Numbers:</strong> The starting point is the natural numbers: 1, 2, 3, 4, &hellip;, used for counting and ordering.</p>
-</li>
-<li>
-<p><strong>Integers:</strong> To address subtraction, zero and negative integers are introduced, forming the integer system: positive integers, zero, and negative integers.</p>
-</li>
-<li>
-<p><strong>Rational Numbers:</strong> While integers solve subtraction, division remains limited. For example, calculating $\frac{1}{3}$ or $\frac{2}{7}$ reveals numbers not expressible as integers. Rational numbers extend the integer system, ensuring any ratio of two integers belongs to this new set. The rational number system addresses gaps in the integer system, ensuring density—between any two rational numbers lies another rational number.</p>
-</li>
-<li>
-<p><strong>Properties of Rational Numbers:</strong> Rational numbers are closed under addition, subtraction, multiplication, and division (except by zero). These properties make rational numbers a complete number system.</p>
-</li>
-</ol>
-<h4 id="22-introduction-to-irrational-numbers">
-<a class="header-anchor" href="#22-introduction-to-irrational-numbers"></a>
-2.2 Introduction to Irrational Numbers
-</h4><ol>
-<li>
-<p><strong>Limitations of Rational Numbers:</strong> Although rational numbers represent most quantities, some numbers, like $\sqrt{2}$, cannot be expressed as a ratio of integers. No integers $a$ and $b$ satisfy $\frac{a}{b} = \sqrt{2}$.</p>
-</li>
-<li>
-<p><strong>Definition of Irrational Numbers:</strong> To fill this gap, irrational numbers are introduced—numbers <strong>not expressible as ratios of integers</strong>, i.e., non-rational numbers.</p>
-</li>
-<li>
-<p><strong>Transcendental Irrational Numbers:</strong> These are irrational numbers that cannot be roots of any algebraic equation, e.g., $e$ and $\pi$. They cannot be derived through finite algebraic operations.</p>
-</li>
-</ol>
-<h4 id="23-proof-of-real-number-completeness">
-<a class="header-anchor" href="#23-proof-of-real-number-completeness"></a>
-2.3 Proof of Real Number Completeness
-</h4><p>The real number system is complete: any infinite sequence on the real line has a limit. This property is crucial in mathematical analysis, especially for limits, continuity, and convergence.</p>
-<h5 id="methods-of-proof">
-<a class="header-anchor" href="#methods-of-proof"></a>
-Methods of Proof
-</h5><h5 id="supremum-principle">
-<a class="header-anchor" href="#supremum-principle"></a>
-Supremum Principle
-</h5><h5 id="definition-of-supremum">
-<a class="header-anchor" href="#definition-of-supremum"></a>
-Definition of Supremum:
-</h5><p>For a set $S$ of real numbers, if a real number $M$ is an upper bound of $S$ and any number less than $M$ is not an upper bound, then $M$ is the supremum of $S$.</p>
-<h5 id="example">
-<a class="header-anchor" href="#example"></a>
-Example:
-</h5><p>For $S = \{ x \in \mathbb{R} \mid 0  \lt  x  \lt  1 \}$, the supremum is 1.</p>
-<h5 id="completeness-of-real-numbers">
-<a class="header-anchor" href="#completeness-of-real-numbers"></a>
-Completeness of Real Numbers:
-</h5><ul>
-<li><strong>Monotone Convergence Theorem:</strong> A bounded monotonic sequence converges.</li>
-<li><strong>Existence of Supremum:</strong> Every non-empty bounded set of real numbers has a supremum.</li>
-</ul>
-<h5 id="monotone-convergence-theorem">
-<a class="header-anchor" href="#monotone-convergence-theorem"></a>
-Monotone Convergence Theorem
-</h5><p>A bounded monotonic (increasing or decreasing) sequence of real numbers has a limit.</p>
-<h5 id="nested-interval-theorem">
-<a class="header-anchor" href="#nested-interval-theorem"></a>
-Nested Interval Theorem
-</h5><p>For a sequence of closed intervals $[a_n, b_n]$ where each interval is contained within the previous one, there exists a real number $x$ common to all intervals.</p>
-<h5 id="finite-covering-theorem-heine-borel-theorem">
-<a class="header-anchor" href="#finite-covering-theorem-heine-borel-theorem"></a>
-Finite Covering Theorem (Heine-Borel Theorem)
-</h5><p>Any open cover of a closed bounded interval has a finite subcover.</p>
-<h5 id="bolzano-weierstrass-theorem">
-<a class="header-anchor" href="#bolzano-weierstrass-theorem"></a>
-Bolzano-Weierstrass Theorem
-</h5><p>Every bounded infinite subset of real numbers has at least one accumulation point.</p>
-<h5 id="cauchy-convergence-criterion">
-<a class="header-anchor" href="#cauchy-convergence-criterion"></a>
-Cauchy Convergence Criterion
-</h5><p>A sequence of real numbers converges if and only if it is a Cauchy sequence.</p>
-<h4 id="24-algebraic-structure-of-real-numbers">
-<a class="header-anchor" href="#24-algebraic-structure-of-real-numbers"></a>
-2.4 Algebraic Structure of Real Numbers
-</h4><p>The real number system adheres to algebraic properties:</p>
-<ol>
-<li><strong>Addition:</strong> Commutative, associative, identity element (0), and inverses.</li>
-<li><strong>Multiplication:</strong> Commutative, associative, identity element (1), and inverses (for non-zero elements).</li>
-<li><strong>Distributive Property:</strong> Multiplication distributes over addition.</li>
-<li><strong>Order Relation:</strong> Real numbers are ordered, with properties like transitivity and antisymmetry.</li>
-</ol>
-<p>These properties make real numbers an ordered field, providing robust tools for mathematical analysis.</p>
-<h3 id="3-limits-and-continuity">
-<a class="header-anchor" href="#3-limits-and-continuity"></a>
-3. Limits and Continuity
-</h3><p>Limits and continuity are central to mathematical analysis.</p>
-<h4 id="31-limits-of-real-numbers">
-<a class="header-anchor" href="#31-limits-of-real-numbers"></a>
-3.1 Limits of Real Numbers
-</h4><h5 id="definition">
-<a class="header-anchor" href="#definition"></a>
-Definition:
-</h5><p>A sequence $\{a_n\}$ converges to $L$ if, for any $\varepsilon \gt 0$, there exists $N$ such that for all $n \gt N$, $|a_n - L|  \lt  \varepsilon$.</p>
-<h5 id="example-1">
-<a class="header-anchor" href="#example-1"></a>
-Example:
-</h5><p>$\lim_{n \to \infty} \frac{1}{n} = 0$.</p>
-<h5 id="properties">
-<a class="header-anchor" href="#properties"></a>
-Properties:
-</h5><ul>
-<li>Uniqueness of limits.</li>
-<li>Bounded monotonic sequences converge.</li>
-</ul>
-<h4 id="32-continuity-of-real-numbers">
-<a class="header-anchor" href="#32-continuity-of-real-numbers"></a>
-3.2 Continuity of Real Numbers
-</h4><h5 id="definition-1">
-<a class="header-anchor" href="#definition-1"></a>
-Definition:
-</h5><p>A function $f(x)$ is continuous at $x = a$ if:</p>
-<ol>
-<li>$f(a)$ exists.</li>
-<li>$\lim_{x \to a} f(x)$ exists.</li>
-<li>$\lim_{x \to a} f(x) = f(a)$.</li>
-</ol>
-<h5 id="properties-1">
-<a class="header-anchor" href="#properties-1"></a>
-Properties:
-</h5><ul>
-<li>Sums, products, and compositions of continuous functions are continuous.</li>
-</ul>
-<h4 id="33-key-theorems">
-<a class="header-anchor" href="#33-key-theorems"></a>
-3.3 Key Theorems
-</h4><h5 id="intermediate-value-theorem">
-<a class="header-anchor" href="#intermediate-value-theorem"></a>
-Intermediate Value Theorem:
-</h5><p>If $f$ is continuous on $[a, b]$ and $f(a) \neq f(b)$, then for any $c$ between $f(a)$ and $f(b)$, there exists $x_0 \in (a, b)$ such that $f(x_0) = c$.</p>
-<h5 id="extreme-value-theorem">
-<a class="header-anchor" href="#extreme-value-theorem"></a>
-Extreme Value Theorem:
-</h5><p>A continuous function on a closed interval attains its maximum and minimum.</p>
-<h3 id="4-comparative-analysis">
-<a class="header-anchor" href="#4-comparative-analysis"></a>
-4. Comparative Analysis
-</h3><h4 id="41-mathematical-analysis">
-<a class="header-anchor" href="#41-mathematical-analysis"></a>
-4.1 <strong>Mathematical Analysis</strong>:
-</h4><ul>
-<li>Covers basic real analysis: construction of real numbers, continuity, limits, derivatives, and integrals.</li>
-<li>Emphasizes mathematical logic and set theory.<br>
-<img src="/ruri-media/remote/330423610_7786234799151779068_hu_a62b5620ea64e133.webp" srcset="/ruri-media/remote/330423610_7786234799151779068_hu_7859a36aa549b201.webp 480w, /ruri-media/remote/330423610_7786234799151779068_hu_a62b5620ea64e133.webp 567w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="567" height="899" alt="Mathematical Analysis-1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/330423610_7786234799151779068.png" data-original-width="567" data-original-height="899">
-</li>
-</ul>
-<h4 id="42-real-analysis-and-functional-analysis">
-<a class="header-anchor" href="#42-real-analysis-and-functional-analysis"></a>
-4.2 <strong>Real Analysis and Functional Analysis</strong>:
-</h4><ul>
-<li>Discusses advanced constructions like Dedekind cuts.</li>
-<li>Includes measure theory and functional analysis basics.<br>
-<img src="/ruri-media/remote/1611562658_15279999996016899375_hu_b9c20c62684e88a2.webp" srcset="/ruri-media/remote/1611562658_15279999996016899375_hu_c101d97f7f937937.webp 480w, /ruri-media/remote/1611562658_15279999996016899375_hu_b9c20c62684e88a2.webp 625w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="625" height="850" alt="实分析与泛函分析-1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/1611562658_15279999996016899375.png" data-original-width="625" data-original-height="850">
-</li>
-</ul>
-<h4 id="43-real-and-complex-analysis">
-<a class="header-anchor" href="#43-real-and-complex-analysis"></a>
-4.3 <strong>Real and Complex Analysis</strong>:
-</h4><ul>
-<li>Comprehensive coverage of real and complex analysis.</li>
-<li>Highlights measure theory and holomorphic functions.<br>
-<img src="/ruri-media/remote/3544421365_9496932330775554833_hu_ba475fcbfa947f65.webp" srcset="/ruri-media/remote/3544421365_9496932330775554833_hu_989343236babb746.webp 480w, /ruri-media/remote/3544421365_9496932330775554833_hu_ba475fcbfa947f65.webp 700w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="700" height="962" alt="实分析与复分析-1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/3544421365_9496932330775554833.png" data-original-width="700" data-original-height="962">
-</li>
-</ul>
-<h4 id="44-real-analysis">
-<a class="header-anchor" href="#44-real-analysis"></a>
-4.4 <strong>Real Analysis</strong>:
-</h4><ul>
-<li>Focuses on the real number system&rsquo;s construction and completeness.</li>
-<li>Explores metric spaces for deeper understanding.<br>
-<img src="/ruri-media/remote/2948448354_14863161528087234966_hu_e97ff94581cd2f59.webp" srcset="/ruri-media/remote/2948448354_14863161528087234966_hu_f569c0743db98165.webp 480w, /ruri-media/remote/2948448354_14863161528087234966_hu_e97ff94581cd2f59.webp 503w" sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1100px) calc(100vw - 350px), 820px" width="503" height="797" alt="Real Analysis-1.png" loading="lazy" decoding="async" data-original-src="/ruri-media/remote/2948448354_14863161528087234966.png" data-original-width="503" data-original-height="797">
-</li>
-</ul>
-<h3 id="7-personal-reflection">
-<a class="header-anchor" href="#7-personal-reflection"></a>
-7. Personal Reflection
-</h3><p>Studying the construction of real numbers has expanded my mathematical perspective. Understanding the transition from rational to irrational numbers and proofs like the supremum principle has deepened my appreciation for the completeness of real numbers.</p>
-<p>The concepts of limits and continuity reveal a profound and elegant aspect of mathematics. Limits provide tools for analyzing trends, while continuity ensures smooth transitions in functions, forming the backbone of mathematical analysis.</p>
-
-        
-        <hr><p>Published on 2023-12-27 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2023-12-27</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> Real Number Construction Reading Report</p>
-
-<p><strong>Published: </strong> 2023-12-27</p>
-<p><strong>Updated: </strong> 2023-12-27</p>
-<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Math</category></item><item><title>The Relationship Between the Residue Theorem and Laurent Series, Higher-Order Derivative Formulas, and Cauchy's Integral Formula</title><link>https://www.guzhengsvt.cn/en/post/math/%E7%95%99%E6%95%B0%E5%AE%9A%E7%90%86%E4%B8%8E%E6%B4%9B%E6%9C%97%E7%BA%A7%E6%95%B0%E9%AB%98%E9%98%B6%E5%AF%BC%E6%95%B0%E5%85%AC%E5%BC%8F%E5%92%8C%E6%9F%AF%E8%A5%BF%E7%A7%AF%E5%88%86%E5%85%AC%E5%BC%8F%E4%B9%8B%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%E6%88%96%E8%81%94%E7%B3%BB/</link><pubDate>Wed, 20 Dec 2023 08:54:33 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E7%95%99%E6%95%B0%E5%AE%9A%E7%90%86%E4%B8%8E%E6%B4%9B%E6%9C%97%E7%BA%A7%E6%95%B0%E9%AB%98%E9%98%B6%E5%AF%BC%E6%95%B0%E5%85%AC%E5%BC%8F%E5%92%8C%E6%9F%AF%E8%A5%BF%E7%A7%AF%E5%88%86%E5%85%AC%E5%BC%8F%E4%B9%8B%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%E6%88%96%E8%81%94%E7%B3%BB/</guid><description>
-<![CDATA[<h1>The Relationship Between the Residue Theorem and Laurent Series, Higher-Order Derivative Formulas, and Cauchy's Integral Formula</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
+]]></description><category>Math</category></item><item><title>The Relationship Between the Residue Theorem and Laurent Series, Higher-Order Derivative Formulas, and Cauchy's Integral Formula</title><link>https://www.guzhengsvt.cn/en/post/math/%E7%95%99%E6%95%B0%E5%AE%9A%E7%90%86%E4%B8%8E%E6%B4%9B%E6%9C%97%E7%BA%A7%E6%95%B0%E9%AB%98%E9%98%B6%E5%AF%BC%E6%95%B0%E5%85%AC%E5%BC%8F%E5%92%8C%E6%9F%AF%E8%A5%BF%E7%A7%AF%E5%88%86%E5%85%AC%E5%BC%8F%E4%B9%8B%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%E6%88%96%E8%81%94%E7%B3%BB/</link><pubDate>Wed, 20 Dec 2023 08:54:33 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E7%95%99%E6%95%B0%E5%AE%9A%E7%90%86%E4%B8%8E%E6%B4%9B%E6%9C%97%E7%BA%A7%E6%95%B0%E9%AB%98%E9%98%B6%E5%AF%BC%E6%95%B0%E5%85%AC%E5%BC%8F%E5%92%8C%E6%9F%AF%E8%A5%BF%E7%A7%AF%E5%88%86%E5%85%AC%E5%BC%8F%E4%B9%8B%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%E6%88%96%E8%81%94%E7%B3%BB/</guid><description>
+<![CDATA[<h1>The Relationship Between the Residue Theorem and Laurent Series, Higher-Order Derivative Formulas, and Cauchy's Integral Formula</h1><p>Author: 孤筝(guzhengsvt@gmail.com)</p>
         
           <h2 id="1-residue-theorem">
 <a class="header-anchor" href="#1-residue-theorem"></a>
@@ -1582,181 +1751,12 @@ $$f(z_0) = \frac{1}{2\pi i} \oint_C \frac{f(z)}{z - z_0} \, dz$$</li>
 </ol>
 
         
-        <hr><p>Published on 2023-12-20 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2023-12-20</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>Published on 2023-12-20 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2025-04-21</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>Author: </strong> 孤筝</p>
 <p><strong>Title: </strong> The Relationship Between the Residue Theorem and Laurent Series, Higher-Order Derivative Formulas, and Cauchy&#39;s Integral Formula</p>
 
 <p><strong>Published: </strong> 2023-12-20</p>
-<p><strong>Updated: </strong> 2023-12-20</p>
-<p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Math</category></item><item><title>Complex Analysis</title><link>https://www.guzhengsvt.cn/en/post/math/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/</link><pubDate>Fri, 17 Nov 2023 19:42:47 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/en/post/math/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/</guid><description>
-<![CDATA[<h1>Complex Analysis</h1><p>Author: 孤筝(lvbowen040427@163.com)</p>
-        
-          <h2 id="complex-numbers">
-<a class="header-anchor" href="#complex-numbers"></a>
-Complex Numbers
-</h2><ol>
-<li>Representation of complex numbers:
-$$z = r\cdot e^{i\theta} = r(\cos\theta +i\cdot \sin\theta)$$</li>
-<li>Elementary functions
-<ol>
-<li>Exponential function: $e^z = e^x(\cos y + i \sin y)$
-<ol>
-<li>$e^z$ is merely shorthand for $\exp z$ and does not imply exponentiation.</li>
-<li>$|e^z| = e^x$, $\text{Arg}(e^z) = y + 2k\pi$</li>
-</ol>
-</li>
-<li>Logarithmic function: $\text{Ln}\,z = \ln|r| + i\,\text{Arg}\,z$
-<ol>
-<li>The function is analytic everywhere except at the origin and the negative real axis, and $(\text{Ln}\,z)' = \frac{1}{z}$.</li>
-</ol>
-</li>
-<li>Trigonometric functions
-<ol>
-<li>$\cos z = \frac{e^{iz} + e^{-iz}}{2}$, $\sin z = \frac{e^{iz} - e^{-iz}}{2i}$</li>
-<li>$\text{ch}\,z = \frac{e^z + e^{-z}}{2}$, $\text{sh}\,z = \frac{e^z - e^{-z}}{2}$</li>
-</ol>
-</li>
-</ol>
-</li>
-</ol>
-<h2 id="analytic-functions">
-<a class="header-anchor" href="#analytic-functions"></a>
-Analytic Functions
-</h2><ol>
-<li>Definition of differentiability:<br>
-
-$$\lim_{\Delta z \to 0} \frac{f(z_0 + \Delta z) - f(z_0)}{\Delta z} \text{ exists, then } f(z) \text{ is differentiable at } z_0.$$</li>
-<li>Definition of analyticity:<br>
-
-$$f(z) \text{ is analytic at } z_0 \text{ if it is differentiable at } z_0 \text{ and in some neighborhood of } z_0.$$<br>
-Corollary: The sum, difference, product, and quotient of analytic functions are also analytic. The composition of analytic functions is analytic.</li>
-<li>Necessary and sufficient conditions for differentiability and analyticity:<br>
-$u(x, y)$ and $v(x, y)$ are differentiable and satisfy the <strong>Cauchy-Riemann equations</strong>:<br>
-
-$$\frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \quad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x}.$$<br>
-If either condition fails, the function is neither differentiable nor analytic.<br>
-Corollary:<br>
-
-$$f'(z) = \frac{\partial u}{\partial x} + i \frac{\partial v}{\partial x} = \frac{1}{i} \frac{\partial u}{\partial y} + \frac{\partial v}{\partial y}.$$</li>
-</ol>
-<h2 id="complex-integration">
-<a class="header-anchor" href="#complex-integration"></a>
-Complex Integration
-</h2><p><strong>Key Formula</strong><br>
-</p>
-$$\oint_{|z - z_0| = r} \frac{1}{(z - z_0)^n} dz = \begin{cases}  
-2\pi i, &amp; n = 1 \\  
-0, &amp; n \neq 1  
-\end{cases}$$<ol>
-<li>Cauchy-Goursat Theorem<br>
-For a <strong>simply connected, analytic</strong> region, the integral over any closed contour is zero:<br>
-
-$$\oint_C f(z) dz = 0.$$</li>
-<li>Composite Contour Theorem—Extension to <strong>multiply connected</strong> regions<br>
-Let $C$ be a simple closed curve in an analytic, multiply connected region, and $C_1, C_2, \dots, C_n$ be simple closed curves inside $C$ with the same orientation. Then:<br>
-
-$$\oint_C f(z) dz = \sum_{k=1}^n \oint_{C_k} f(z) dz.$$</li>
-<li>Cauchy Integral Formula—Expressing the value of a function inside a contour in terms of its boundary values<br>
-If $f(z)$ is analytic in a region $D$ and $C$ is a positively oriented simple closed curve in $D$:<br>
-
-$$2\pi i \cdot f(z_0) = \oint_C \frac{f(z)}{z - z_0} dz.$$</li>
-<li>Generalized Cauchy Integral Formula—Using higher-order derivatives to compute integrals<br>
-
-$$f^{(n)}(z_0) = \frac{n!}{2\pi i} \oint_C \frac{f(z)}{(z - z_0)^{n+1}} dz.$$</li>
-</ol>
-<h2 id="series">
-<a class="header-anchor" href="#series"></a>
-Series
-</h2><h3 id="power-series">
-<a class="header-anchor" href="#power-series"></a>
-Power Series
-</h3><ol>
-<li>Two properties of analytic functions
-<ol>
-<li>Analytic functions have derivatives of all orders.</li>
-<li>Every analytic function can be represented by a power series.</li>
-</ol>
-</li>
-<li>Taylor expansion:<br>
-
-$$f(z) = \sum_{n=0}^\infty \frac{f^{(n)}(0)}{n!} z^n.$$</li>
-<li>Methods for finding Taylor expansions [[Advanced Mathematics#Expansion of Functions into Power Series]]</li>
-</ol>
-<h3 id="laurent-series">
-<a class="header-anchor" href="#laurent-series"></a>
-Laurent Series
-</h3><ol>
-<li>Bilateral power series
-<ol>
-<li>The region of convergence is an annulus $R_1  \lt  |z - z_0|  \lt  R_2$.</li>
-</ol>
-</li>
-<li>Laurent expansion:<br>
-
-$$f(z) = \sum_{n=-\infty}^\infty c_n (z - z_0)^n, \quad c_n = \frac{1}{2\pi i} \oint_C \frac{f(z)}{(z - z_0)^{n+1}} dz.$$<br>
-Corollary: When $n = -1$, $c_{-1} \cdot 2\pi i = \oint_C f(z) dz$.</li>
-<li>Methods for finding Laurent expansions
-<ol>
-<li>Compute $c_n$ directly using the definition (rarely used).</li>
-<li>Use algebraic operations or substitutions to transform the Laurent series into the <strong>form and convergence domain</strong> of a Taylor series.</li>
-</ol>
-</li>
-</ol>
-<h2 id="residues">
-<a class="header-anchor" href="#residues"></a>
-Residues
-</h2><h3 id="isolated-singularities">
-<a class="header-anchor" href="#isolated-singularities"></a>
-Isolated Singularities
-</h3><ol>
-<li>Definition: $f(z)$ is not analytic at $z_0$ but is analytic in some punctured neighborhood of $z_0$.</li>
-<li>Classification of isolated singularities (based on negative power terms in the Laurent series)
-<ol>
-<li>Removable singularity: No negative power terms. As $z \to z_0$, $f(z)$ approaches a finite limit.</li>
-<li>Pole: Finite number of negative power terms (if there are $m$ such terms, $z_0$ is called an $m$-th order pole). As $z \to z_0$, $f(z) \to \infty$.</li>
-<li>Essential singularity: Infinite number of negative power terms. The limit of $f(z)$ does not exist.</li>
-</ol>
-</li>
-<li>Relationship between poles and zeros
-<ol>
-<li>Definition of zeros: For a non-zero analytic function $f(z)$, if it can be expressed as $f(z) = (z - z_0)^m \varphi(z)$, then $z_0$ is called an $m$-th order zero of $f(z)$.<br>
-Necessary and sufficient condition: $f^{(n)}(z_0) = 0$ for $n  \lt  m$, and $f^{(m)}(z_0) \neq 0$.</li>
-<li>If $z_0$ is an $m$-th order zero of $f(z)$, then $z_0$ is an $m$-th order pole of $\frac{1}{f(z)}$.</li>
-</ol>
-</li>
-</ol>
-<h3 id="residues-1">
-<a class="header-anchor" href="#residues-1"></a>
-Residues
-</h3><ol>
-<li>Definition:<br>
-
-$$\text{Res}[f(z), z_0] = c_{-1} = \frac{1}{2\pi i} \oint_C f(z) dz.$$</li>
-<li>Rules for computing residues
-<ol>
-<li>If $z_0$ is a simple pole of $f(z)$:<br>
-
-$$\text{Res}[f(z), z_0] = \lim_{z \to z_0} (z - z_0) f(z).$$</li>
-<li>If $z_0$ is an $m$-th order pole of $f(z)$:<br>
-
-$$\text{Res}[f(z), z_0] = \frac{1}{(m-1)!} \lim_{z \to z_0} \frac{d^{m-1}}{dz^{m-1}} \left( (z - z_0)^m f(z) \right).$$</li>
-<li>If $f(z) = \frac{P(z)}{Q(z)}$, where $P(z_0) \neq 0$, $Q(z_0) = 0$, and $Q'(z_0) \neq 0$:<br>
-
-$$\text{Res}[f(z), z_0] = \frac{P(z_0)}{Q'(z_0)}.$$</li>
-<li></li>
-</ol>
-</li>
-</ol>
-$$\text{Res}[f(z), \infty] = -\text{Res}\left[ f\left( \frac{1}{z} \right) \cdot \frac{1}{z^2}, 0 \right].$$
-        
-        <hr><p>Published on 2023-11-17 at <a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>, last modified on 2023-11-17</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>Author: </strong> 孤筝</p>
-<p><strong>Title: </strong> Complex Analysis</p>
-
-<p><strong>Published: </strong> 2023-11-17</p>
-<p><strong>Updated: </strong> 2023-11-17</p>
+<p><strong>Updated: </strong> 2025-04-21</p>
 <p><strong>License: </strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
 ]]></description><category>Math</category></item></channel></rss>

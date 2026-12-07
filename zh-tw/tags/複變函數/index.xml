@@ -1,5 +1,158 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>複變函數 on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/zh-tw/tags/%E8%A4%87%E8%AE%8A%E5%87%BD%E6%95%B8/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>zh-tw</language><managingEditor>lvbowen040427@163.com (孤筝)</managingEditor><webMaster>lvbowen040427@163.com (孤筝)</webMaster><copyright>本部落格所有文章除特別聲明外，均採用 BY-NC-SA 授權協議。轉載請註明出處！</copyright><lastBuildDate>Wed, 20 Dec 2023 08:54:33 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/zh-tw/tags/%E8%A4%87%E8%AE%8A%E5%87%BD%E6%95%B8/index.xml" rel="self" type="application/rss+xml"/><item><title>留數定理與洛朗級數、高階導數公式和柯西積分公式之間的關係或聯繫</title><link>https://www.guzhengsvt.cn/zh-tw/post/math/%E7%95%99%E6%95%B0%E5%AE%9A%E7%90%86%E4%B8%8E%E6%B4%9B%E6%9C%97%E7%BA%A7%E6%95%B0%E9%AB%98%E9%98%B6%E5%AF%BC%E6%95%B0%E5%85%AC%E5%BC%8F%E5%92%8C%E6%9F%AF%E8%A5%BF%E7%A7%AF%E5%88%86%E5%85%AC%E5%BC%8F%E4%B9%8B%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%E6%88%96%E8%81%94%E7%B3%BB/</link><pubDate>Wed, 20 Dec 2023 08:54:33 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/math/%E7%95%99%E6%95%B0%E5%AE%9A%E7%90%86%E4%B8%8E%E6%B4%9B%E6%9C%97%E7%BA%A7%E6%95%B0%E9%AB%98%E9%98%B6%E5%AF%BC%E6%95%B0%E5%85%AC%E5%BC%8F%E5%92%8C%E6%9F%AF%E8%A5%BF%E7%A7%AF%E5%88%86%E5%85%AC%E5%BC%8F%E4%B9%8B%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%E6%88%96%E8%81%94%E7%B3%BB/</guid><description>
-<![CDATA[<h1>留數定理與洛朗級數、高階導數公式和柯西積分公式之間的關係或聯繫</h1><p>作者：孤筝（lvbowen040427@163.com）</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>複變函數 on 孤筝の温暖小家</title><link>https://www.guzhengsvt.cn/zh-tw/tags/%E8%A4%87%E8%AE%8A%E5%87%BD%E6%95%B8/</link><description>Recent content from 孤筝の温暖小家</description><generator>Hugo</generator><language>zh-tw</language><managingEditor>guzhengsvt@gmail.com (孤筝)</managingEditor><webMaster>guzhengsvt@gmail.com (孤筝)</webMaster><copyright>本部落格所有文章除特別聲明外，均採用 BY-NC-SA 授權協議。轉載請註明出處！</copyright><lastBuildDate>Mon, 28 Apr 2025 17:11:27 +0800</lastBuildDate><atom:link href="https://www.guzhengsvt.cn/zh-tw/tags/%E8%A4%87%E8%AE%8A%E5%87%BD%E6%95%B8/index.xml" rel="self" type="application/rss+xml"/><item><title>複變函數</title><link>https://www.guzhengsvt.cn/zh-tw/post/math/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/</link><pubDate>Fri, 17 Nov 2023 19:42:47 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/math/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/</guid><description>
+<![CDATA[<h1>複變函數</h1><p>作者：孤筝（guzhengsvt@gmail.com）</p>
+        
+          <h2 id="複數">
+<a class="header-anchor" href="#%e8%a4%87%e6%95%b8"></a>
+複數
+</h2><ol>
+<li>複數的表達形式：
+$$z = r\cdot e^{i\theta} = r(cos\theta +i\cdot sin\theta)$$</li>
+<li>幾種初等函數
+<ol>
+<li>指數函數：$e^z = e^x(cosy+isiny)$
+<ol>
+<li>$e^z只是expz的縮寫，並沒有冪的含義$</li>
+<li>$|e^z| = e^x,Arg(e^z) = y+2k\pi$</li>
+</ol>
+</li>
+<li>對數函數：$Lnz =ln|r|+iArgz$
+<ol>
+<li>函數在除去原點和負實軸的$z$平面內解析，且$(Lnz)' = \frac{1}{z}$</li>
+</ol>
+</li>
+<li>三角函數
+<ol>
+<li>$cosz = \frac{e^{iz}+e^{-iz}}{2},sinz = \frac{e^{iz}-e^{-iz}}{2i}$</li>
+<li>$chz = \frac{e^z+e^{-z}}{2},shz = \frac{e^z-e^{-z}}{2}$</li>
+</ol>
+</li>
+</ol>
+</li>
+</ol>
+<h2 id="解析函數">
+<a class="header-anchor" href="#%e8%a7%a3%e6%9e%90%e5%87%bd%e6%95%b8"></a>
+解析函數
+</h2><ol>
+<li>可導的定義：
+$$\lim_{\Delta z \to 0} \frac{f(z_0+\Delta z)-f(z_0)}{\Delta z} 極限存在，就稱f(z)在z_0可導$$</li>
+<li>解析的定義：
+$$函數f(z)在z_0及z_0的鄰域內處處可導，就稱f(z)在z_0處解析$$
+推論：解析函數的和、差、積、商也是解析函數，解析函數的複合也是解析函數。</li>
+<li>可導、解析的充要條件：$u(x),v(x)可微$，並且滿足<strong>柯西-黎曼方程</strong>
+$$\frac{\partial u}{\partial x}=\frac{\partial v}{\partial y} ,\frac{\partial u}{\partial y}=-\frac{\partial v}{\partial x} $$若有一個不滿足，則既不可導也不解析。
+推論：$f'(z) = \frac{\partial u}{\partial x}+i\frac{\partial v}{\partial x}=\frac{1}{i}\frac{\partial u}{\partial y}+\frac{\partial v}{\partial y}$</li>
+</ol>
+<h2 id="複變函數的積分">
+<a class="header-anchor" href="#%e8%a4%87%e8%ae%8a%e5%87%bd%e6%95%b8%e7%9a%84%e7%a9%8d%e5%88%86"></a>
+複變函數的積分
+</h2><p><strong>重要公式</strong>
+</p>
+$$\oint_{|z-z_0|=r}\frac{1}{(z-z_0)^n}dz=\begin{cases}
+2\pi i ,n =1\\
+\text 0,\quad n\neq 1
+\end{cases} $$<ol>
+<li>柯西-古薩基本定理
+在<strong>解析，單連通</strong>的區域內的任意閉合曲線積分值為0，即
+$$\oint_{C}^{}f{(z)}dz = 0$$</li>
+<li>複合閉路定理——柯西積分定理向<strong>多連通</strong>推廣
+C為解析、多連通區域內的簡單閉曲線，$C_1,C_2 \cdots C_n$為C內同向的簡單閉曲線，
+$$\oint_{C}^{}f{(z)}dz = \sum_{k=1}^{n} \oint_{C_k}f(z)dz $$</li>
+<li>柯西積分公式——將曲線C內部任意一點的值用它邊界的值來表示</li>
+<li>$f(z)$在區域D內解析，C為D內一條正向簡單閉曲線
+$$2\pi i\cdot f(z_0) = \oint_{c} \frac{f(z)}{z-z_0}dx$$</li>
+<li>柯西積分公式的高階推廣——用函數的高階導數來求積分
+
+$$f^{(n)}(z_0)=\frac{n!}{2\pi i}\oint_C \frac{f(z)}{(z-z_0)^{n+1}}dz$$</li>
+</ol>
+<h2 id="級數">
+<a class="header-anchor" href="#%e7%b4%9a%e6%95%b8"></a>
+級數
+</h2><h3 id="冪級數">
+<a class="header-anchor" href="#%e5%86%aa%e7%b4%9a%e6%95%b8"></a>
+冪級數
+</h3><ol>
+<li>解析函數的兩個性質
+<ol>
+<li>解析函數具有任意階導數</li>
+<li>解析函數都一定可以用冪級數來表示</li>
+</ol>
+</li>
+<li>泰勒展開$f(z) = \sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}z^n$</li>
+<li>求泰勒展開的方法[[高等數學#函數展開為冪級數]]</li>
+</ol>
+<h3 id="洛朗級數">
+<a class="header-anchor" href="#%e6%b4%9b%e6%9c%97%e7%b4%9a%e6%95%b8"></a>
+洛朗級數
+</h3><ol>
+<li>雙邊冪級數
+<ol>
+<li>收斂域是圓環域$R_1 \lt |z-z_0| \lt R_2$</li>
+</ol>
+</li>
+<li>洛朗展開:
+$$f(z) = \sum_{n=-\infty}^{\infty}c_n(z-z_0)^n,c_n=\frac{1}{2\pi i}\cdot \oint_{C}\frac{f(z)}{(z-z_0)^{n+1}}dz$$
+推論：當$n$取$-1$時，$c_{-1}\cdot 2\pi i=\oint_Cf(z)dz$</li>
+<li>求洛朗展開的方法
+<ol>
+<li>用定義來算出來$c_n$(幾乎不用)</li>
+<li>運用代數運算、代換等方法，使得洛朗級數變為泰勒級數的<strong>形式和收斂域</strong></li>
+</ol>
+</li>
+</ol>
+<h2 id="留數">
+<a class="header-anchor" href="#%e7%95%99%e6%95%b8"></a>
+留數
+</h2><h3 id="孤立奇點">
+<a class="header-anchor" href="#%e5%ad%a4%e7%ab%8b%e5%a5%87%e9%bb%9e"></a>
+孤立奇點
+</h3><ol>
+<li>定義：$f(z)$在$z_0$處不解析，但在$z_0$的某一去心鄰域內處處解析</li>
+<li>孤立奇點的分類（根據洛朗級數的負冪項）
+<ol>
+<li>可去奇點：不含有負冪項 ，因此當$z\to z_0$時$f(z)$的極限為有限數</li>
+<li>極點：含有有限個負冪項（若有m個負冪項，則稱$z_0$為$f(z)$的m級極點），當$z\to z_0$時$f(z)$的極限為$\infty$.</li>
+<li>本性奇點：含有無限個負冪項，$f(z)$的極限不存在</li>
+</ol>
+</li>
+<li>極點和零點的關係
+<ol>
+<li>零點的定義：不恆等於零的解析函數$f(z)$,如果能表示成$f(z) = (z-z_0)^m\varphi(z)$,$則稱z_0為f(z)的m級零點$.
+充要條件是：$f^{(n)}(z_0) = 0,(n \lt m)\quad f^{(m)}\ne 0$</li>
+<li>如果$z_0為f(z)的m級零點$，$則稱z_0為\frac{1}{f(z)}的m級極點$.</li>
+</ol>
+</li>
+</ol>
+<h3 id="留數-1">
+<a class="header-anchor" href="#%e7%95%99%e6%95%b8-1"></a>
+留數
+</h3><ol>
+<li>定義：
+$$Res[f(z),z_0]=c_{-1} = \frac{1}{2\pi i}\oint_C f(z)d_z$$</li>
+<li>留數的計算法則
+<ol>
+<li>如果$z_0為f(z)的一級極點$
+$$Res[f(z),z_0]=\lim_{z\to z_0}(z-z_0)f(z)$$</li>
+<li>如果$z_0為f(z)的m級極點$
+$$Res[f(z),z_0]=\frac{1}{(m-1)!}\lim_{z\to z_0}\frac{d^{m-1}}{dz^{m-1}}(z-z_0)^mf(z)$$</li>
+<li>如果$f(z)=\frac{P(z)}{Q(z)},且P(z_0)\ne0,Q(z_0) =0,Q'(z_0)\ne0$
+$$Res[f(z),z_0]=\frac{P(z_0)}{Q'(z_0)}$$</li>
+<li>
+$$Res[f(z),\infty]=-Res[f(\frac{1}{z})\cdot\frac{1}{z^2},0]$$</li>
+</ol>
+</li>
+</ol>
+
+        
+        <hr><p>本文2023-11-17首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2025-04-28</p><div class="notice article-copyright" data-pagefind-ignore>
+<p><strong>本文作者：</strong> 孤筝</p>
+<p><strong>本文標題：</strong> 複變函數</p>
+
+<p><strong>本文發佈時間：</strong> 2023-11-17</p>
+<p><strong>本文更新時間：</strong> 2025-04-28</p>
+<p><strong>本文版權：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
+</div>
+]]></description><category>Math</category></item><item><title>留數定理與洛朗級數、高階導數公式和柯西積分公式之間的關係或聯繫</title><link>https://www.guzhengsvt.cn/zh-tw/post/math/%E7%95%99%E6%95%B0%E5%AE%9A%E7%90%86%E4%B8%8E%E6%B4%9B%E6%9C%97%E7%BA%A7%E6%95%B0%E9%AB%98%E9%98%B6%E5%AF%BC%E6%95%B0%E5%85%AC%E5%BC%8F%E5%92%8C%E6%9F%AF%E8%A5%BF%E7%A7%AF%E5%88%86%E5%85%AC%E5%BC%8F%E4%B9%8B%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%E6%88%96%E8%81%94%E7%B3%BB/</link><pubDate>Wed, 20 Dec 2023 08:54:33 +0800</pubDate><author>guzhengsvt@gmail.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/math/%E7%95%99%E6%95%B0%E5%AE%9A%E7%90%86%E4%B8%8E%E6%B4%9B%E6%9C%97%E7%BA%A7%E6%95%B0%E9%AB%98%E9%98%B6%E5%AF%BC%E6%95%B0%E5%85%AC%E5%BC%8F%E5%92%8C%E6%9F%AF%E8%A5%BF%E7%A7%AF%E5%88%86%E5%85%AC%E5%BC%8F%E4%B9%8B%E9%97%B4%E7%9A%84%E5%85%B3%E7%B3%BB%E6%88%96%E8%81%94%E7%B3%BB/</guid><description>
+<![CDATA[<h1>留數定理與洛朗級數、高階導數公式和柯西積分公式之間的關係或聯繫</h1><p>作者：孤筝（guzhengsvt@gmail.com）</p>
         
           <h2 id="1-留數定理residue-theorem">
 <a class="header-anchor" href="#1-%e7%95%99%e6%95%b8%e5%ae%9a%e7%90%86residue-theorem"></a>
@@ -168,165 +321,12 @@ $$f(z_0) = \frac{1}{2\pi i} \oint_C \frac{f(z)}{z - z_0} \, dz$$</li>
 </ol>
 
         
-        <hr><p>本文2023-12-20首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2023-12-20</p><div class="notice article-copyright" data-pagefind-ignore>
+        <hr><p>本文2023-12-20首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2025-04-22</p><div class="notice article-copyright" data-pagefind-ignore>
 <p><strong>本文作者：</strong> 孤筝</p>
 <p><strong>本文標題：</strong> 留數定理與洛朗級數、高階導數公式和柯西積分公式之間的關係或聯繫</p>
 
 <p><strong>本文發佈時間：</strong> 2023-12-20</p>
-<p><strong>本文更新時間：</strong> 2023-12-20</p>
-<p><strong>本文版權：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
-</div>
-]]></description><category>Math</category></item><item><title>複變函數</title><link>https://www.guzhengsvt.cn/zh-tw/post/math/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/</link><pubDate>Fri, 17 Nov 2023 19:42:47 +0800</pubDate><author>lvbowen040427@163.com (孤筝)</author><guid>https://www.guzhengsvt.cn/zh-tw/post/math/%E5%A4%8D%E5%8F%98%E5%87%BD%E6%95%B0/</guid><description>
-<![CDATA[<h1>複變函數</h1><p>作者：孤筝（lvbowen040427@163.com）</p>
-        
-          <h2 id="複數">
-<a class="header-anchor" href="#%e8%a4%87%e6%95%b8"></a>
-複數
-</h2><ol>
-<li>複數的表達形式：
-$$z = r\cdot e^{i\theta} = r(cos\theta +i\cdot sin\theta)$$</li>
-<li>幾種初等函數
-<ol>
-<li>指數函數：$e^z = e^x(cosy+isiny)$
-<ol>
-<li>$e^z只是expz的縮寫，並沒有冪的含義$</li>
-<li>$|e^z| = e^x,Arg(e^z) = y+2k\pi$</li>
-</ol>
-</li>
-<li>對數函數：$Lnz =ln|r|+iArgz$
-<ol>
-<li>函數在除去原點和負實軸的$z$平面內解析，且$(Lnz)' = \frac{1}{z}$</li>
-</ol>
-</li>
-<li>三角函數
-<ol>
-<li>$cosz = \frac{e^{iz}+e^{-iz}}{2},sinz = \frac{e^{iz}-e^{-iz}}{2i}$</li>
-<li>$chz = \frac{e^z+e^{-z}}{2},shz = \frac{e^z-e^{-z}}{2}$</li>
-</ol>
-</li>
-</ol>
-</li>
-</ol>
-<h2 id="解析函數">
-<a class="header-anchor" href="#%e8%a7%a3%e6%9e%90%e5%87%bd%e6%95%b8"></a>
-解析函數
-</h2><ol>
-<li>可導的定義：
-$$\lim_{\Delta z \to 0} \frac{f(z_0+\Delta z)-f(z_0)}{\Delta z} 極限存在，就稱f(z)在z_0可導$$</li>
-<li>解析的定義：
-$$函數f(z)在z_0及z_0的鄰域內處處可導，就稱f(z)在z_0處解析$$
-推論：解析函數的和、差、積、商也是解析函數，解析函數的複合也是解析函數。</li>
-<li>可導、解析的充要條件：$u(x),v(x)可微$，並且滿足<strong>柯西-黎曼方程</strong>
-$$\frac{\partial u}{\partial x}=\frac{\partial v}{\partial y} ,\frac{\partial u}{\partial y}=-\frac{\partial v}{\partial x} $$若有一個不滿足，則既不可導也不解析。
-推論：$f'(z) = \frac{\partial u}{\partial x}+i\frac{\partial v}{\partial x}=\frac{1}{i}\frac{\partial u}{\partial y}+\frac{\partial v}{\partial y}$</li>
-</ol>
-<h2 id="複變函數的積分">
-<a class="header-anchor" href="#%e8%a4%87%e8%ae%8a%e5%87%bd%e6%95%b8%e7%9a%84%e7%a9%8d%e5%88%86"></a>
-複變函數的積分
-</h2><p><strong>重要公式</strong>
-</p>
-$$\oint_{|z-z_0|=r}\frac{1}{(z-z_0)^n}dz=\begin{cases}
-2\pi i ,n =1\\
-\text 0,\quad n\neq 1
-\end{cases} $$<ol>
-<li>柯西-古薩基本定理
-在<strong>解析，單連通</strong>的區域內的任意閉合曲線積分值為0，即
-$$\oint_{C}^{}f{(z)}dz = 0$$</li>
-<li>複合閉路定理——柯西積分定理向<strong>多連通</strong>推廣
-C為解析、多連通區域內的簡單閉曲線，$C_1,C_2 \cdots C_n$為C內同向的簡單閉曲線，
-$$\oint_{C}^{}f{(z)}dz = \sum_{k=1}^{n} \oint_{C_k}f(z)dz $$</li>
-<li>柯西積分公式——將曲線C內部任意一點的值用它邊界的值來表示</li>
-<li>$f(z)$在區域D內解析，C為D內一條正向簡單閉曲線
-$$2\pi i\cdot f(z_0) = \oint_{c} \frac{f(z)}{z-z_0}dx$$</li>
-<li>柯西積分公式的高階推廣——用函數的高階導數來求積分
-
-$$f^{(n)}(z_0)=\frac{n!}{2\pi i}\oint_C \frac{f(z)}{(z-z_0)^{n+1}}dz$$</li>
-</ol>
-<h2 id="級數">
-<a class="header-anchor" href="#%e7%b4%9a%e6%95%b8"></a>
-級數
-</h2><h3 id="冪級數">
-<a class="header-anchor" href="#%e5%86%aa%e7%b4%9a%e6%95%b8"></a>
-冪級數
-</h3><ol>
-<li>解析函數的兩個性質
-<ol>
-<li>解析函數具有任意階導數</li>
-<li>解析函數都一定可以用冪級數來表示</li>
-</ol>
-</li>
-<li>泰勒展開$f(z) = \sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}z^n$</li>
-<li>求泰勒展開的方法[[高等數學#函數展開為冪級數]]</li>
-</ol>
-<h3 id="洛朗級數">
-<a class="header-anchor" href="#%e6%b4%9b%e6%9c%97%e7%b4%9a%e6%95%b8"></a>
-洛朗級數
-</h3><ol>
-<li>雙邊冪級數
-<ol>
-<li>收斂域是圓環域$R_1 \lt |z-z_0| \lt R_2$</li>
-</ol>
-</li>
-<li>洛朗展開:
-$$f(z) = \sum_{n=-\infty}^{\infty}c_n(z-z_0)^n,c_n=\frac{1}{2\pi i}\cdot \oint_{C}\frac{f(z)}{(z-z_0)^{n+1}}dz$$
-推論：當$n$取$-1$時，$c_{-1}\cdot 2\pi i=\oint_Cf(z)dz$</li>
-<li>求洛朗展開的方法
-<ol>
-<li>用定義來算出來$c_n$(幾乎不用)</li>
-<li>運用代數運算、代換等方法，使得洛朗級數變為泰勒級數的<strong>形式和收斂域</strong></li>
-</ol>
-</li>
-</ol>
-<h2 id="留數">
-<a class="header-anchor" href="#%e7%95%99%e6%95%b8"></a>
-留數
-</h2><h3 id="孤立奇點">
-<a class="header-anchor" href="#%e5%ad%a4%e7%ab%8b%e5%a5%87%e9%bb%9e"></a>
-孤立奇點
-</h3><ol>
-<li>定義：$f(z)$在$z_0$處不解析，但在$z_0$的某一去心鄰域內處處解析</li>
-<li>孤立奇點的分類（根據洛朗級數的負冪項）
-<ol>
-<li>可去奇點：不含有負冪項 ，因此當$z\to z_0$時$f(z)$的極限為有限數</li>
-<li>極點：含有有限個負冪項（若有m個負冪項，則稱$z_0$為$f(z)$的m級極點），當$z\to z_0$時$f(z)$的極限為$\infty$.</li>
-<li>本性奇點：含有無限個負冪項，$f(z)$的極限不存在</li>
-</ol>
-</li>
-<li>極點和零點的關係
-<ol>
-<li>零點的定義：不恆等於零的解析函數$f(z)$,如果能表示成$f(z) = (z-z_0)^m\varphi(z)$,$則稱z_0為f(z)的m級零點$.
-充要條件是：$f^{(n)}(z_0) = 0,(n \lt m)\quad f^{(m)}\ne 0$</li>
-<li>如果$z_0為f(z)的m級零點$，$則稱z_0為\frac{1}{f(z)}的m級極點$.</li>
-</ol>
-</li>
-</ol>
-<h3 id="留數-1">
-<a class="header-anchor" href="#%e7%95%99%e6%95%b8-1"></a>
-留數
-</h3><ol>
-<li>定義：
-$$Res[f(z),z_0]=c_{-1} = \frac{1}{2\pi i}\oint_C f(z)d_z$$</li>
-<li>留數的計算法則
-<ol>
-<li>如果$z_0為f(z)的一級極點$
-$$Res[f(z),z_0]=\lim_{z\to z_0}(z-z_0)f(z)$$</li>
-<li>如果$z_0為f(z)的m級極點$
-$$Res[f(z),z_0]=\frac{1}{(m-1)!}\lim_{z\to z_0}\frac{d^{m-1}}{dz^{m-1}}(z-z_0)^mf(z)$$</li>
-<li>如果$f(z)=\frac{P(z)}{Q(z)},且P(z_0)\ne0,Q(z_0) =0,Q'(z_0)\ne0$
-$$Res[f(z),z_0]=\frac{P(z_0)}{Q'(z_0)}$$</li>
-<li>
-$$Res[f(z),\infty]=-Res[f(\frac{1}{z})\cdot\frac{1}{z^2},0]$$</li>
-</ol>
-</li>
-</ol>
-
-        
-        <hr><p>本文2023-11-17首發於<a href='https://www.guzhengsvt.cn/'>孤筝の温暖小家</a>，最後修改於2023-11-17</p><div class="notice article-copyright" data-pagefind-ignore>
-<p><strong>本文作者：</strong> 孤筝</p>
-<p><strong>本文標題：</strong> 複變函數</p>
-
-<p><strong>本文發佈時間：</strong> 2023-11-17</p>
-<p><strong>本文更新時間：</strong> 2023-11-17</p>
+<p><strong>本文更新時間：</strong> 2025-04-22</p>
 <p><strong>本文版權：</strong> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p>
 </div>
 ]]></description><category>Math</category></item></channel></rss>
