@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:28:40.086Z",
+  "updatedAt": "2026-12-08T15:25:37.036Z",
   "provider": "ga4",
   "timeZone": "Asia/Shanghai",
   "windows": {
@@ -17,8 +17,8 @@
     }
   },
   "totals": {
-    "weekly": 303,
-    "yearly": 3198,
-    "total": 3568
+    "weekly": 306,
+    "yearly": 3208,
+    "total": 3577
   }
 }
